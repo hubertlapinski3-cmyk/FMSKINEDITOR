@@ -1,0 +1,129 @@
+{
+ "stage": "3C",
+ "game_files_modified": false,
+ "game_launched": false,
+ "catalog_hash_modified": false,
+ "inputs": {
+  "original_catalog": {
+   "path": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\bundle-sets-20261117\\set-C-ccf4d25f\\catalog.bin",
+   "size": 3315302,
+   "sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d"
+  },
+  "original_bundle": {
+   "path": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\bundle-sets-20261117\\set-C-ccf4d25f\\StandaloneWindows64\\\\ui-tileslayouts_assets_all.bundle",
+   "size": 933527,
+   "sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6"
+  },
+  "modified_bundle": {
+   "path": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\stage3b-test-bundles\\composition\\\\ui-tileslayouts_assets_all.bundle",
+   "size": 941549,
+   "sha256": "ec4876b29de9f1a6b33ef19f5901c3d07a6552687233e557c286b80559478b31"
+  },
+  "recomputed_uncompressed_crc32": {
+   "original": "3949995c",
+   "modified": "71f3eb63"
+  },
+  "crc_method": "zlib.crc32 over the concatenation of all nodes of the bundle's serialized data (UnityPy env.file.files order), as in Stage 3B"
+ },
+ "patch": {
+  "scratch_dir": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\stage3c-scratch",
+  "patched_catalog": {
+   "path": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\stage3c-scratch\\catalog.bin",
+   "size": 3315302,
+   "sha256": "5648d8f965c2501ac9c90e5924bd794abc237cc9f597b9525644ba0e51adcd83"
+  },
+  "record": {
+   "bundle_identifier": "ui-tileslayouts_assets_all_00348c98b609bb2a79d9a971e529bc40.bundle",
+   "file": "ui-tileslayouts_assets_all.bundle",
+   "record_offset": 411888,
+   "crc_field_offset": 411896,
+   "before": {
+    "crc": "3949995c",
+    "bytes_le": "5c 99 49 39",
+    "size": 933527
+   },
+   "after": {
+    "crc": "71f3eb63",
+    "bytes_le": "63 eb f3 71",
+    "size": 933527
+   }
+  },
+  "validation": {
+   "sizes_equal": true,
+   "header_unchanged": true,
+   "record_count": [
+    534,
+    534
+   ],
+   "all_534_records_found_in_patched": true,
+   "record_offsets_identical": true,
+   "records_with_any_field_difference": [
+    [
+     "ui-tileslayouts_assets_all.bundle",
+     [
+      "crc_field"
+     ]
+    ]
+   ],
+   "only_target_crc_field_differs": true,
+   "target_size_unchanged": true,
+   "other_533_crc_unchanged": 533,
+   "changed_byte_offsets": [
+    411896,
+    411897,
+    411898,
+    411899
+   ],
+   "expected_offsets": [
+    411896,
+    411897,
+    411898,
+    411899
+   ],
+   "exactly_four_bytes_changed_at_expected_offsets": true,
+   "every_other_byte_identical": true,
+   "original_catalog_unchanged_after_run": true,
+   "decode_errors": null,
+   "target_crc_field_in_patched": "71f3eb63"
+  }
+ },
+ "validation_passed": true,
+ "catalog_hash": {
+  "set_c_catalog_hash_file": {
+   "path": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\bundle-sets-20261117\\set-C-ccf4d25f\\catalog.hash",
+   "size": 32,
+   "bytes": "ccf4d25f06156f55e54a3548a6a2bb2d",
+   "sha256": "da9456cc6a92f7e35c05b08715c03073427681ffab5ca4363deb37809a5aa092"
+  },
+  "candidate_digests_matching_hash_file": [],
+  "md5_of_catalog_bin": "da7c958c25c9f1f0a7aaeb3ba946f056",
+  "pairs": {
+   "A": {
+    "catalog_size": 3269712,
+    "catalog_md5": "071fc7e628c2fb45f7e29dace5d9ea28",
+    "catalog_sha1": "f9352d18c836506b455d36b7e5cc0377a677732e",
+    "hash_file": "b3067d4518bae634aa41883811b94345",
+    "hash_len": 32,
+    "hash_equals_md5_or_sha1_prefix_of_catalog": false
+   },
+   "B": {
+    "catalog_size": 3269788,
+    "catalog_md5": "99a567584adb768edf9247ba2b5e113f",
+    "catalog_sha1": "d4fbb1e96bec0e2cf264ff4fbbe299d897be47ea",
+    "hash_file": "dfa1892e861eef5fd9c26d5c909a552f",
+    "hash_len": 32,
+    "hash_equals_md5_or_sha1_prefix_of_catalog": false
+   },
+   "C": {
+    "catalog_size": 3315302,
+    "catalog_md5": "da7c958c25c9f1f0a7aaeb3ba946f056",
+    "catalog_sha1": "4ee3c52a989508dacad3568461429939ff48a077",
+    "hash_file": "ccf4d25f06156f55e54a3548a6a2bb2d",
+    "hash_len": 32,
+    "hash_equals_md5_or_sha1_prefix_of_catalog": false
+   }
+  },
+  "live_settings_json_catalog_location_dependencies": [],
+  "live_settings_json_DisableCatalogUpdateOnStart": false
+ }
+}

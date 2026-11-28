@@ -15,7 +15,7 @@ from skin_editor.api.jobs import Cancelled, JobQueue
 ROOT = Path(__file__).resolve().parent.parent
 FIXTURE = ROOT / "data" / "selftest" / "roundtrip.unity3d"
 FIXTURE_CRC = "43791720"            # zlib CRC-32 of the fixture's uncompressed content (608 bytes), computed independently of bundles.py
-SETC = Path(os.environ.get("FM27SE_SETC", r"__absent_fixture_path__"))
+SETC = Path(os.environ.get("FM27SE_SETC", r"%USERPROFILE%\Documents\FMSKINSTUDIO\bundle-sets-20261117\set-C-ccf4d25f\StandaloneWindows64"))
 
 
 def tree_hashes(root):

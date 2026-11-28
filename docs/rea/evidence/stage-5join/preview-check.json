@@ -1,0 +1,700 @@
+{
+ "1024_largeui": {
+  "composition": "SquadComposition-Small",
+  "breakpoint": 1,
+  "selection": "ESTIMATE: the composition was measured at 1024x768, but the UI setting it was observed with was not recorded, so the requested Large UI cannot be confirmed (the",
+  "evidence": "ESTIMATE",
+  "source": {
+   "kind": "serialized",
+   "asset": "m_gridBreakpointCompositionData",
+   "set": "SquadTileCompositionSet",
+   "bundle": "ui-tileslayouts_assets_all.bundle",
+   "path_id": "2783768945364804139"
+  },
+  "cross_check": "AGREE",
+  "gaps": [
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 1,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Small",
+     "SquadCompositionFMC-Small"
+    ],
+    "dump": [
+     "SquadComposition-Small"
+    ],
+    "detail": "breakpoint 1: the dump lists ['SquadComposition-Small']; the serialized set also offers ['SquadCompositionFMC-Small'] (its rows hold one chosen composition per cell, not every candidate)"
+   },
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 2,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Standard",
+     "SquadCompositionFMC-Standard"
+    ],
+    "dump": [
+     "SquadComposition-Standard"
+    ],
+    "detail": "breakpoint 2: the dump lists ['SquadComposition-Standard']; the serialized set also offers ['SquadCompositionFMC-Standard'] (its rows hold one chosen composition per cell, not every candidate)"
+   },
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 3,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Large",
+     "SquadCompositionFMC-Large"
+    ],
+    "dump": [
+     "SquadComposition-Large"
+    ],
+    "detail": "breakpoint 3: the dump lists ['SquadComposition-Large']; the serialized set also offers ['SquadCompositionFMC-Large'] (its rows hold one chosen composition per cell, not every candidate)"
+   }
+  ],
+  "info_locked": true,
+  "grid": {
+   "cols": 12,
+   "rows": 9,
+   "pitch": {
+    "cell": 66.6,
+    "gap": 15.2,
+    "measured": true,
+    "label": "MEASURED"
+   }
+  },
+  "hosts": 5,
+  "slots": []
+ },
+ "1440_largeui": {
+  "composition": "SquadComposition-Standard",
+  "breakpoint": 2,
+  "selection": "MEASURED at 1440x900 (windowed, Large UI): Stage 3E runtime tests on build 27.1.0.2505117 (measured on the Squad screen family)",
+  "evidence": "MEASURED",
+  "source": {
+   "kind": "serialized",
+   "asset": "m_gridBreakpointCompositionData",
+   "set": "SquadTileCompositionSet",
+   "bundle": "ui-tileslayouts_assets_all.bundle",
+   "path_id": "2783768945364804139"
+  },
+  "cross_check": "AGREE",
+  "gaps": [
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 1,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Small",
+     "SquadCompositionFMC-Small"
+    ],
+    "dump": [
+     "SquadComposition-Small"
+    ],
+    "detail": "breakpoint 1: the dump lists ['SquadComposition-Small']; the serialized set also offers ['SquadCompositionFMC-Small'] (its rows hold one chosen composition per cell, not every candidate)"
+   },
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 2,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Standard",
+     "SquadCompositionFMC-Standard"
+    ],
+    "dump": [
+     "SquadComposition-Standard"
+    ],
+    "detail": "breakpoint 2: the dump lists ['SquadComposition-Standard']; the serialized set also offers ['SquadCompositionFMC-Standard'] (its rows hold one chosen composition per cell, not every candidate)"
+   },
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 3,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Large",
+     "SquadCompositionFMC-Large"
+    ],
+    "dump": [
+     "SquadComposition-Large"
+    ],
+    "detail": "breakpoint 3: the dump lists ['SquadComposition-Large']; the serialized set also offers ['SquadCompositionFMC-Large'] (its rows hold one chosen composition per cell, not every candidate)"
+   }
+  ],
+  "info_locked": false,
+  "grid": {
+   "cols": 18,
+   "rows": 11,
+   "pitch": {
+    "cell": 67.1,
+    "gap": 14.4,
+    "measured": true,
+    "label": "MEASURED"
+   }
+  },
+  "hosts": 5,
+  "slots": []
+ },
+ "1440_smallui": {
+  "composition": "SquadComposition-Standard",
+  "breakpoint": 2,
+  "selection": "ESTIMATE: the point at 1440x900 was measured with Large UI, not the requested Small UI (the width rule is Stage 3E's)",
+  "evidence": "ESTIMATE",
+  "source": {
+   "kind": "serialized",
+   "asset": "m_gridBreakpointCompositionData",
+   "set": "SquadTileCompositionSet",
+   "bundle": "ui-tileslayouts_assets_all.bundle",
+   "path_id": "2783768945364804139"
+  },
+  "cross_check": "AGREE",
+  "gaps": [
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 1,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Small",
+     "SquadCompositionFMC-Small"
+    ],
+    "dump": [
+     "SquadComposition-Small"
+    ],
+    "detail": "breakpoint 1: the dump lists ['SquadComposition-Small']; the serialized set also offers ['SquadCompositionFMC-Small'] (its rows hold one chosen composition per cell, not every candidate)"
+   },
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 2,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Standard",
+     "SquadCompositionFMC-Standard"
+    ],
+    "dump": [
+     "SquadComposition-Standard"
+    ],
+    "detail": "breakpoint 2: the dump lists ['SquadComposition-Standard']; the serialized set also offers ['SquadCompositionFMC-Standard'] (its rows hold one chosen composition per cell, not every candidate)"
+   },
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 3,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Large",
+     "SquadCompositionFMC-Large"
+    ],
+    "dump": [
+     "SquadComposition-Large"
+    ],
+    "detail": "breakpoint 3: the dump lists ['SquadComposition-Large']; the serialized set also offers ['SquadCompositionFMC-Large'] (its rows hold one chosen composition per cell, not every candidate)"
+   }
+  ],
+  "info_locked": false,
+  "grid": {
+   "cols": 18,
+   "rows": 11,
+   "pitch": {
+    "cell": 67.1,
+    "gap": 14.4,
+    "measured": true,
+    "label": "MEASURED"
+   }
+  },
+  "hosts": 5,
+  "slots": []
+ },
+ "1920_largeui": {
+  "composition": "SquadComposition-Large",
+  "breakpoint": 3,
+  "selection": "MEASURED at 1920x1080 with Large UI; the window mode was not recorded, so a windowed/fullscreen difference in usable width is unverified: Stage 3E runtime tests",
+  "evidence": "MEASURED",
+  "source": {
+   "kind": "serialized",
+   "asset": "m_gridBreakpointCompositionData",
+   "set": "SquadTileCompositionSet",
+   "bundle": "ui-tileslayouts_assets_all.bundle",
+   "path_id": "2783768945364804139"
+  },
+  "cross_check": "AGREE",
+  "gaps": [
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 1,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Small",
+     "SquadCompositionFMC-Small"
+    ],
+    "dump": [
+     "SquadComposition-Small"
+    ],
+    "detail": "breakpoint 1: the dump lists ['SquadComposition-Small']; the serialized set also offers ['SquadCompositionFMC-Small'] (its rows hold one chosen composition per cell, not every candidate)"
+   },
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 2,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Standard",
+     "SquadCompositionFMC-Standard"
+    ],
+    "dump": [
+     "SquadComposition-Standard"
+    ],
+    "detail": "breakpoint 2: the dump lists ['SquadComposition-Standard']; the serialized set also offers ['SquadCompositionFMC-Standard'] (its rows hold one chosen composition per cell, not every candidate)"
+   },
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 3,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Large",
+     "SquadCompositionFMC-Large"
+    ],
+    "dump": [
+     "SquadComposition-Large"
+    ],
+    "detail": "breakpoint 3: the dump lists ['SquadComposition-Large']; the serialized set also offers ['SquadCompositionFMC-Large'] (its rows hold one chosen composition per cell, not every candidate)"
+   }
+  ],
+  "info_locked": false,
+  "grid": {
+   "cols": 23,
+   "rows": 13,
+   "pitch": {
+    "cell": 65.5,
+    "gap": 16.5,
+    "measured": true,
+    "label": "MEASURED"
+   }
+  },
+  "hosts": 8,
+  "slots": [
+   {
+    "id": "m_bottom:SquadHierachy",
+    "element_id": "SquadHierachy",
+    "conditions": [],
+    "default": true,
+    "visible": true
+   },
+   {
+    "id": "m_bottom:MedicalCentre",
+    "element_id": "MedicalCentre",
+    "conditions": [],
+    "default": true,
+    "visible": true
+   },
+   {
+    "id": "m_bottom:Loans",
+    "element_id": "Loans",
+    "conditions": [],
+    "default": true,
+    "visible": true
+   }
+  ]
+ },
+ "1600_largeui": {
+  "composition": "SquadComposition-Standard",
+  "breakpoint": 2,
+  "selection": "ESTIMATE between the measured points 1440x900 (Standard) and 1920x1080 (Large): Stage 3E runtime tests on build 27.1.0.2505117 (measured on the Squad screen fam",
+  "evidence": "ESTIMATE",
+  "source": {
+   "kind": "serialized",
+   "asset": "m_gridBreakpointCompositionData",
+   "set": "SquadTileCompositionSet",
+   "bundle": "ui-tileslayouts_assets_all.bundle",
+   "path_id": "2783768945364804139"
+  },
+  "cross_check": "AGREE",
+  "gaps": [
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 1,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Small",
+     "SquadCompositionFMC-Small"
+    ],
+    "dump": [
+     "SquadComposition-Small"
+    ],
+    "detail": "breakpoint 1: the dump lists ['SquadComposition-Small']; the serialized set also offers ['SquadCompositionFMC-Small'] (its rows hold one chosen composition per cell, not every candidate)"
+   },
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 2,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Standard",
+     "SquadCompositionFMC-Standard"
+    ],
+    "dump": [
+     "SquadComposition-Standard"
+    ],
+    "detail": "breakpoint 2: the dump lists ['SquadComposition-Standard']; the serialized set also offers ['SquadCompositionFMC-Standard'] (its rows hold one chosen composition per cell, not every candidate)"
+   },
+   {
+    "code": "G21",
+    "set": "SquadTileCompositionSet",
+    "breakpoint": 3,
+    "kind": "dump_omits_variants",
+    "serialized": [
+     "SquadComposition-Large",
+     "SquadCompositionFMC-Large"
+    ],
+    "dump": [
+     "SquadComposition-Large"
+    ],
+    "detail": "breakpoint 3: the dump lists ['SquadComposition-Large']; the serialized set also offers ['SquadCompositionFMC-Large'] (its rows hold one chosen composition per cell, not every candidate)"
+   }
+  ],
+  "info_locked": false,
+  "grid": {
+   "cols": 20,
+   "rows": 11,
+   "pitch": {
+    "cell": 67.1,
+    "gap": 14.4,
+    "measured": true,
+    "label": "MEASURED"
+   }
+  },
+  "hosts": 5,
+  "slots": []
+ },
+ "team_instructions_slots": [
+  {
+   "id": "m_right:ClubTeamReport",
+   "element_id": "ClubTeamReport",
+   "conditions": [],
+   "default": true,
+   "visible": true,
+   "label": "preview data: visibility follows the game states, inverse flags applied"
+  },
+  {
+   "id": "m_right:DataHub",
+   "element_id": "DataHub",
+   "conditions": [],
+   "default": true,
+   "visible": true,
+   "label": "preview data: visibility follows the game states, inverse flags applied"
+  },
+  {
+   "id": "m_right:Captains",
+   "element_id": "Captains",
+   "conditions": [],
+   "default": true,
+   "visible": true,
+   "label": "preview data: visibility follows the game states, inverse flags applied"
+  },
+  {
+   "id": "m_bottomRight:SetPieces",
+   "element_id": "SetPieces",
+   "conditions": [],
+   "default": true,
+   "visible": true,
+   "label": "preview data: visibility follows the game states, inverse flags applied"
+  },
+  {
+   "id": "m_bottomRight:Penalties",
+   "element_id": "Penalties",
+   "conditions": [],
+   "default": true,
+   "visible": true,
+   "label": "preview data: visibility follows the game states, inverse flags applied"
+  },
+  {
+   "id": "m_bottomRight:OppositionInstructions",
+   "element_id": "OppositionInstructions",
+   "conditions": [],
+   "default": true,
+   "visible": true,
+   "label": "preview data: visibility follows the game states, inverse flags applied"
+  },
+  {
+   "id": "binding:ClubTeamReport",
+   "element_id": "ClubTeamReport",
+   "conditions": [
+    "game.IsFantasyDraftGame (inverse check)"
+   ],
+   "default": true,
+   "visible": true,
+   "label": "preview data: visibility follows the game states, inverse flags applied"
+  },
+  {
+   "id": "binding:DataHub",
+   "element_id": "DataHub",
+   "conditions": [
+    "game.IsFantasyDraftGame (inverse check)"
+   ],
+   "default": true,
+   "visible": true,
+   "label": "preview data: visibility follows the game states, inverse flags applied"
+  }
+ ],
+ "team_instructions_game_states": {
+  "scenario": "ordinary career game, not in a match",
+  "defaults": {
+   "game.IsDuringMatch": false,
+   "game.IsFantasyDraftGame": false
+  },
+  "values": {
+   "game.IsDuringMatch": false,
+   "game.IsFantasyDraftGame": false
+  },
+  "options": [
+   {
+    "state": "game.IsFantasyDraftGame",
+    "value": false,
+    "default": false,
+    "evidence": "preview data: the state values the slot conditions are evaluated with"
+   }
+  ]
+ },
+ "team_instructions_draft": [
+  {
+   "element_id": "ClubTeamReport",
+   "visible": false
+  },
+  {
+   "element_id": "DataHub",
+   "visible": false
+  }
+ ],
+ "slot_hosts": {
+  "default_scenario": "ordinary career game, not in a match",
+  "default_hosts": 8,
+  "in_match_hosts": 8,
+  "slots": 3
+ },
+ "compare_small_vs_large": {
+  "a": {
+   "width": 1024,
+   "height": 768,
+   "composition": "SquadComposition-Small",
+   "selection": "ESTIMATE: the composition was measured at 1024x768, but the UI setting it was observed with was not recorded, so the requested Large UI cannot be confirmed (the width rule is Stage 3E's)",
+   "evidence": "ESTIMATE"
+  },
+  "b": {
+   "width": 1920,
+   "height": 1080,
+   "composition": "SquadComposition-Large",
+   "selection": "MEASURED at 1920x1080 with Large UI; the window mode was not recorded, so a windowed/fullscreen difference in usable width is unverified: Stage 3E runtime tests on build 27.1.0.2505117 (measured on the Squad screen family)",
+   "evidence": "MEASURED"
+  },
+  "appear": 0,
+  "disappear": 0,
+  "changed": 5
+ },
+ "determinism": {
+  "identical": true
+ },
+ "live_guard": {
+  "before_equals_after": true
+ },
+ "compositionset_survey": {
+  "totals": {
+   "sets": 682,
+   "compositions": 1834,
+   "dump_sets": 524,
+   "dump_compositions": 1834
+  },
+  "per_bundle": {
+   "ui-dynamiccardcollections_assets_all.bundle": {
+    "sets": 0,
+    "compositions": 74,
+    "dump_compositions": 74,
+    "read": true
+   },
+   "ui-tactics_assets_all.bundle": {
+    "sets": 27,
+    "compositions": 55,
+    "dump_compositions": 55,
+    "read": true
+   },
+   "ui-tileslayouts_assets_all.bundle": {
+    "sets": 655,
+    "compositions": 1705,
+    "dump_compositions": 1705,
+    "read": true
+   }
+  },
+  "only_serialized_sets": [
+   "AllHumanMatchesCompositionSet",
+   "CalendarToolFixturesGridCompositionSet",
+   "CalendarToolGeneralGridCompositionSet",
+   "CalendarToolTrainingGridCompositionSet",
+   "ClubFinancesCardBNoFFPCompositionSet",
+   "ClubFinancesCardBTeamCompositionSet",
+   "ClubFinancesCardGridCompositionSet",
+   "ClubFinancesCardMLSCompositionSet",
+   "ClubFinancesCardNoFFPCompositionSet",
+   "ClubHistoryRecordsAllTimeBlockGridCompositionSet",
+   "ClubHistoryRecordsInGameBlockCompositionSet",
+   "CoachingTeamTabGridCompositionSet",
+   "CompetitionFixturesToolGridCompositionSet_FixturesResults",
+   "CompetitionFixturesToolGridCompositionSet_MatchdayRoundup",
+   "CompetitionHub1CompsGridCompositionSet",
+   "CompetitionHub2CompsGridCompositionSet",
+   "CompetitionHub3CompsGridCompositionSet",
+   "CompetitionHub4CompsGridCompositionSet",
+   "CompetitionHub5CompsGridCompositionSet",
+   "CompetitionHub6CompsGridCompositionSet",
+   "CompetitionHub7CompsGridCompositionSet",
+   "CompetitionHub8CompsGridCompositionSet",
+   "CompetitionHub9CompsGridCompositionSet",
+   "CompetitionSiteChildOnlyCompositionSet",
+   "CompetitionSiteContentialCupCompositionSet",
+   "CompetitionSiteDomesticCupCompositionSet",
+   "CompetitionSiteFakeCupCompositionSet",
+   "CompetitionSiteFutureCompositionSet",
+   "CompetitionSiteInactiveCompositionSet",
+   "CompetitionSiteInternationalCupCompositionSet",
+   "CompetitionSiteLeagueCompositionSet",
+   "CompetitionSiteMLSCompositionSet",
+   "CompetitionSiteParentCompositionSet",
+   "CompetitionStagesCardLiveCupDrawGridCompositionSet",
+   "CompetitionStagesCardStagesCupGridCompositionSet",
+   "CompetitionStagesCardStagesGridCompositionSet",
+   "CompetitionsOverview1CompsGridCompositionSet",
+   "CompetitionsOverview2CompsGridCompositionSet",
+   "CompetitionsOverview3CompsGridCompositionSet",
+   "CompetitionsOverview4CompsGridCompositionSet",
+   "CompetitionsOverview5CompsGridCompositionSet",
+   "CompetitionsOverview6CompsGridCompositionSet",
+   "CompetitionsOverview7CompsGridCompositionSet",
+   "CompetitionsOverview8CompsGridCompositionSet",
+   "CreditsCardDevelopmentGridCompositionSet",
+   "CreditsCardResearchGridCompositionSet",
+   "CustomPortalNonPlayerTransferOfferContractOfferInfoCardGridCompositionSet",
+   "CustomPortalPlayerTransferOfferContractOfferInfoCardGridCompositionSet",
+   "CustomPortalTransferCompletedCardGridCompositionSet",
+   "CustomPortalTransferCompletedCardGridCompositionSet_NoNumbers",
+   "CustomPortalTransferCompletedCardGridCompositionSet_NoNumbersAndRegistration",
+   "CustomPortalTransferCompletedCardGridCompositionSet_NoRegistration",
+   "DownloadCardInGameEditorGridCompositionSet",
+   "DownloadCardSteamGridCompositionSet",
+   "FeedbackCardCompetitionGridCompositionSet",
+   "FeedbackCardMatchGridCompositionSet",
+   "FeedbackCardPerformanceGridCompositionSet",
+   "FeedbackCardRecruitmentGridCompositionSet",
+   "FeedbackCardSquadGridCompositionSet",
+   "FeedbackCardTacticsGridCompositionSet",
+   "FullTimeTeamReportGridCompositionSet",
+   "FullTimeTeamReportHumanGridCompositionSet",
+   "GlobalSearchClubsAndNationsTabCompositionSet",
+   "GlobalSearchCompTabCompositionSet",
+   "GlobalSearchLayoutTabCompositionSet",
+   "GlobalSearchMessagesTabCompositionSet",
+   "GlobalSearchPeopleTabCompositionSet",
+   "HalfTimeTeamReportGridCompositionSet",
+   "HalfTimeTeamReportHumanGridCompositionSet",
+   "IndividualTrainingOverviewTabTileCompositionSet",
+   "IndividualTrainingProgressTabTileCompositionSet",
+   "InjuryHistoryCardAIGridCompositionSet",
+   "InjuryHistoryCardGridCompositionSet",
+   "InternationalCoachingTeamTabGridCompositionSet",
+   "InternationalJobCentreReportGridCompositionSet",
+   "InternationalMedicalTeamTabGridCompositionSet",
+   "InternationalOverviewTabGridCompositionSet",
+   "InternationalRecruitmentTeamTabGridCompositionSet",
+   "JobCentreReportGridCompositionSet",
+   "LiveScoresAndStandingsCompositionSet",
+   "MatchDataGridCompositionSet",
+   "MatchPreparationCardGridCompositionSet",
+   "MatchPreparationInternationalYouthCardGridCompositionSet",
+   "MatchStatsCardKeyStatsGridCompositionSet",
+   "MatchStatsCardMoreStatsGridCompositionSet",
+   "MedicalCentreRiskAssessmentGridCompositionSet",
+   "MedicalTeamTabGridCompositionSet",
+   "MyContractCardGridCompositionSet",
+   "MyContractIMCardGridCompositionSet",
+   "NationalTeamCompetitionSiteCompositionSet",
+   "NationalTeamContainerProfileInMatchCardGridFixturesResultsCompositionSet",
+   "NationalTeamContainerProfileInMatchCardGridGeneralCompositionSet",
+   "NewlyHomegrownPlayersCardGridCompositionSet",
+   "NewlyHomegrownPlayersCardNoQualifiedPlayersGridCompositionSet",
+   "NewlyHomegrownPlayersCardNoUpcomingPlayersGridCompositionSet",
+   "NewsAroundTheWorldCompositionSet",
+   "NonPlayerContractCardCompositionSet",
+   "NonPlayerReportCareerManagerialStatsCardGridCompositionSet",
+   "NonPlayerSearchConditionFiltersCardGridCompositionSet",
+   "OppositionReportCardGridCompositionSet_ReportAvailable",
+   "OppositionReportCardGridCompositionSet_ReportUnavailable",
+   "OppositionReportCardGridCompositionSet_ReportUnavailable-Club-FMC",
+   "OverviewTabGridCompositionSet",
+   "PlayerContractCardNonUserOwnedGridCompositionSet",
+   "PlayerContractCardUserOwnedGridCompositionSet",
+   "PlayerContractUserOwnedNoWorkPermitGridCompositionSet",
+   "PlayerInstructionGroupsInPossessionTileCompositionSet",
+   "PlayerInstructionGroupsOutOfPossessionTileCompositionSet",
+   "PlayerInstructionsEditCardIPGridCompositionSet",
+   "PlayerInstructionsEditCardOOPGridCompositionSet",
+   "PlayerInstructionsEditCardSimplifiedExtraGridCompositionSet",
+   "PlayerInstructionsEditCardSimplifiedGridCompositionSet",
+   "PlayerSearchConditionFiltersCardGridCompositionSet",
+   "PlayerSearchReportGridCompositionSet",
+   "PlayerSearchReportShortlistGridCompositionSet",
+   "PlayerSelectionBenchGridCompositionSet",
+   "PlayerSelectionGridCompositionSet",
+   "PostMatchNewsPanelGridCompositionSet_Cup",
+   "PostMatchNewsPanelGridCompositionSet_League",
+   "PreferencesTabGridCompositionSet",
+   "RecruitmentFocusDetailsToolGridCompositionSet",
+   "RecruitmentFocusDialogConditionFiltersGridCompositionSet",
+   "RecruitmentFocusDialogStepTwoConditionsGridCompositionSet",
+   "RecruitmentTeamTabGridCompositionSet",
+   "ShuffleDraft_CompetitionStagesBottomTileCompositionSet",
+   "SquadLoansCardNoLoanSuggestionsCompositionSet",
+   "SquadLoansCardPlayersOnLoanCompositionSet",
+   "SquadLoansCardSuggestionsCompositionSet",
+   "SquadPlayerNumberSelectionGridSuggestedTabCompositionSet",
+   "SquadPlayerNumberSelectionGridTabCompositionSet",
+   "SquadRegistrationCardCompositionSet",
+   "SquadRegistrationCardFinalSquadIntCompositionSet",
+   "SquadYouthDynamicsTabCompositionSet",
+   "StaffCustomiseAdviceCardGridCompositionSet",
+   "StaffCustomiseAdviceCardTransferRoomCompositionSet",
+   "StaffMeetingCardGridCompositionSet",
+   "StaffReportCardGridCompositionSet",
+   "StaffReportCardInternationalGridCompositionSet",
+   "StaffResponsibilitiesDelegationCardGridCompositionSet",
+   "StaffSearchFilterGridComposition",
+   "StoreSquadLoansCardCompositionSet",
+   "TeamInstructionsIPAllGridCompositionSet",
+   "TeamInstructionsOOPGridCompositionSet",
+   "TeamMultipleTransferCompletedCardGridCompositionSet",
+   "TeamMultipleTransferCompletedCardGridCompositionSet_NoNumbers",
+   "TeamMultipleTransferCompletedCardGridCompositionSet_NoRegistration",
+   "TeamMultipleTransferCompletedCardGridCompositionSet_NoRegistrationAndNumbers",
+   "TeamNewsPanelGridCompositionSet",
+   "TransferActivityDetailsOverviewGridCompositionSet",
+   "TransferActivityDetailsPlayerInfoGridCompositionSet",
+   "TransferBreakdownFinancialGridCompositionSet",
+   "TransferBreakdownKeyInfoGridCompositionSet",
+   "TransferBreakdownTransferInterestGridCompositionSet",
+   "TransferInfoWorkPermitGridCompositionSet",
+   "TransferOfferRecapGridCompositionSet",
+   "TransferOfferToolGridCompositionSet",
+   "TransferOfferToolLoanOutGridCompositionSet",
+   "TransferOfferToolNoWorkPermitGridCompositionSet"
+  ],
+  "only_dump_sets": [],
+  "only_serialized_compositions": [],
+  "only_dump_compositions": []
+ }
+}

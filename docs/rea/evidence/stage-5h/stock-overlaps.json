@@ -1,0 +1,378 @@
+{
+ "count": 31,
+ "rule": "A stock overlap is reported, never an error; an overlap is an error only when one of its cells was moved by the session.",
+ "overlaps": [
+  {
+   "composition": "CalendarToolFixturesGridComposition-Standard",
+   "cells": [
+    "FixtureTeamBody",
+    "MatchReport"
+   ],
+   "cell_indexes": [
+    0,
+    1
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "CalendarToolFixturesGridComposition-Standard",
+   "cells": [
+    "FixtureTeamBody",
+    "PreviousMeetings"
+   ],
+   "cell_indexes": [
+    0,
+    2
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "ClubBoardCardGridComposition",
+   "cells": [
+    "ClubBoard",
+    "ClubVision"
+   ],
+   "cell_indexes": [
+    0,
+    1
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "ClubBoardCardGridComposition-Large",
+   "cells": [
+    "ClubBoard",
+    "ClubVision"
+   ],
+   "cell_indexes": [
+    0,
+    1
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "ClubBoardCardGridComposition-Large",
+   "cells": [
+    "ClubBoard",
+    "Wages"
+   ],
+   "cell_indexes": [
+    0,
+    3
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "CoachingQualificationsCardGridComposition-Large",
+   "cells": [
+    "CoachingQualificationsCard",
+    "CoachingQualificationsCard"
+   ],
+   "cell_indexes": [
+    0,
+    1
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "ContractNegotiationGridComposition_Large-FMC",
+   "cells": [
+    "TransferInterestTile",
+    "WorkPermitInfo"
+   ],
+   "cell_indexes": [
+    2,
+    5
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "ContractNegotiationGridComposition_Large-FMC",
+   "cells": [
+    "WorkPermitInfo",
+    "WorkPermitInfo"
+   ],
+   "cell_indexes": [
+    5,
+    6
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "FeedbackCardRecruitmentGridComposition-Small",
+   "cells": [
+    "ClubFeedback",
+    "ClubVision"
+   ],
+   "cell_indexes": [
+    0,
+    1
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "FeedbackCardRecruitmentGridComposition-Small",
+   "cells": [
+    "ClubFeedback",
+    "TransferHistory"
+   ],
+   "cell_indexes": [
+    0,
+    2
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "FeedbackCardRecruitmentGridComposition-Small",
+   "cells": [
+    "ClubFeedback",
+    "TransferActivity"
+   ],
+   "cell_indexes": [
+    0,
+    3
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "FeedbackCardTacticsGridComposition-Standard",
+   "cells": [
+    "ClubFeedback",
+    "ClubFeedback"
+   ],
+   "cell_indexes": [
+    0,
+    1
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "GameCreationAdvancedSetupScreenGridComposition-Small",
+   "cells": [
+    "TransferModeSummary",
+    "GameStartDate"
+   ],
+   "cell_indexes": [
+    1,
+    5
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "NationalPoolTileComposition-Small",
+   "cells": [
+    "HumanActionsControlPanelBlock",
+    "PlayerSearch"
+   ],
+   "cell_indexes": [
+    0,
+    1
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "NationalPoolTileComposition-Small",
+   "cells": [
+    "HumanActionsControlPanelBlock",
+    "RecruitmentFocuses"
+   ],
+   "cell_indexes": [
+    0,
+    2
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "NationalPoolTileComposition-Small",
+   "cells": [
+    "PlayerSearch",
+    "RecruitmentContentBlock"
+   ],
+   "cell_indexes": [
+    1,
+    4
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "NationalPoolTileComposition-Small",
+   "cells": [
+    "RecruitmentFocuses",
+    "RecruitmentContentBlock"
+   ],
+   "cell_indexes": [
+    2,
+    4
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "NationalPoolTileComposition-Small-FMC",
+   "cells": [
+    "PlayerSearch",
+    "SquadDepth"
+   ],
+   "cell_indexes": [
+    3,
+    6
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "NationalPoolTileComposition-Small-FMC",
+   "cells": [
+    "PlayerRecommendations",
+    "SquadDepth"
+   ],
+   "cell_indexes": [
+    4,
+    5
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "PreviousMeetingsCardGridComposition-Small",
+   "cells": [
+    "PreviousMeetingHeadToHead",
+    "PreviousMeetingHeadToHead"
+   ],
+   "cell_indexes": [
+    2,
+    3
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "RecruitmentContractsCardGridComposition-Small-FMC",
+   "cells": [
+    "RecruitmentContractsTable",
+    "NonClickableContracts"
+   ],
+   "cell_indexes": [
+    0,
+    1
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "RecruitmentContractsCardGridComposition-Small-FMC",
+   "cells": [
+    "RecruitmentContractsTable",
+    "Clauses"
+   ],
+   "cell_indexes": [
+    0,
+    2
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "RecruitmentContractsCardGridComposition-Small-FMC",
+   "cells": [
+    "RecruitmentContractsTable",
+    "WageBudget"
+   ],
+   "cell_indexes": [
+    0,
+    3
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "SquadAtmosphereCardComposition-Large",
+   "cells": [
+    "Promises",
+    "Feedback"
+   ],
+   "cell_indexes": [
+    8,
+    9
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "SquadInternationalManagerCompositionFMC-Large",
+   "cells": [
+    "Discipline",
+    "InternationalRegistration"
+   ],
+   "cell_indexes": [
+    2,
+    3
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "TacticalPlannerTeamInstructionsTabComposition-Large",
+   "cells": [
+    "PhasesAndTeamInstructions",
+    "PhasesAndTeamInstructions"
+   ],
+   "cell_indexes": [
+    2,
+    3
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "TransferOfferToolGridComposition-Standard-FMC",
+   "cells": [
+    "FinancialBreakdown",
+    "TransferInterestTile"
+   ],
+   "cell_indexes": [
+    1,
+    6
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "TransferOfferToolLoanOutGridComposition-Large-FMC",
+   "cells": [
+    "Key Info",
+    "Key Info"
+   ],
+   "cell_indexes": [
+    4,
+    5
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "TransferOfferToolLoanOutGridComposition-Standard-FMC",
+   "cells": [
+    "Key Info",
+    "TransferInterestTile"
+   ],
+   "cell_indexes": [
+    3,
+    4
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "TransferOfferToolNoWorkPermitGridComposition-Large",
+   "cells": [
+    "Key Info",
+    "TransferInterestTile"
+   ],
+   "cell_indexes": [
+    4,
+    5
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  },
+  {
+   "composition": "TransferOfferToolNoWorkPermitGridComposition-Standard",
+   "cells": [
+    "FinancialBreakdown",
+    "TransferInterestTile"
+   ],
+   "cell_indexes": [
+    1,
+    5
+   ],
+   "rule": "stock overlap: reported, not an error; an overlap is an error only when one of its cells was moved by the session"
+  }
+ ]
+}

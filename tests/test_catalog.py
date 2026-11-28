@@ -220,8 +220,8 @@ class TestCrc(unittest.TestCase):
 
     @unittest.skipUnless((SETC / TILES).is_file(), "archived set-C bundles not present")
     def test_all_four_stage_3_reference_values_reproduce(self):
-        stage3b = Path(r"__absent_fixture_path__") / TILES
-        stage3f = Path(r"__absent_fixture_path__") / TILES
+        stage3b = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\stage3b-test-bundles\composition") / TILES
+        stage3f = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\stage3f-test-bundles\composition-swap") / TILES
         self.assertEqual("%08x" % bundles.crc32_uncompressed(SETC / TILES), "3949995c")       # original
         self.assertEqual("%08x" % bundles.crc32_uncompressed(SETC / GW), "0f7b8fe4")          # original
         if stage3b.is_file():
@@ -271,8 +271,8 @@ class TestFmManifest(unittest.TestCase):
         self.assertEqual(fmmanifest.read(self.tmp)["status"], "failed")                    # unreadable: a clean failure
 
     def test_the_real_manifest_if_present_is_never_written(self):
-        if not MANIFEST_DAT.is_file() or not (SETC / TILES).is_file():
-            self.skipTest("manifest.dat or bundle archive not present")
+        if not MANIFEST_DAT.is_file():
+            self.skipTest("manifest.dat not present")
         import hashlib
         h0 = hashlib.sha256(MANIFEST_DAT.read_bytes()).hexdigest()
         man = fmmanifest.read(MANIFEST_DAT)
@@ -280,7 +280,7 @@ class TestFmManifest(unittest.TestCase):
                          ("ok", 31200, "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab"))
         look = fmmanifest.lookup(man["data"], (SETC / TILES).read_bytes())
         self.assertEqual(look["status"], "manifest_match")                                # the stock bundle's whole-file CRC is present
-        mod = Path(r"__absent_fixture_path__") / TILES
+        mod = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\stage3b-test-bundles\composition") / TILES
         if mod.is_file():
             self.assertEqual(fmmanifest.lookup(man["data"], mod.read_bytes())["status"], "manifest_entry_missing")
         self.assertEqual(hashlib.sha256(MANIFEST_DAT.read_bytes()).hexdigest(), h0)       # never modified

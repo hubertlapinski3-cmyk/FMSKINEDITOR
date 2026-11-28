@@ -1,0 +1,14 @@
+npm notice run studio@0.0.0 test
+npm notice run tsc -b && vitest run
+
+ RUN  v5.1.0 C:/Users/Admin/Documents/FMSKINSTUDIO/skin-editor/studio
+
+
+ Test Files  22 passed (22)
+      Tests  251 passed (251)
+   Start at  23:37:50
+   Duration  8.62s (environment 46%, tests 19%, import 19%, transform 15%)
+
+    Isolate  22 workers spawned · ~1.41s startup each (spawn + environment, per file)
+             at least ~660ms faster with isolate: false — reuses workers across files instead of one per file
+

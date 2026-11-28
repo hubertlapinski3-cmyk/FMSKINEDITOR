@@ -50,7 +50,6 @@ class GeneratedData(unittest.TestCase):
         self.assertEqual(sum(data["counts"]["confidence_labels"].values()), 412)
         self.assertEqual(data["counts"]["measured_compositions"], 18)
 
-    @unittest.skipUnless(GENERATOR.is_file(), "needs development tools")
     def test_the_generator_rebuilds_the_checked_in_file_byte_for_byte(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "layout-parity.json"
@@ -174,6 +173,26 @@ class PreviewResponse(unittest.TestCase):
             self.assertEqual(conf["label"], "measured", prof)
             self.assertIn(prof, conf["reason"])
             self.assertIn("measured (27.1.0, carried over to 27.1.1)", conf["reason"])
+
+    def test_every_all1_measured_composition_is_labelled_measured_per_profile(self):
+        """LBL1: a composition whose ALL1 row matched within tolerance must come back 'measured' at that
+        exact profile (and 'measured mismatch' for its recorded mismatch), never 'computed'/'unverified'."""
+        import json
+        from skin_editor import layoutspace
+        expected_mismatch = {
+            layoutspace.PROFILE_FULLSCREEN: {"3_Tiles_8x4-Expandable_2x4x2"},
+            layoutspace.PROFILE_FULLSCREEN_MEDIUM: {"3_Tiles_8x4-Expandable_2x4x2", "SquadYouthSetupReportOverviewGridComposition-Large"},
+            layoutspace.PROFILE_FULLSCREEN_LARGE: {"3_Tiles_8x4-Expandable_2x4x2"},
+        }
+        for prof, mismatches in expected_mismatch.items():
+            fs = preview.fullscreen_measurements(profile=prof)
+            self.assertTrue(fs["available"], prof)
+            rows = fs["rows"]
+            self.assertTrue(rows, prof)
+            for comp, row in rows.items():
+                label = preview.confidence_for(comp, "rea", profile=prof)["label"]
+                want = "measured mismatch" if comp in mismatches or not row.get("pass") else "measured"
+                self.assertEqual(label, want, "%s at %s" % (comp, prof))
 
 
 if __name__ == "__main__":

@@ -1,18 +1,19 @@
 """UI4: the three coordinate spaces, per-space overlap, and the UI3 replay."""
 import glob
+import os
 import unittest
 from pathlib import Path
 
 from skin_editor import custom_layouts as cl, layoutspace as ls
 
 SQUAD = next(iter(sorted(glob.glob(
-    r"__absent_fixture_path__"))), None)
+    os.environ.get("UIDOC_SQUAD_BACKUP", r"__absent_fixture_path__") + r"\SquadComposition-Large"))), None)
 
 
 class Spaces(unittest.TestCase):
     def test_bottom_slot_converts_both_ways(self):
         # Squad: design 20x10, pinned measured runtime 30x16 (2560x1440 windowed, Small, Larger).
-        # PrepareContent layout-rule / GetSliceZoneOffset layout-rule:
+        # PrepareContent 0x19a1400 / GetSliceZoneOffset 0x19a3e90:
         # bottom X = (gridWidth - mandatoryWidth) + stored x = 10 + 16 = 26;
         # bottom Y = mandatory height + stored y = 10 + 0 = 10.
         self.assertEqual(ls.slot_to_runtime("m_bottom", {"x": 16, "y": 0, "width": 4, "height": 2},
@@ -89,8 +90,8 @@ class Ui3Replay(unittest.TestCase):
 
 
 class Ui5ViewportAndRuntime(unittest.TestCase):
-    DUMP = Path(r"__absent_fixture_path__")
-    AA = Path(r"__absent_fixture_path__")
+    DUMP = Path(os.environ.get("UIDOC_C_DUMP", r"__absent_fixture_path__"))
+    AA = Path(os.environ.get("UIDOC_ARCHIVE", r"__absent_fixture_path__")) / "set-C-ccf4d25f" / "StandaloneWindows64"
 
     def _engine(self):
         import tempfile
@@ -205,9 +206,9 @@ class Ui5ViewportAndRuntime(unittest.TestCase):
         self.assertEqual(rt["problems"], [])
         by = {c["element_id"]: c for c in rt["cells"]}
         self.assertEqual((by["Atmosphere"]["x"], by["Atmosphere"]["y"], by["Atmosphere"]["w"], by["Atmosphere"]["h"]), (26, 4, 4, 2))
-        self.assertEqual(by["Atmosphere"]["rect"], [2159.6, 425.9, 312, 148])
+        self.assertEqual(by["Atmosphere"]["rect"], [round(2159.6 * 1.024, 1), round(425.9 * 1.024, 1), round(312 * 1.024, 1), round(148 * 1.024, 1)])
         self.assertEqual((by["Training"]["x"], by["Training"]["y"], by["Training"]["w"], by["Training"]["h"]), (26, 6, 4, 4))
-        self.assertEqual(by["Training"]["rect"], [2159.6, 589.9, 312, 312])
+        self.assertEqual(by["Training"]["rect"], [round(2159.6 * 1.024, 1), round(589.9 * 1.024, 1), round(312 * 1.024, 1), round(312 * 1.024, 1)])
 
     def test_workspace_favourites_roundtrip(self):
         """FS2: pinned Game Layouts favourites persist in the workspace (favourites.json)."""

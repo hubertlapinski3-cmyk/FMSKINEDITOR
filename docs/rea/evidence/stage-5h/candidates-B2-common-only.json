@@ -1,0 +1,5 @@
+{
+ "rule": "token defined ONLY in ui-styles_assets_common.bundle sheets, referenced directly via var() by the winning declaration of a visible node; a change to it touches only the common bundle",
+ "candidates": [],
+ "checked_common_tokens": 1851
+}

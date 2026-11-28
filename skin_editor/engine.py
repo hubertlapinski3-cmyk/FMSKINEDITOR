@@ -164,9 +164,10 @@ class Engine:
     # ---- routes
     def state(self, q, b):
         from . import __version__
+        from . import buildinfo
         info = self.info
         return {"install": info, "candidates": getattr(self, "candidates", None),
-                "app_version": __version__,
+                "app_version": __version__, "build": buildinfo.read(),
                 "running": self.running() if info else None,
                 "live": install.live_status(self.ws, info["aa_dir"]) if info else None,
                 "tamper": install.tamper_status(self.ws, info["aa_dir"]) if info else None,
@@ -458,6 +459,8 @@ class Engine:
     # ---- USS tooling (phase 2)
     def uss_diagnostics(self, q, b):
         from . import ussdiag
+        if (b or {}).get("folder"):
+            return ussdiag.check_skin_folder(b["folder"], self.index)
         return {"diagnostics": ussdiag.check(b["text"], self.index, b.get("sheet"))}
 
     def game_sheets(self, q, b):
@@ -480,6 +483,42 @@ class Engine:
     def pf_import_native(self, q, b):
         from . import projfmt
         return projfmt.import_native_skin(self.ws, b["path"], b["name"])
+
+    def _sb_resolver(self):
+        """Names -> swap targets for the FMSB import: the image catalog (textures and SVGs) and the font tokens."""
+        cat = {}
+        try:
+            for it in images.catalog(self.ws, self.need_info()["aa_dir"]):
+                cat.setdefault(it["name"], []).append({"bundle": it["bundle"], "path_id": it["path_id"],
+                                                       "kind": "svg" if it["kind"] == "svg" else "texture"})
+        except Exception:
+            pass
+        fonts = {}
+        try:
+            for t in self.font_tokens({}, {})["tokens"]:
+                fonts[t["name"].lstrip("-").rsplit("/", 1)[-1]] = t["name"]
+        except Exception:
+            pass
+        return {"images": cat, "font": fonts}
+
+    def pf_import_skinbuilder(self, q, b):
+        from . import skinbuilder
+        return skinbuilder.import_skin(self.ws, b["path"], b["name"], resolver=self._sb_resolver())
+
+    def pf_export_skinbuilder(self, q, b):
+        from . import skinbuilder
+        return skinbuilder.export_skin(self.ws, b["project"], b["path"])
+
+    def layouts_export_uxml(self, q, b):
+        """Read-only UXML text of one layout, with the proposed anchors annotated (never written back)."""
+        from . import skinbuilder as sb
+        return {"bundle": b["bundle"], "path_id": b["path_id"],
+                "text": sb.uxml_text(self._layouts().tree(b["bundle"], b["path_id"]))}
+
+    def style_usage_report(self, q):
+        """The style usage report as CSV bytes (bytes, content_type, filename)."""
+        from . import skinbuilder as sb
+        return sb.style_usage_csv(self.need_index(), self._layouts().list()).encode("utf-8"), "text/csv", "style-usage-report.csv"
 
     # ---- in-game checklist and the prepared packages
     def docs_checklist(self, q, b):
@@ -649,6 +688,10 @@ class Engine:
         if any(self.ws.vanilla.glob(uxml.VTA_GLOB)):
             return uxml.Layouts(self.ws.vanilla, self.ws.cache)
         aa = self.need_info()["aa_dir"]
+        # the bundles live under aa\StandaloneWindows64; the tamper check resolves the same way
+        sub = Path(aa) / "StandaloneWindows64"
+        if (sub / "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle").is_file():
+            aa = str(sub)
         install.refuse_if_updated(self.ws, aa, "Reading the layouts")
         t = install.tamper_status(self.ws, aa)
         bad = [n for n, s in (t.get("files") or {}).items() if n.startswith("ui-visualtreeassets") and s != "stock"]
@@ -688,6 +731,9 @@ class Engine:
         the few the build touches, and the L view's loader reads the snapshot as soon as it holds any one); otherwise the game folder, and only while its layout bundles
         are stock (the same tamper rule as `_layouts`), so a test bundle left installed can never change a render."""
         aa = Path(self.need_info()["aa_dir"])
+        sub = aa / "StandaloneWindows64"
+        if (sub / "ui-tileslayouts_assets_all.bundle").is_file():
+            aa = sub                                    # the bundles live under aa\StandaloneWindows64
         live = {p.name for p in aa.glob(uxml.VTA_GLOB)}
         if live and live <= {p.name for p in Path(self.ws.vanilla).glob(uxml.VTA_GLOB)}:
             return Path(self.ws.vanilla)
@@ -1509,7 +1555,10 @@ class Engine:
             return layouttx.apply(self._layout_journal(), pkg, confirmations=b.get("confirmations") or [],
                                   running=self.running)
         except layouttx.LayoutTxRefused as e:
-            return {"refused": str(e), "blocked": e.blocked, "required_confirmations": e.confirmations}
+            out = {"refused": str(e), "blocked": e.blocked, "required_confirmations": e.confirmations}
+            if e.recovery:
+                out["recovery"] = e.recovery
+            return out
 
     def customlayout_rollback(self, q, b):
         """Roll one custom-layout transaction back to the exact earlier state (the user's own files byte for byte; a file changed since is never overwritten)."""
@@ -1526,6 +1575,12 @@ class Engine:
         """READ ONLY: unfinished custom-layout transactions, assessed against the journal and the hashes on disk."""
         from . import layouttx
         return layouttx.recovery_scan(self._layout_journal())
+
+    def customlayout_mark_resolved(self, q, b):
+        """Mark an unfinished transaction resolved by hand: the journal stops blocking Apply. Nothing is
+        restored or deleted; the recovery_scan reason should be read first."""
+        from . import layouttx
+        return layouttx.recover(self._layout_journal(), b["tx_id"], "mark_resolved")
 
     def _cached_composition_bundle(self, comp):
         """UI5: cache the parsed bundle composition (base custom-layout object, m_reflowMode, design extent,
@@ -1624,7 +1679,7 @@ class Engine:
         slices with their runtime grid coordinates, pixel rects and movement reasons at the active
         viewport profile (default 2560x1440 fullscreen, Small, Larger; windowed selectable), plus
         runtime problems and profile-isolated confidence."""
-        from . import custom_layouts as cl, layoutspace
+        from . import custom_layouts as cl, layoutspace, nav
         from .render import pitch as pitch_mod, preview as preview_mod, screen as screen_mod
         comp = b["composition"]
         profile = layoutspace.normalize_profile(b.get("profile"))
@@ -1645,44 +1700,78 @@ class Engine:
         vp = layoutspace.viewport_profile(profile)
         width = int(b.get("width") or vp["width"])
         height = int(b.get("height") or vp["height"])
-        panel = preview_mod.panel_content_rect(comp, width, height, profile=profile)
-        content_rect = panel[1] if panel else (vp["content_rect"] if (width, height) == (vp["width"], vp["height"]) else None)
-        pad = preview_mod.composition_padding(self, comp, content_rect=content_rect)
-        if content_rect is not None:
-            rcols, rrows = screen_mod.grid_dims_content(content_rect[2], content_rect[3], padding=pad)
-        else:
-            rcols, rrows = screen_mod.grid_dims(width, height, pitch_mod.lookup(comp), padding=pad)
+
+        # Pre-resolve grid dims for apply_canvas_edits when edits are passed directly
+        pre_pl = nav.compute_composition_placement(
+            self.ws, comp, profile, custom_obj=obj, engine_inst=self, layout_engine=engine, width=width, height=height
+        )
+        rcols, rrows = int(pre_pl["grid"][0]), int(pre_pl["grid"][1])
+
+        stock_comps = list((cached["object"] or {}).get("m_gridComponents") or [])
         if b.get("edits"):
             cl.apply_canvas_edits(obj, b["edits"], runtime={"cols": rcols, "rows": rrows})
         dcols, drows = cl.grid_extent(obj)
         design_cols = max(design_cols, dcols)
         design_rows = max(design_rows, drows)
 
-        mini_dump = {"cells": [dict(c) for c in cached["cells"]], "layouts": [], "tiles": []}
-        a = screen_mod.Assembler(mini_dump)
-        preview_mod.apply_custom(a, comp, obj)
-        if engine == "rea":
-            a.optional_slices = preview_mod._optional_slices_from_custom(obj)
-            a.layout_modes = {comp: int(obj.get("m_layoutMode") or 0)}
-        placed = preview_mod.rule_place(a, comp, rcols, rrows, cached["reflow"], engine=engine)
+        edited_indices = set()
+        for idx_c, gc in enumerate(obj.get("m_gridComponents") or []):
+            if idx_c >= len(stock_comps):
+                edited_indices.add(idx_c)
+            else:
+                sc = stock_comps[idx_c]
+                if gc.get("m_elementID") != sc.get("m_elementID") or gc.get("m_location") != sc.get("m_location"):
+                    edited_indices.add(idx_c)
+
+        unified = nav.compute_composition_placement(
+            self.ws,
+            comp,
+            profile,
+            custom_obj=obj,
+            engine_inst=self,
+            layout_engine=engine,
+            edited_indices=edited_indices,
+            width=width,
+            height=height,
+        )
+        pad = int(unified["padding"])
+        scale = float(unified["scale"])
+        rcols, rrows = int(unified["grid"][0]), int(unified["grid"][1])
+        ui_content_rect = unified["ui_content_rect"]
+        content_rect = unified["content_rect"] if ui_content_rect is not None else None
 
         def px_rect(col, row, w, h):
             px = screen_mod.cell_px(col, row, w, h, padding=pad)
-            if content_rect is not None:
-                return [round(content_rect[0] + px["left"], 1), round(content_rect[1] + px["top"], 1),
-                        round(px["width"], 1), round(px["height"], 1)]
-            return [round(px["left"], 1), round(px["top"], 1), round(px["width"], 1), round(px["height"], 1)]
+            if ui_content_rect is not None:
+                return [
+                    round((ui_content_rect[0] + px["left"]) * scale, 1),
+                    round((ui_content_rect[1] + px["top"]) * scale, 1),
+                    round(px["width"] * scale, 1),
+                    round(px["height"] * scale, 1),
+                ]
+            return [
+                round(px["left"] * scale, 1),
+                round(px["top"] * scale, 1),
+                round(px["width"] * scale, 1),
+                round(px["height"] * scale, 1),
+            ]
 
         surplus = max(0, rcols - design_cols)
         cells_out, slots_out, hosts_out = [], [], []
+        unified_tiles = unified["tiles"]
         for i, comp_cell in enumerate(obj.get("m_gridComponents") or []):
             eid = comp_cell.get("m_elementID")
             loc = comp_cell.get("m_location") or {}
             sx, sy, sw, sh = int(loc.get("x", 0)), int(loc.get("y", 0)), int(loc.get("width", 1)), int(loc.get("height", 1))
             strip = sx + sw >= design_cols
             exp_x, exp_y = sx + (surplus if strip else 0), sy
-            g = placed.get(eid) or {"col": exp_x, "row": exp_y, "w": sw, "h": sh}
-            rx, ry, rw, rh = int(g["col"]), int(g["row"]), int(g["w"]), int(g["h"])
+            ut = unified_tiles[i] if i < len(unified_tiles) else None
+            if ut is not None:
+                rx, ry, rw, rh = [int(v) for v in ut["runtime_grid"]]
+                rect = list(ut["rect"])
+            else:
+                rx, ry, rw, rh = exp_x, exp_y, sw, sh
+                rect = px_rect(rx, ry, rw, rh)
             why = ""
             if ry < exp_y:
                 why = "compacted up to row %d" % ry
@@ -1690,7 +1779,6 @@ class Engine:
                 why = "placed at column %d (runtime strip)" % rx
             elif ry != exp_y:
                 why = "placed at row %d" % ry
-            rect = px_rect(rx, ry, rw, rh)
             rec = {"space": "main", "order": i, "element_id": eid,
                    "stored": {"x": sx, "y": sy, "w": sw, "h": sh},
                    "expected": {"x": exp_x, "y": exp_y, "w": sw, "h": sh},
@@ -1700,11 +1788,12 @@ class Engine:
             hosts_out.append(rec)
 
         slices_obj = obj.get("m_optionalSlices") or {}
+        mini_cells = [{"composition": comp, "cell_index": i, "element_id": c["element_id"], **c["stored"]} for i, c in enumerate(cells_out)]
         placed_main = [{"element_id": c["element_id"], "x": c["x"], "y": c["y"], "w": c["w"], "h": c["h"]} for c in cells_out]
         shared_slots = layoutspace.place_zone_slots(
             preview_mod._optional_slices_from_custom(obj) if hasattr(preview_mod, "_optional_slices_from_custom") else {},
             (design_cols, design_rows), (rcols, rrows),
-            cells=a.cells.get(comp), placed_cells=placed_main, existing_ids={c["element_id"] for c in cells_out},
+            cells=mini_cells, placed_cells=placed_main, existing_ids={c["element_id"] for c in cells_out},
         )
         for zone_key in layoutspace.FILE_ZONES:
             zone_placed = shared_slots.get(zone_key) or []
@@ -1734,7 +1823,7 @@ class Engine:
                 if visible:
                     hosts_out.append(rec)
 
-        uncertain = bool(content_rect is not None and screen_mod.grid_size_uncertain(content_rect[2], content_rect[3], padding=pad))
+        uncertain = bool(ui_content_rect is not None and screen_mod.grid_size_uncertain(ui_content_rect[2], ui_content_rect[3], padding=pad))
         problems = layoutspace.runtime_problems(
             [{"element_id": h["element_id"], "x": h["x"], "y": h["y"], "w": h["w"], "h": h["h"]}
              for h in (cells_out + slots_out)],
@@ -1777,11 +1866,25 @@ class Engine:
             obj = cl.read(base)
         else:
             obj = copy.deepcopy(self._cached_composition_bundle(comp)["object"])
+        missing = [c.get("m_elementID") for c in obj.get("m_gridComponents") or []
+                   if isinstance(c.get("m_elementID"), str) and not (c.get("m_gridElementConfigs") or [])]
+        if missing and not b.get("confirm_repair"):
+            return {"refused": "cells have no embedded tile configuration and the game cannot resolve them: "
+                               + ", ".join(missing),
+                    "repair_offer": {"cells": missing,
+                                     "confirmation": "repair-from-game-data"},
+                    "note": "confirm 'repair-from-game-data' to fill them from the game's own TileDescription data, or restore the owner's file"}
+        repair_report = {"offered": [], "unfilled": []}
+        if missing and b.get("confirm_repair"):
+            from . import config_repair as cr
+            added, unfilled = cr.repair_missing_configs(obj, str(self.cfg.get("aa_dir") or ""), comp)
+            repair_report = {"added": added, "unfilled": unfilled}
         if not cl.apply_canvas_edits(obj, edits, runtime=b.get("runtime")):
             return {"refused": "none of the edited tiles exist in " + comp}
         problems = cl.validate_before_write(obj, comp)
         if problems:
-            return {"refused": "custom layout refused: " + "; ".join(problems)}
+            return {"refused": "custom layout refused: " + "; ".join(problems),
+                    "repair_report": repair_report}
         guard = self._refuse_if_uninstalled_project_tile_ops(project, [obj])
         if guard:
             return {"refused": guard}
@@ -1812,13 +1915,18 @@ class Engine:
         try:
             tx = layouttx.apply(journal, pkg, confirmations=given, running=self.running)
         except layouttx.LayoutTxRefused as e:
-            return {"refused": str(e), "blocked": e.blocked, "required_confirmations": e.confirmations}
+            out = {"refused": str(e), "blocked": e.blocked, "required_confirmations": e.confirmations}
+            if e.recovery:
+                out["recovery"] = e.recovery
+            return out
         if isinstance(tx, dict) and not cl.has_real_references(obj):
             # Information only, never a refusal: a generated file has instanceID 0 for references.
-            # The game resolves tiles by name; ids are a per-session runtime number and cannot survive a restart.
+            # The game resolves tiles by name (ResolveDescriptionKeys, 0x198d4c0); ids are a
+            # per-session runtime number and cannot survive a restart. CL3 B1, JX X1-X3 and E2E1
+            # all loaded generated files with every id at 0.
             tx = dict(tx)
             tx["note"] = ("object reference ids are 0 in this generated file; the game resolves tiles "
-                          "by name and per-session ids are not required.")
+                          "by name (ResolveDescriptionKeys 0x198d4c0) and per-session ids are not required.")
         if b.get("apply_to_breakpoints") and comp.endswith("-Large"):
             base_prefix = comp[:-6]
             all_comps = {c["name"] for c in (self._preview_dump().get("compositions") or ())}
@@ -2294,6 +2402,140 @@ class Engine:
             },
         }
 
+    def nav_tree(self, q, b):
+        from . import nav
+        return nav.build_nav_tree(self.ws, self.cfg)
+
+    def nav_screen(self, q, b):
+        from . import nav
+        p = b or {}
+        return nav.screen_content(self.ws, self.cfg, p.get("panel") or q.get("panel") or "", p.get("profile") or q.get("profile"), p.get("ctx_id") or q.get("ctx_id"))
+
+    def nav_captures_get(self, q, b):
+        return {"captures_dir": str(self.cfg.get("captures_dir") or "")}
+
+    def nav_captures_set(self, q, b):
+        from . import nav
+        val = str((b or {}).get("captures_dir") or "").strip()
+        self.cfg["captures_dir"] = val
+        config.save(self.cfg)
+        nav.clear_caches()
+        count = sum(len({k for k in idx if len(k) == 2}) for idx in [nav._index_captures(val)]) if val else 0
+        return {"captures_dir": val, "captures": count}
+
+    def _tile_vta(self, eid):
+        """The layout row of one tile's own VisualTreeAsset, resolved from the imported dump: a cell
+        element id -> the tile row of that composition cell -> its tile layout -> that layout's GUID;
+        or a layout name directly. Returns {"name", "guid", "bundle"} or None. A cell's AssetRef is
+        not always a VisualTreeAsset, so the tile row is the reliable link."""
+        from . import layout_dump
+        d = layout_dump.load(self.ws)
+        if d is None or not eid:
+            return None
+        want = eid.lower()
+        row = None
+        cell = next((c for c in (d.get("cells") or [])
+                     if (c.get("element_id") or "").lower() == want), None)
+        if cell:
+            trow = next((t for t in (d.get("tiles") or [])
+                         if t.get("composition") == cell.get("composition")
+                         and t.get("cell_index") == cell.get("cell_index")), None)
+            if trow and trow.get("tile_layout_id") is not None:
+                row = next((x for x in (d.get("layouts") or []) if x.get("id") == trow["tile_layout_id"]), None)
+        if not row:
+            row = next((x for x in (d.get("layouts") or []) if (x.get("name") or "").lower() == want), None)
+        if not row or not row.get("name"):
+            return None
+        return {"name": row["name"], "guid": row.get("guid") or "", "bundle": row.get("bundle") or ""}
+
+    def nav_tile_tokens(self, q, b):
+        """The colours that paint the SELECTED tile's own elements, from the tile's real rendered UXML
+        tree: render.layout on the tile's VisualTreeAsset, found through the GridComposition cell's
+        AssetRef GUID and the preload bundle that holds it. Tokens first (the var() references in the
+        computed declarations), then the literal colours, each ordered by how many of the tile's
+        elements it paints, with the rule source (sheet and selector). --none and tokens that resolve
+        to no colour are dropped. Each entry carries the nodes it paints, and the tint uses those."""
+        from . import layout_dump
+        p = b or {}
+        eid = (p.get("element_id") or "").lower()
+        d = layout_dump.load(self.ws)
+        if d is None or not eid:
+            return {"tokens": [], "literals": [], "element_id": eid, "empty_state": "no layout dump imported"}
+        vta = self._tile_vta(eid)
+        if not vta:
+            return {"tokens": [], "literals": [], "element_id": eid, "empty_state": "no stock layout for this tile"}
+        try:
+            r = self.render_layout({}, {"name": vta["name"], "max_nodes": 0})
+        except Exception:
+            return {"tokens": [], "literals": [], "element_id": eid, "empty_state": "the layout could not be rendered"}
+        COLOUR_PROPS = {"color", "background-color", "border-color", "border-top-color", "border-bottom-color",
+                        "border-left-color", "border-right-color", "-unity-text-outline-color",
+                        "-unity-background-image-tint-color"}
+        token_els, literal_els = {}, {}
+
+        def node_id(n):
+            return {"name": n.get("name") or "", "classes": [str(c) for c in (n.get("classes") or [])[:8]]}
+
+        def walk(n):
+            for prop, dd in (n.get("computed") or {}).items():
+                if prop.lower() not in COLOUR_PROPS:
+                    continue
+                toks = dd.get("tokens")
+                val = dd.get("value")
+                src_rule = dd.get("source") or {}
+                if toks:
+                    for tok in toks:
+                        e = token_els.setdefault(tok, {"elements": 0, "source": None, "nodes": []})
+                        e["elements"] += 1
+                        nid = node_id(n)
+                        if len(e["nodes"]) < 40 and nid not in e["nodes"]:
+                            e["nodes"].append(nid)
+                        if not e["source"] and src_rule.get("sheet"):
+                            e["source"] = {"sheet": src_rule.get("sheet"), "selector": src_rule.get("selector"),
+                                           "property": prop}
+                elif val and isinstance(val, str) and val.startswith("#"):
+                    e = literal_els.setdefault(val.upper(), {"elements": 0, "source": None, "nodes": []})
+                    e["elements"] += 1
+                    nid = node_id(n)
+                    if len(e["nodes"]) < 40 and nid not in e["nodes"]:
+                        e["nodes"].append(nid)
+                    if not e["source"] and src_rule.get("sheet"):
+                        e["source"] = {"sheet": src_rule.get("sheet"), "selector": src_rule.get("selector"),
+                                       "property": prop}
+            for c in n.get("children") or []:
+                walk(c)
+
+        walk({"children": r.get("tree") or []})
+
+        def is_colour(v):
+            return isinstance(v, str) and v.strip().lower().startswith(("#", "rgb", "hsl"))
+
+        tokens_out, literals_out = [], []
+        for tok, info in sorted(token_els.items(), key=lambda kv: (-kv[1]["elements"], kv[0])):
+            if tok.lower() == "--none":
+                continue
+            value, resolved = "", {}
+            if self.index:
+                try:
+                    row = self.index.token(tok) or {}
+                    value = row.get("value", "") or ""
+                    resolved = row.get("resolved") or {}
+                except KeyError:
+                    value, resolved = "", {}
+            if self.index and not (resolved.get("rgb") or is_colour(value)):
+                continue            # a token that paints no colour (a keyword, a size, a chained non-colour)
+            tokens_out.append({"name": tok, "elements": info["elements"], "source": info["source"],
+                               "value": value, "resolved": resolved, "nodes": info["nodes"]})
+        for val, info in sorted(literal_els.items(), key=lambda kv: (-kv[1]["elements"], kv[0])):
+            literals_out.append({"hex": val, "elements": info["elements"], "source": info["source"],
+                                 "nodes": info["nodes"]})
+        if not tokens_out and not literals_out:
+            return {"tokens": [], "literals": [], "element_id": eid,
+                    "empty_state": "the tile paints no colour through its stock styles"}
+        return {"tokens": tokens_out, "literals": literals_out, "layout": vta["name"],
+                "guid": vta["guid"], "bundle": r.get("bundle"), "path_id": r.get("path_id"),
+                "element_id": eid}
+
     def playground_screens(self, q, b):
         """The compositions that hold tiles (the screens the canvas can draw and drag on), with their cells
         and per-profile confidence labels: read from the imported dump and parity/measurement tables only."""
@@ -2477,9 +2719,17 @@ class Engine:
                 f.unlink()
         return {"project": project_mod.load(self.ws, b["project"])}
 
-    # ---- live preview loop (disabled in release builds; no inspector plugin shipped)
+    # ---- live preview loop (native skins/<id>-preview + inspector pipe; never touches bundles)
     def inspector_status(self, q, b):
-        return {"online": False, "reason": "Live preview is disabled in release builds"}
+        import importlib
+        try:
+            inspector = importlib.import_module(".inspector", __package__)
+        except ImportError:
+            return {"online": False, "reason": "the inspector pipe is not part of this build"}
+        try:
+            return {"online": True, **inspector.status()}
+        except inspector.Offline as ex:
+            return {"online": False, "reason": str(ex)}
 
     def findings_get(self, q, b):
         """The Session 2 findings (data/findings/session2.json) with which of their screenshots exist in this workspace's game-screens folder: the pictures are named gallery-<theme>-<screen>.png."""
@@ -2507,9 +2757,13 @@ class Engine:
         return gamescreens.remove(self.ws, b["name"])
 
     def preview_live(self, q, b):
+        import importlib
+        try:
+            live = importlib.import_module(".live", __package__)
+        except ImportError:
+            return {"mode": "static", "reason": "the live preview is not part of this build (inspector pipe absent)"}
         p = project_mod.load(self.ws, b["project"])
-        return {"mode": "static", "skin_id": p["name"] + "-preview", "exported": "",
-                "steps": [], "reloaded": False, "reason": "Live preview is disabled in release builds"}
+        return live.run(self.ws, p, self.index, (self.info or {}).get("aa_dir"))
 
     def preview_live_image(self, q, b):
         f = Path(b["path"]).resolve()

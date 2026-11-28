@@ -1,0 +1,14 @@
+E2E1 prediction (written before the launch): render.preview (the app's engine RPC) for the Squad screen at 2560x1440 Small with the scratch project's session, e2e1-20261121
+Session (effective operations): [{"id": "op-20261121T222314Z-9dbb10e0", "kind": "MoveNode", "cell": "Training", "geometry": {"x": 16, "y": 6, "w": 4, "h": 4}}, {"id": "op-20261121T222314Z-130cd6cf", "kind": "MoveNode", "cell": "Atmosphere", "geometry": {"x": 16, "y": 4, "w": 4, "h": 2}}]
+Steps: [{"cell": "Atmosphere", "y": 4, "refused": "a collision needs a deliberate confirm"}, {"cell": "Atmosphere", "y": 10, "refused": null, "recorded": "op-20261121T222314Z-d6f9e195"}, {"cell": "Training", "y": 6, "refused": null, "recorded": "op-20261121T222314Z-9dbb10e0"}, {"cell": "Atmosphere", "y": 4, "refused": null, "recorded": "op-20261121T222314Z-130cd6cf"}]
+Preview: SquadComposition-Large, grid 30x16, ESTIMATE above the largest measured point (1920x1080); the nearest point was measured with Large UI, not the requested S
+
+Every host (UI units):
+HumanActionsControlPanelBlock  col  0 row  0 w 26 h 1  rect [27.6, 97.9, 2116, 66]
+Tactics                        col 26 row  0 w 4 h 4  rect [2159.6, 97.9, 312, 312]
+FirstTeamOverview              col  0 row  1 w 26 h 15  rect [27.6, 179.9, 2116, 1214]
+Atmosphere                     col 26 row  4 w 4 h 2  rect [2159.6, 425.9, 312, 148]
+Training                       col 26 row  6 w 4 h 4  rect [2159.6, 589.9, 312, 312]
+SquadHierachy                  col 26 row 10 w 4 h 2  rect [2159.6, 917.9, 312, 148]
+MedicalCentre                  col 26 row 12 w 4 h 2  rect [2159.6, 1081.9, 312, 148]
+Loans                          col 26 row 14 w 4 h 2  rect [2159.6, 1245.9, 312, 148]

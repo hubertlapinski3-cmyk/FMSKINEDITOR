@@ -1,0 +1,113 @@
+{
+ "targets": {
+  "literal_overlay": {
+   "declaration": {
+    "sheet": "AlwaysAppliedStyleSheet",
+    "bundle": "ui-styles_assets_default.bundle",
+    "selector": ".tactics-overlay-bkg",
+    "property": "background-color",
+    "old": "#00000033",
+    "occurrence": 0,
+    "value_kind": "literal"
+   },
+   "element_reach_expanded": {
+    "TacticsTile_8x4": 0,
+    "TacticsTeamShapeTile_Phone": 0,
+    "TacticsInPossessionTile_Phone_4x4": 0,
+    "TacticsPhasePitchTile": 0,
+    "TacticsInstructionsOutOfPossessionTile_Phone_4x4": 0,
+    "TacticsTile_4x4": 1,
+    "TacticsInstructionsInPossessionTile_Phone_4x4": 0,
+    "TacticsTile_2x2": 0,
+    "TacticsOutOfPossessionTile_Phone_4x4": 0,
+    "TacticsTile_4x2": 0
+   },
+   "total_elements": 1,
+   "screens": 10
+  },
+  "token_base_container": {
+   "declaration": {
+    "sheet": "AlwaysAppliedStyleSheet",
+    "bundle": "ui-styles_assets_default.bundle",
+    "selector": ".layout-tile-tactics .layout-tile-base-container",
+    "property": "background-color",
+    "old": "var(--pitch-tile-default-background)",
+    "occurrence": 0,
+    "value_kind": "var->literal"
+   },
+   "token": "--pitch-tile-default-background",
+   "token_definitions": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "bundle": "ui-styles_assets_default.bundle",
+     "selector": ":root",
+     "property": "--pitch-tile-default-background",
+     "value": "#03614F"
+    }
+   ],
+   "token_reach_declarations": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "bundle": "ui-styles_assets_default.bundle",
+     "selector": ".tactics-pitch-block",
+     "property": "background-color",
+     "value": "var(--pitch-tile-default-background)"
+    },
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "bundle": "ui-styles_assets_default.bundle",
+     "selector": ".layout-tile-tactics .layout-tile-base-container",
+     "property": "background-color",
+     "value": "var(--pitch-tile-default-background)"
+    },
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "bundle": "ui-styles_assets_default.bundle",
+     "selector": ".set-piece-pitch-tile-widget",
+     "property": "background-color",
+     "value": "var(--pitch-tile-default-background)"
+    },
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "bundle": "ui-styles_assets_default.bundle",
+     "selector": ".set-piece-pitch-tile-widget-phone",
+     "property": "background-color",
+     "value": "var(--pitch-tile-default-background)"
+    },
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "bundle": "ui-styles_assets_default.bundle",
+     "selector": ".tactics-collapsable-pitch-container-with-darker-header-borderless",
+     "property": "background-color",
+     "value": "var(--pitch-tile-default-background)"
+    },
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "bundle": "ui-styles_assets_default.bundle",
+     "selector": ".tactics-pitch-tile-background-colour",
+     "property": "background-color",
+     "value": "var(--pitch-tile-default-background)"
+    }
+   ],
+   "element_reach_expanded": {
+    "TacticsTile_8x4": 1,
+    "TacticsTeamShapeTile_Phone": 1,
+    "TacticsInPossessionTile_Phone_4x4": 1,
+    "TacticsPhasePitchTile": 0,
+    "TacticsInstructionsOutOfPossessionTile_Phone_4x4": 1,
+    "TacticsTile_4x4": 1,
+    "TacticsInstructionsInPossessionTile_Phone_4x4": 1,
+    "TacticsTile_2x2": 1,
+    "TacticsOutOfPossessionTile_Phone_4x4": 1,
+    "TacticsTile_4x2": 1
+   },
+   "total_elements": 9,
+   "screens": 10
+  }
+ },
+ "note": "element reach walks the EXPANDED render trees (includes resolved) of every layout that authors layout-tile-tactics; token reach is separate and lists every declaration referencing the token",
+ "supports": {
+  "var_to_literal": true,
+  "whole_value_list": true
+ }
+}

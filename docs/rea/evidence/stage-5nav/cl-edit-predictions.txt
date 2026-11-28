@@ -1,0 +1,24 @@
+CL part B predictions (written before the launch). Edit: in the live custom-layout file PlayerReportOverviewComposition-Large, FItness m_maxSize 4x4 -> 6x4 (one byte). Game stock. Rects in UI units.
+Numbers: skin_editor.render.preview.profile_hosts (rule V5+C2, J4), TacticalEffectiveness shown in the first slot as the custom file has it.
+
+(A) the game applies the file: FItness 6 wide, bottom band at columns 0, 4, 10, 14, 18, 26, TacticalEffectiveness first
+grid 30 cols x 13 rows, content rect [15.6, 273.4, 2468.8, 1074.2]
+PlayerAttributesBlock      col  0 row  0  rect [27.6, 285.4, 2444, 804]
+TacticalEffectiveness      col  0 row 10  rect [27.6, 1105.4, 312, 230]
+FItness                    col  4 row 10  rect [355.6, 1105.4, 476, 230]
+PlayerForm                 col 10 row 10  rect [847.6, 1105.4, 312, 230]
+PlayerTrainingOverview     col 14 row 10  rect [1175.6, 1105.4, 312, 230]
+PlayerSeasonStats          col 18 row 10  rect [1503.6, 1105.4, 640, 230]
+CareerStats                col 26 row 10  rect [2159.6, 1105.4, 312, 230]
+
+(B) no change from H2 (the measured stock layout)
+grid 30 cols x 13 rows, content rect [15.6, 273.4, 2468.8, 1074.2]
+PlayerAttributesBlock      col  0 row  0  rect [27.6, 285.4, 2444, 804]
+TacticalEffectiveness      col  0 row 10  rect [27.6, 1105.4, 312, 230]
+FItness                    col  4 row 10  rect [355.6, 1105.4, 312, 230]
+PlayerForm                 col  8 row 10  rect [683.6, 1105.4, 312, 230]
+PlayerTrainingOverview     col 12 row 10  rect [1011.6, 1105.4, 312, 230]
+PlayerSeasonStats          col 16 row 10  rect [1339.6, 1105.4, 640, 230]
+CareerStats                col 24 row 10  rect [1995.6, 1105.4, 312, 230]
+
+(C) any other layout: no prediction; recorded as measured with every host's rect, column and row.

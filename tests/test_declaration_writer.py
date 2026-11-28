@@ -9,7 +9,7 @@ from skin_editor import index_styles, project, token_patch as tp
 from skin_editor.render.service import Renderer
 import tempfile
 
-SETC = Path(r"__absent_fixture_path__")
+SETC = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\bundle-sets-20261117\set-C-ccf4d25f\StandaloneWindows64")
 
 
 @unittest.skipUnless((SETC / "ui-styles_assets_default.bundle").is_file(), "archived set C not present")

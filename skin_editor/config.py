@@ -13,6 +13,7 @@ DEFAULTS = {
     "platform_folder": "auto",
     "store": "auto",
     "workspace_dir": None,
+    "captures_dir": "",              # optional: folder of ALL1 / user game captures for Game view (UIX1); empty by default
     "skin_backup_dir": None,         # optional: every skin written into the game's skins folder is also copied here (new dated folder per save)
     "vanilla_dir": None,
     "layout_index": None,            # FM27_LayoutMCP's index/layout-vanilla.sqlite (developer-only tool, not shipped); or set FM27_LAYOUT_INDEX

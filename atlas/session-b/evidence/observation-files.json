@@ -1,0 +1,27 @@
+{
+ "capture_ms": {
+  "max": 35.33,
+  "over_4ms": 32,
+  "p50": 0.33,
+  "p95": 0.91,
+  "p99": 1.24
+ },
+ "observations_final_file": 23798,
+ "run1.jsonl": {
+  "bytes": 18176237,
+  "sha256": "ef8602fca7fa427c6cef1901df19688eff78fbf0a8dd52e00d4834e6338f7259"
+ },
+ "run2.jsonl": {
+  "bytes": 20867723,
+  "sha256": "7c8c67fe58f076c7160be5f096d3e9cec8bb37933591fb374aa096bb58780ad7"
+ },
+ "run3.jsonl": {
+  "bytes": 148882126,
+  "sha256": "98b16bf77b3e97ad55adb326a73b775f3863995c61409bb98a52e3a99f1cb764"
+ },
+ "with_plugin_leg_run5.jsonl": {
+  "bytes": 7869103,
+  "observations": 978,
+  "sha256": "acb655015a420239d661a87dcbe7a77cde9498ef773a3f776514915abcc1b796"
+ }
+}

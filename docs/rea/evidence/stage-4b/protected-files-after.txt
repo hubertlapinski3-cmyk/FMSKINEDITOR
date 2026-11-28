@@ -1,0 +1,11 @@
+b4a3efd423a6ae0b 551 skin_editor/uxml.py
+dab2971044bb0bff 303 skin_editor/render/assets.py
+a39d1e30007d31ed 57 skin_editor/render/guids.py
+79301c856ec34196 174 skin_editor/render/layouts.py
+e5595a0024c41dc0 97 skin_editor/render/sheets.py
+20026ca32a15bfaa 644 skin_editor/uidoc/build.py
+51aa2604856ca68b 147 skin_editor/uidoc/model.py
+2bee316166c1c05f 408 tests/test_uidoc.py
+789aa024deb2c133 19 skin_editor/asset_hash.py
+354b32fbe64bb2b0 71 skin_editor/uidoc/composition.py
+2f6ec7f5e3ae858e 150 skin_editor/uidoc/inventory.py

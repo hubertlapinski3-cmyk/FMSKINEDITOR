@@ -14,7 +14,7 @@ from pathlib import Path
 
 from skin_editor import custom_layouts as cl, layout_legality as leg
 
-COPIES = Path(r"__absent_fixture_path__")
+COPIES = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\rea-game-derived\custom-layouts\2026-11-21")
 
 
 def minimal_obj(eid="Happiness", key="Happiness", w=2, h=2):

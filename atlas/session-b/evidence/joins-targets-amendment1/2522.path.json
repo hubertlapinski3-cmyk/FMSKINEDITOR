@@ -1,0 +1,503 @@
+[
+ {
+  "type": "PanelRootElement",
+  "name": "DefaultLayerSettings",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "UIDocumentRootElement",
+  "name": "MainUIDocument-container",
+  "classes": [
+   "unity-ui-document__root"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "Overlay",
+  "classes": [
+   "default-layer-style"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "Panel",
+  "name": "InterfaceColoursPreferencesCard",
+  "classes": [
+   "panel",
+   "panel--visible"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRoot",
+  "name": "ElementBindingRoot",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "Background",
+  "classes": [
+   "sipopup-container",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "FigmaBaseCardTemplate",
+  "classes": [
+   "flex-grow-class",
+   "figma-base-card-modal-surface"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BaseCardTemplateImpl",
+  "name": "CardController",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "a7458d838173c094bb03024493113bb7",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "CardContainer",
+  "classes": [
+   "panel-fade",
+   "sicard-container-large"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "CardContent",
+  "classes": [
+   "row-direction-normal"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingVariables",
+  "name": "SpeakToVariables",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIStyleSetter",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "",
+  "classes": [
+   "flex-grow-class",
+   "speakto-panel-left-aligned"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingVariables",
+  "name": "BindingVariables",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "",
+  "classes": [
+   "layout-card-default-default"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "",
+  "classes": [
+   "figma-base-card-template-inner-frame",
+   "ios-card-styling",
+   "card-template-inner-frame"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SISafeAreaElement",
+  "name": "GridSafeArea",
+  "classes": [
+   "ios-base-card-grid-margin",
+   "flex-grow-class",
+   "align-self-stretch-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ScalableBindableGridLayoutElement",
+  "name": "GridLayout",
+  "classes": [
+   "fm-card-grid-paddings"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRemapper",
+  "name": "",
+  "classes": [
+   "grid-content-wrapper"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "FixedAspectGridLayoutElement",
+  "name": "",
+  "classes": [
+   "si-tile-layout"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIScrollView",
+  "name": "",
+  "classes": [
+   "unity-scroll-view",
+   "unity-scroll-view--scroll",
+   "unity-scroll-view--vertical",
+   "siscrollview"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-and-vertical-scroll-container",
+  "classes": [
+   "unity-scroll-view__content-and-vertical-scroll-container"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-viewport",
+  "classes": [
+   "unity-scroll-view__content-viewport",
+   "unity-scroll-view__content-viewport--vertical"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-container",
+  "classes": [
+   "unity-scroll-view__content-container",
+   "unity-scroll-view__content-container--vertical"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "GridLayoutElementContent",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableVariableSizedGridElement",
+  "name": "InterfaceColoursPreferences",
+  "classes": [
+   "si-tile",
+   "grid-element-scope"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRemapper",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BlockElement",
+  "name": "",
+  "classes": [
+   "grid-element--Block"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingExpect",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "AttributeColoursPreferencesBlock",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIScrollView",
+  "name": "",
+  "classes": [
+   "unity-scroll-view",
+   "unity-scroll-view--scroll",
+   "unity-scroll-view--vertical",
+   "flex-grow-class",
+   "siscrollview"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-and-vertical-scroll-container",
+  "classes": [
+   "unity-scroll-view__content-and-vertical-scroll-container"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-viewport",
+  "classes": [
+   "unity-scroll-view__content-viewport",
+   "unity-scroll-view__content-viewport--vertical"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-container",
+  "classes": [
+   "unity-scroll-view__content-container",
+   "unity-scroll-view__content-container--vertical"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "Attributes",
+  "classes": [
+   "setting_block",
+   "margin-bottom-8",
+   "flex-no-shrink-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRemapper",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "",
+  "classes": [
+   "margin-bottom-global-gap-small"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ComponentElement",
+  "name": "ComponentElement",
+  "classes": [
+   "row-direction-normal"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "RightFrame",
+  "classes": [
+   "row-direction-normal",
+   "flex-grow-class",
+   "align-items-center",
+   "justify-content-end"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "",
+  "classes": [
+   "width-130px"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIEnabled",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableIntEditBox",
+  "name": "thershold-edit-box",
+  "classes": [
+   "navigatable",
+   "bindableeditbox",
+   "bindableinteditbox",
+   "ige-input-rgb",
+   "inputs-text-field-default-small-validation-default-type-filled",
+   "margin-horizontal-global-gap-regular",
+   "flex-no-shrink-class",
+   "align-self-start"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+H2 player-profile launch predictions (committed BEFORE the launch, 2026-11-20).
+
+Offline preview best guess at 2560x1440 Information Display Small:
+- the rich-text link on Squad's "Gregor Kobel" row calls SIText.InvokeLink(0), which the metadata trace ties to
+  PersonReferenceClickedHandler.OpenPersonPanel;
+- the profile panel is guessed to be `PlayerReport`; its serialized composition set is
+  `PlayerReportOverviewCompositionSet`, and the preview selects `PlayerReportOverviewComposition-Large` at
+  breakpoint 3 for 2560 px.
+
+Predictions:
+1. invoke-text-link returns success (LinkHasActions true) and exactly one new panel opens within 5 s.
+2. The new panel is a profile panel; its composition is `PlayerReportOverviewComposition-Large` at breakpoint 3,
+   unless the handler opens PlayerReportPersonal/Performance instead, in which case that panel's Large composition
+   is the result.
+3. The panel's visible tabs include Overview and the usual profile tabs; the measurement records them, not a guess.

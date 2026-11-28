@@ -1,0 +1,251 @@
+{
+ "composition": "SquadComposition-Standard",
+ "size": [
+  1440,
+  900
+ ],
+ "setting": "Large UI",
+ "rule": "token has a definition in ui-styles_assets_common.bundle; referenced directly via var() by the winning declaration of a visible node; ranked by static reach",
+ "candidates": [
+  {
+   "token": "--pitch-tile-default-background",
+   "definitions": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "bundle": "ui-styles_assets_default.bundle",
+     "value": "#03614F"
+    },
+    {
+     "sheet": "FigmaStyleVariables",
+     "bundle": "ui-styles_assets_common.bundle",
+     "value": "#03614F"
+    }
+   ],
+   "referencing": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "rule": 2775,
+     "selector": ".layout-tile-tactics .layout-tile-base-container",
+     "property": "background-color",
+     "value": "var(--pitch-tile-default-background)"
+    }
+   ],
+   "elements": [
+    {
+     "where": "Tactics",
+     "element": "layout-tile-base-container",
+     "type": "VisualElement",
+     "property": "background-color",
+     "area": 0
+    }
+   ],
+   "reach": {
+    "selectors": [
+     {
+      "elements": 0,
+      "layouts": [],
+      "static_lower_bound": true,
+      "selector": ".layout-tile-tactics .layout-tile-base-container"
+     }
+    ],
+    "layouts": [],
+    "elements": 0
+   },
+   "area": 0
+  },
+  {
+   "token": "--theme-core-base-surface-base-default",
+   "definitions": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "bundle": "ui-styles_assets_default.bundle",
+     "value": "var(--colours-alpha-light-14)"
+    },
+    {
+     "sheet": "FigmaStyleVariables",
+     "bundle": "ui-styles_assets_common.bundle",
+     "value": "var(--colours-alpha-light-14)"
+    }
+   ],
+   "referencing": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "rule": 1457,
+     "selector": ".buttons-hybrid-split-button-right",
+     "property": "background-color",
+     "value": "var(--theme-core-base-surface-base-default)"
+    }
+   ],
+   "elements": [
+    {
+     "where": "FirstTeamOverview",
+     "element": "dropdown",
+     "type": "TemplateContainer",
+     "property": "background-color",
+     "area": 0
+    }
+   ],
+   "reach": {
+    "selectors": [
+     {
+      "elements": 7,
+      "layouts": [
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:ActionSplitButtonWidget",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCell",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCellInMatch",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:SquadOverviewTableBlock",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:TeamSquadBlock"
+      ],
+      "static_lower_bound": true,
+      "selector": ".buttons-hybrid-split-button-right"
+     }
+    ],
+    "layouts": [
+     "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:ActionSplitButtonWidget",
+     "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCell",
+     "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCellInMatch",
+     "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:SquadOverviewTableBlock",
+     "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:TeamSquadBlock"
+    ],
+    "elements": 7
+   },
+   "area": 0
+  },
+  {
+   "token": "--theme-core-base-border-base-default",
+   "definitions": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "bundle": "ui-styles_assets_default.bundle",
+     "value": "var(--colours-alpha-light-20)"
+    },
+    {
+     "sheet": "FigmaStyleVariables",
+     "bundle": "ui-styles_assets_common.bundle",
+     "value": "var(--colours-alpha-light-20)"
+    }
+   ],
+   "referencing": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "rule": 1457,
+     "selector": ".buttons-hybrid-split-button-right",
+     "property": "border-top-color",
+     "value": "var(--theme-core-base-border-base-default)"
+    },
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "rule": 1457,
+     "selector": ".buttons-hybrid-split-button-right",
+     "property": "border-right-color",
+     "value": "var(--theme-core-base-border-base-default)"
+    },
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "rule": 1457,
+     "selector": ".buttons-hybrid-split-button-right",
+     "property": "border-bottom-color",
+     "value": "var(--theme-core-base-border-base-default)"
+    },
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "rule": 1457,
+     "selector": ".buttons-hybrid-split-button-right",
+     "property": "border-left-color",
+     "value": "var(--theme-core-base-border-base-default)"
+    }
+   ],
+   "elements": [
+    {
+     "where": "FirstTeamOverview",
+     "element": "dropdown",
+     "type": "TemplateContainer",
+     "property": "border-top-color",
+     "area": 0
+    },
+    {
+     "where": "FirstTeamOverview",
+     "element": "dropdown",
+     "type": "TemplateContainer",
+     "property": "border-right-color",
+     "area": 0
+    },
+    {
+     "where": "FirstTeamOverview",
+     "element": "dropdown",
+     "type": "TemplateContainer",
+     "property": "border-bottom-color",
+     "area": 0
+    },
+    {
+     "where": "FirstTeamOverview",
+     "element": "dropdown",
+     "type": "TemplateContainer",
+     "property": "border-left-color",
+     "area": 0
+    }
+   ],
+   "reach": {
+    "selectors": [
+     {
+      "elements": 7,
+      "layouts": [
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:ActionSplitButtonWidget",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCell",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCellInMatch",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:SquadOverviewTableBlock",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:TeamSquadBlock"
+      ],
+      "static_lower_bound": true,
+      "selector": ".buttons-hybrid-split-button-right"
+     },
+     {
+      "elements": 7,
+      "layouts": [
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:ActionSplitButtonWidget",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCell",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCellInMatch",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:SquadOverviewTableBlock",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:TeamSquadBlock"
+      ],
+      "static_lower_bound": true,
+      "selector": ".buttons-hybrid-split-button-right"
+     },
+     {
+      "elements": 7,
+      "layouts": [
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:ActionSplitButtonWidget",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCell",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCellInMatch",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:SquadOverviewTableBlock",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:TeamSquadBlock"
+      ],
+      "static_lower_bound": true,
+      "selector": ".buttons-hybrid-split-button-right"
+     },
+     {
+      "elements": 7,
+      "layouts": [
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:ActionSplitButtonWidget",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCell",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCellInMatch",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:SquadOverviewTableBlock",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:TeamSquadBlock"
+      ],
+      "static_lower_bound": true,
+      "selector": ".buttons-hybrid-split-button-right"
+     }
+    ],
+    "layouts": [
+     "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:ActionSplitButtonWidget",
+     "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCell",
+     "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:PlayerCellInMatch",
+     "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:SquadOverviewTableBlock",
+     "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload:TeamSquadBlock"
+    ],
+    "elements": 28
+   },
+   "area": 0
+  }
+ ]
+}

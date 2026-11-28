@@ -52,6 +52,7 @@ export function subscribe(on: (type: string, data: any) => void): () => void {
 
 export interface EngineState {
   app_version?: string
+  build?: { commit?: string; built?: string }
   unitypy?: string
   install: { game_dir: string; aa_dir: string; version: string | null } | null
   running: boolean | null
@@ -107,6 +108,7 @@ export const customlayout = {
   rollback: (tx_id: string) => rpc<LayoutTx>('customlayout.rollback', { tx_id }),
   restore_before: (tx_id: string, confirm = false) =>
     rpc<any>('customlayout.restore_before', { tx_id, confirm }),
+  mark_resolved: (tx_id: string) => rpc<any>('customlayout.mark_resolved', { tx_id }),
   recovery_scan: () => rpc<LayoutRecovery[]>('customlayout.recovery_scan', {}),
   base: (composition: string, profile?: string) =>
     rpc<any>('customlayout.base', { composition, ...(profile ? { profile } : {}) }),

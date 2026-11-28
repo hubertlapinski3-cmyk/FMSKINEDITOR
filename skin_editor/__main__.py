@@ -103,7 +103,7 @@ def main(argv=None):
         eng = Engine()
         try:
             res = rpc.invoke(eng, a.method, params)
-            if isinstance(res, dict) and "job" in res and not a.no_wait:
+            if isinstance(res, dict) and isinstance(res.get("job"), str) and not a.no_wait:
                 res = eng.jobs.wait(res["job"]).view()
                 if res["state"] != "done":
                     print(json.dumps(res, indent=1, default=str))

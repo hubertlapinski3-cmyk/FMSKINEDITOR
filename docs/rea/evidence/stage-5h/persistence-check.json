@@ -1,0 +1,207 @@
+{
+ "base": {
+  "project": {
+   "name": "persist-demo",
+   "tokens": [
+    {
+     "token": "--x-test",
+     "value": {
+      "rgb": "#112233",
+      "a": 1.0
+     }
+    }
+   ],
+   "rules": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "selector": ".x-test",
+     "props": {
+      "color": {
+       "rgb": "#FF0000",
+       "a": 1.0
+      }
+     }
+    }
+   ]
+  },
+  "session": {
+   "operations": [
+    "op-20261118T212335Z-a44732fc"
+   ],
+   "history": [
+    "applied"
+   ],
+   "preview": {
+    "seed": "persist",
+    "setting": "Large UI",
+    "width": 1440,
+    "height": 900,
+    "state": "normal",
+    "sim_state": {
+     "game.IsDuringMatch": false,
+     "game.IsFantasyDraftGame": false
+    }
+   }
+  }
+ },
+ "save_as": {
+  "project": {
+   "name": "persist-copy",
+   "tokens": [
+    {
+     "token": "--x-test",
+     "value": {
+      "rgb": "#112233",
+      "a": 1.0
+     }
+    }
+   ],
+   "rules": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "selector": ".x-test",
+     "props": {
+      "color": {
+       "rgb": "#FF0000",
+       "a": 1.0
+      }
+     }
+    }
+   ]
+  },
+  "session": {
+   "operations": [
+    "op-20261118T212335Z-a44732fc"
+   ],
+   "history": [
+    "applied"
+   ],
+   "preview": {
+    "seed": "persist",
+    "setting": "Large UI",
+    "width": 1440,
+    "height": 900,
+    "state": "normal",
+    "sim_state": {
+     "game.IsDuringMatch": false,
+     "game.IsFantasyDraftGame": false
+    }
+   }
+  }
+ },
+ "export_import": {
+  "zip_sha256": "c0507800cf76e1a39b0ce462cd3a646db9f9ac447a1094369dfaf15a94b9b52c",
+  "project": {
+   "name": "persist-import",
+   "tokens": [
+    {
+     "token": "--x-test",
+     "value": {
+      "rgb": "#112233",
+      "a": 1.0
+     }
+    }
+   ],
+   "rules": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "selector": ".x-test",
+     "props": {
+      "color": {
+       "rgb": "#FF0000",
+       "a": 1.0
+      }
+     }
+    }
+   ]
+  },
+  "session": {
+   "operations": [
+    "op-20261118T212335Z-a44732fc"
+   ],
+   "history": [
+    "applied"
+   ],
+   "preview": {
+    "seed": "persist",
+    "setting": "Large UI",
+    "width": 1440,
+    "height": 900,
+    "state": "normal",
+    "sim_state": {
+     "game.IsDuringMatch": false,
+     "game.IsFantasyDraftGame": false
+    }
+   }
+  }
+ },
+ "duplicate": {
+  "project": {
+   "name": "persist-duplicate",
+   "tokens": [
+    {
+     "token": "--x-test",
+     "value": {
+      "rgb": "#112233",
+      "a": 1.0
+     }
+    }
+   ],
+   "rules": [
+    {
+     "sheet": "AlwaysAppliedStyleSheet",
+     "selector": ".x-test",
+     "props": {
+      "color": {
+       "rgb": "#FF0000",
+       "a": 1.0
+      }
+     }
+    }
+   ]
+  },
+  "session": {
+   "operations": [
+    "op-20261118T212335Z-a44732fc"
+   ],
+   "history": [
+    "applied"
+   ],
+   "preview": {
+    "seed": "persist",
+    "setting": "Large UI",
+    "width": 1440,
+    "height": 900,
+    "state": "normal",
+    "sim_state": {
+     "game.IsDuringMatch": false,
+     "game.IsFantasyDraftGame": false
+    }
+   }
+  }
+ },
+ "rebase": {
+  "matched": [
+   "op-20261118T212335Z-c96fa826"
+  ],
+  "ambiguous": [
+   "op-20261118T212335Z-f7450aaa"
+  ],
+  "unresolved": [
+   "op-20261118T212335Z-e3e20413"
+  ]
+ },
+ "rebase_build_refusals": [
+  {
+   "id": "op-20261118T212335Z-f7450aaa",
+   "reason": "stale/unresolved: state is 'stale' (not applied)"
+  },
+  {
+   "id": "op-20261118T212335Z-e3e20413",
+   "reason": "stale/unresolved: state is 'stale' (not applied)"
+  }
+ ],
+ "rebase_applied": [
+  "op-20261118T212335Z-c96fa826"
+ ]
+}

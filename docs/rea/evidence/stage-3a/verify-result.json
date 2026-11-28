@@ -1,0 +1,99 @@
+{
+ "header_src": {
+  "sig": "UnityFS",
+  "fmt": 8,
+  "unity": "5.x.x",
+  "rev": "6000.3.18f1-custom",
+  "size": 9333802,
+  "comp": 2122,
+  "uncomp": 5431,
+  "flags": 579,
+  "compression": 3
+ },
+ "header_out": {
+  "sig": "UnityFS",
+  "fmt": 8,
+  "unity": "5.x.x",
+  "rev": "6000.3.18f1-custom",
+  "size": 9429800,
+  "comp": 2110,
+  "uncomp": 5431,
+  "flags": 579,
+  "compression": 3
+ },
+ "object_count": [
+  10226,
+  10226
+ ],
+ "path_ids_equal": true,
+ "types_equal": true,
+ "raw_bytes_differing_objects": [
+  7179116860271591937
+ ],
+ "typetree_digest_differing_objects": [
+  7179116860271591937
+ ],
+ "first_difference": "/dimensions[0]/value",
+ "target_value_src": {
+  "unit": 1,
+  "value": 36.0
+ },
+ "target_value_out": {
+  "unit": 1,
+  "value": 48.0
+ },
+ "only_that_leaf_changed": true,
+ "cab_names": [
+  "CAB-1ab8e16d7264cd64aba00192bdf91ea2",
+  "CAB-1ab8e16d7264cd64aba00192bdf91ea2"
+ ],
+ "externals": [
+  [
+   "Library/unity default resources",
+   "archive:/CAB-ee9fb57ee732c9abd565f5c4171f2bad/CAB-ee9fb57ee732c9abd565f5c4171f2bad",
+   "archive:/CAB-3334bbe2d7ac7af32e86413e81ff46ff/CAB-3334bbe2d7ac7af32e86413e81ff46ff",
+   "archive:/CAB-37b4fc4cf5d031a8d39aac2dbea3c4b7/CAB-37b4fc4cf5d031a8d39aac2dbea3c4b7",
+   "archive:/CAB-787be361157b246e30d1ff121b0849d1/CAB-787be361157b246e30d1ff121b0849d1",
+   "archive:/CAB-bd31afbc9d2c3c3a71dc92b539300b60/CAB-bd31afbc9d2c3c3a71dc92b539300b60"
+  ],
+  [
+   "Library/unity default resources",
+   "archive:/CAB-ee9fb57ee732c9abd565f5c4171f2bad/CAB-ee9fb57ee732c9abd565f5c4171f2bad",
+   "archive:/CAB-3334bbe2d7ac7af32e86413e81ff46ff/CAB-3334bbe2d7ac7af32e86413e81ff46ff",
+   "archive:/CAB-37b4fc4cf5d031a8d39aac2dbea3c4b7/CAB-37b4fc4cf5d031a8d39aac2dbea3c4b7",
+   "archive:/CAB-787be361157b246e30d1ff121b0849d1/CAB-787be361157b246e30d1ff121b0849d1",
+   "archive:/CAB-bd31afbc9d2c3c3a71dc92b539300b60/CAB-bd31afbc9d2c3c3a71dc92b539300b60"
+  ]
+ ],
+ "serialized_version": [
+  "6000.3f1-custom",
+  "6000.3f1-custom"
+ ],
+ "unity_version": [
+  "6000.3.18f1-custom",
+  "6000.3.18f1-custom"
+ ],
+ "assetbundle_object_equal": true,
+ "assetbundle_container_entries": 10225,
+ "assetbundle_dependencies": [
+  "cab-3334bbe2d7ac7af32e86413e81ff46ff",
+  "cab-37b4fc4cf5d031a8d39aac2dbea3c4b7",
+  "cab-787be361157b246e30d1ff121b0849d1",
+  "cab-bd31afbc9d2c3c3a71dc92b539300b60",
+  "cab-ee9fb57ee732c9abd565f5c4171f2bad"
+ ],
+ "pptr_total": [
+  241061,
+  241061
+ ],
+ "objects_with_pptr_mismatch": 0,
+ "deserialisation_errors_out": [],
+ "sha256": {
+  "src": "1618945bc2fd70fa234d61ee35b4802012b56fdf3b2bbaca062bdaad732059d2",
+  "out": "e6adce40477674d97a8b96dc714f44e07e4ce7ab1fc30aeb264ac9f5fe7a3146"
+ },
+ "sizes": {
+  "src": 9333802,
+  "out": 9429800
+ }
+}

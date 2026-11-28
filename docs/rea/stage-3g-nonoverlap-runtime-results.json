@@ -1,0 +1,183 @@
+{
+  "stage": "3G",
+  "status": "COMPLETE - original bundle restored and verified",
+  "result": "SUCCESS (outcome A): modified composition loaded and Training/Atmosphere exchanged positions; retry-without-CRC supported but not directly observed",
+  "game_build": "27.1.0.2505117",
+  "preflight": {
+    "game_running": false,
+    "steam": {
+      "StateFlags": 4,
+      "UpdateResult": 0,
+      "downloads_pending": false
+    },
+    "launch_options_entries": 0,
+    "verify_build_text_in_localconfig": 0,
+    "shortcut": "steam://rungameid/4530370 (no arguments)",
+    "aa_inventory_equals_stage3e_post_restore": true,
+    "files_in_aa": 590,
+    "inventory": "evidence/stage-3g/preflight-inventory.json"
+  },
+  "hashes": {
+    "original": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "replacement": "9420942fee00dbf9852cc1def96933ed3787aadf41ad2af4623065fb10bcaa84",
+    "catalog.bin": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d"
+  },
+  "install": {
+    "time": "2026-11-18 10:09:45",
+    "installed_sha256": "9420942fee00dbf9852cc1def96933ed3787aadf41ad2af4623065fb10bcaa84",
+    "backup": "Documents/FMSKINSTUDIO/stage3g-backup-20261118T100945/ui-tileslayouts_assets_all.bundle",
+    "backup_sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "backup_verified": true,
+    "only_target_changed": true,
+    "controls_unchanged": [
+      "manifest.dat",
+      "catalog.bin",
+      "catalog.hash",
+      "settings.json",
+      "GameAssembly.dll",
+      "fm.exe",
+      "cache -1323679235.bin",
+      "cache -1323679235.hash"
+    ],
+    "post_install_inventory": "evidence/stage-3g/post-install-inventory.json",
+    "script": "evidence/stage-3g/install_one_bundle.py"
+  },
+  "baseline_used": "Stage 3E: stage3e-baseline7-squad.png / stage3e-baseline7-grid.json (1440x900 windowed, Large UI; build unchanged)",
+  "expected_if_loaded": {
+    "Tactics_y": 108.1,
+    "Atmosphere_y": 436.1,
+    "Training_y": 600.1,
+    "heights": 148,
+    "tiles_overlap": false
+  },
+  "files_modified_besides_target": false,
+  "game_launched_by_assistant": false,
+  "observation": {
+    "launch": "owner launched through Steam about 10:11 (fm.exe pid 22856), 1440x900 windowed, Large UI (screenshot 1440x900); build 27.1.0.2505117; observed 2026-11-18 about 10:12",
+    "crc_mismatch_logged": true,
+    "log_line": "CRC Mismatch. Provided 3949995c, calculated bb1e5719 from data. Will not load AssetBundle 'aa\\StandaloneWindows64\\ui-tileslayouts_assets_all.bundle'",
+    "log_position": "post-Player.log line 25, before the first plugin timestamp (2026-11-18T10:11:10)",
+    "other_new_log_entries": "only memory-unload statistics lines; no second CRC message, no provider/catalog/integrity message, no exception; BepInEx log shows only the known AutoDev self-check warning",
+    "geometry_ui_units_x_y_w_h": {
+      "Tactics": [
+        1018.8,
+        108.1,
+        312.1,
+        312.1
+      ],
+      "Atmosphere": [
+        1018.8,
+        436.4,
+        312.1,
+        148
+      ],
+      "Training": [
+        1018.8,
+        600.5,
+        312.1,
+        148
+      ],
+      "HumanActionsControlPanelBlock": [
+        35.1,
+        108.1,
+        967.6,
+        66.4
+      ],
+      "FirstTeamOverview": [
+        35.1,
+        190.7,
+        967.6,
+        639.4
+      ],
+      "grid": [
+        22.8,
+        96.8,
+        1320.5,
+        745.6
+      ]
+    },
+    "baseline_geometry": {
+      "Training": [
+        1018.8,
+        436.4,
+        312.1,
+        148
+      ],
+      "Atmosphere": [
+        1018.8,
+        600.5,
+        312.1,
+        148
+      ]
+    },
+    "positions_exchanged": true,
+    "both_tiles_present": true,
+    "both_visible": true,
+    "dimensions_unchanged": true,
+    "overlap": false,
+    "atmosphere_found_by_full_scan": "P4/.../1 (fm_find not partial)",
+    "screenshot_confirms": "Dynamics tile directly under Tactics, Training below it",
+    "note_ui_root": "the grid was under root P4 in this launch (P2 in Stage 3E); path found with fm_find",
+    "outcome": "A: both tiles exchange positions and remain visible",
+    "interpretation": "The modified composition was loaded although Unity rejected the CRC-checked load. Strong evidence of a successful load through a no-CRC path (consistent with FM's retry design); the retry itself was not observed in any log",
+    "files": {
+      "stage3g-post-squad.png": "b93ad7d51c9641a0287936f97e31e783f7283eea46f92b8cfb14f47bcb4e7527",
+      "stage3g-post-grid.json": "5438b734190d1d27fb92dbcee477321f21c1dd6599e3b1a4151cc1426af5b77a",
+      "post-Player.log": "305a33092864a2501a65aeaf253bcbf7610b0d641d7d7d1b6a2c319e30a82b60",
+      "post-BepInEx-LogOutput.log": "6ce9895e988a052bb15f34f05f2bafa6632086bee078f3c670f5e88c1c740087"
+    }
+  },
+  "abort_reason": null,
+  "restoration": {
+    "time": "2026-11-18 about 10:15, game closed (no fm.exe)",
+    "restored_sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "restored_equals_original": true,
+    "preflight_vs_post_restore_aa_differences": [],
+    "files_in_aa": 590,
+    "controls_equal_to_preflight": [
+      "manifest.dat",
+      "catalog.bin",
+      "catalog.hash",
+      "settings.json",
+      "GameAssembly.dll",
+      "fm.exe",
+      "cache -1323679235.bin",
+      "cache -1323679235.hash",
+      "target bundle"
+    ],
+    "game_made_changes_to_aa_during_test": [],
+    "cache_dir_listing_unchanged": true,
+    "steam_verification_run": false,
+    "owner_display_note": "the owner returns the display to 2K; the assistant cannot change game settings",
+    "inventories": [
+      "preflight-inventory.json",
+      "post-install-inventory.json",
+      "post-test-inventory.json",
+      "post-restore-inventory.json"
+    ]
+  },
+  "hashes_summary": {
+    "original": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "replacement": "9420942fee00dbf9852cc1def96933ed3787aadf41ad2af4623065fb10bcaa84",
+    "restored": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "catalog.bin_unchanged": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d"
+  },
+  "final_session_log": {
+    "file": "final-session-Player.log",
+    "sha256": "9c4fb5c72073560cc6b04e7b66b826a89ce5912a250612fce1605bfbf6154b2e",
+    "notes": "single CRC Mismatch line (line 24); the shutdown NullReferenceException is also in the stock baseline session"
+  },
+  "only_authorised_file_replaced": true,
+  "supports_no_crc_retry_hypothesis": {
+    "supported": true,
+    "directly_observed": false,
+    "basis": "Unity logged the CRC mismatch for the bundle and refused the checked load; the edited composition nevertheless drove the Squad layout; no other error"
+  },
+  "caveats": [
+    "single run, one edit, one game build (27.1.0.2505117) and one display configuration",
+    "the retry call itself is not logged or observed",
+    "no integrity or BuildVerifier effect was visible; crash-report attribute is not observable here",
+    "a game update will change the catalog and bundle hashes",
+    "the Standard composition only appears at 1440x900 windowed with Large UI, so the edit is not visible at the owner's 2K setting"
+  ]
+}

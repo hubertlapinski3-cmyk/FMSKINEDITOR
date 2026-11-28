@@ -1,0 +1,328 @@
+{
+ "composition": "TacticalPlannerTeamInstructionsTabComposition-Large",
+ "bundle": "ui-tactics_assets_all.bundle",
+ "path_id": 389868929744452623,
+ "composition_level_conditions": [],
+ "composition_level_config_conditions": [],
+ "placement_bindings": [
+  {
+   "element_id": "ClubTeamReport",
+   "conditions": [
+    {
+     "m_path": {
+      "m_path": "game.IsFantasyDraftGame"
+     },
+     "m_inverseCheck": 1
+    }
+   ],
+   "config_conditions": []
+  },
+  {
+   "element_id": "DataHub",
+   "conditions": [
+    {
+     "m_path": {
+      "m_path": "game.IsFantasyDraftGame"
+     },
+     "m_inverseCheck": 1
+    }
+   ],
+   "config_conditions": []
+  },
+  {
+   "element_id": "PhasesAndTeamInstructions",
+   "conditions": [],
+   "config_conditions": []
+  },
+  {
+   "element_id": "TeamInstructionsBlock",
+   "conditions": [],
+   "config_conditions": []
+  },
+  {
+   "element_id": "TeamInstructionsPitch",
+   "conditions": [],
+   "config_conditions": []
+  }
+ ],
+ "c_counts": {
+  "compositions": 1834,
+  "composition_level": 0,
+  "placement_bindings": 6,
+  "optional_slices": 0
+ },
+ "c_examples": [
+  {
+   "composition": "TacticalPlannerTeamInstructionsTabComposition-Large-InMatch",
+   "where": "binding:ClubTeamReport",
+   "conditions": [
+    {
+     "m_path": {
+      "m_path": "game.IsDuringMatch"
+     },
+     "m_inverseCheck": 1
+    },
+    {
+     "m_path": {
+      "m_path": "game.IsFantasyDraftGame"
+     },
+     "m_inverseCheck": 1
+    }
+   ]
+  },
+  {
+   "composition": "TacticalPlannerTeamInstructionsTabComposition-Large-InMatch",
+   "where": "binding:DataHub",
+   "conditions": [
+    {
+     "m_path": {
+      "m_path": "game.IsDuringMatch"
+     },
+     "m_inverseCheck": 1
+    },
+    {
+     "m_path": {
+      "m_path": "game.IsFantasyDraftGame"
+     },
+     "m_inverseCheck": 1
+    }
+   ]
+  },
+  {
+   "composition": "TacticalPlannerTeamInstructionsTabComposition-Standard",
+   "where": "binding:ClubTeamReport",
+   "conditions": [
+    {
+     "m_path": {
+      "m_path": "game.IsDuringMatch"
+     },
+     "m_inverseCheck": 1
+    },
+    {
+     "m_path": {
+      "m_path": "game.IsFantasyDraftGame"
+     },
+     "m_inverseCheck": 1
+    }
+   ]
+  },
+  {
+   "composition": "TacticalPlannerTeamInstructionsTabComposition-Standard",
+   "where": "binding:DataHub",
+   "conditions": [
+    {
+     "m_path": {
+      "m_path": "game.IsDuringMatch"
+     },
+     "m_inverseCheck": 1
+    },
+    {
+     "m_path": {
+      "m_path": "game.IsFantasyDraftGame"
+     },
+     "m_inverseCheck": 1
+    }
+   ]
+  },
+  {
+   "composition": "TacticalPlannerTeamInstructionsTabComposition-Large",
+   "where": "binding:ClubTeamReport",
+   "conditions": [
+    {
+     "m_path": {
+      "m_path": "game.IsFantasyDraftGame"
+     },
+     "m_inverseCheck": 1
+    }
+   ]
+  },
+  {
+   "composition": "TacticalPlannerTeamInstructionsTabComposition-Large",
+   "where": "binding:DataHub",
+   "conditions": [
+    {
+     "m_path": {
+      "m_path": "game.IsFantasyDraftGame"
+     },
+     "m_inverseCheck": 1
+    }
+   ]
+  }
+ ],
+ "team_instructions_b_vs_c": {
+  "TacticalPlannerTeamInstructionsTabComposition-Large": {
+   "B": {
+    "ClubTeamReport": [
+     {
+      "m_path": {
+       "m_path": "game.IsDuringMatch"
+      },
+      "m_inverseCheck": 1
+     },
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ],
+    "DataHub": [
+     {
+      "m_path": {
+       "m_path": "game.IsDuringMatch"
+      },
+      "m_inverseCheck": 1
+     },
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ]
+   },
+   "C": {
+    "ClubTeamReport": [
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ],
+    "DataHub": [
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ]
+   }
+  },
+  "TacticalPlannerTeamInstructionsTabComposition-Standard": {
+   "B": {
+    "ClubTeamReport": [
+     {
+      "m_path": {
+       "m_path": "game.IsDuringMatch"
+      },
+      "m_inverseCheck": 1
+     },
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ],
+    "DataHub": [
+     {
+      "m_path": {
+       "m_path": "game.IsDuringMatch"
+      },
+      "m_inverseCheck": 1
+     },
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ]
+   },
+   "C": {
+    "ClubTeamReport": [
+     {
+      "m_path": {
+       "m_path": "game.IsDuringMatch"
+      },
+      "m_inverseCheck": 1
+     },
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ],
+    "DataHub": [
+     {
+      "m_path": {
+       "m_path": "game.IsDuringMatch"
+      },
+      "m_inverseCheck": 1
+     },
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ]
+   }
+  },
+  "TacticalPlannerTeamInstructionsTabComposition-Large-InMatch": {
+   "B": {
+    "ClubTeamReport": [
+     {
+      "m_path": {
+       "m_path": "game.IsDuringMatch"
+      },
+      "m_inverseCheck": 1
+     },
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ],
+    "DataHub": [
+     {
+      "m_path": {
+       "m_path": "game.IsDuringMatch"
+      },
+      "m_inverseCheck": 1
+     },
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ]
+   },
+   "C": {
+    "ClubTeamReport": [
+     {
+      "m_path": {
+       "m_path": "game.IsDuringMatch"
+      },
+      "m_inverseCheck": 1
+     },
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ],
+    "DataHub": [
+     {
+      "m_path": {
+       "m_path": "game.IsDuringMatch"
+      },
+      "m_inverseCheck": 1
+     },
+     {
+      "m_path": {
+       "m_path": "game.IsFantasyDraftGame"
+      },
+      "m_inverseCheck": 1
+     }
+    ]
+   }
+  }
+ }
+}

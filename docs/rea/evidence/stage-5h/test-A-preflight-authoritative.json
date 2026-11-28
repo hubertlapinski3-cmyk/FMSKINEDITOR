@@ -1,0 +1,30 @@
+{
+ "ready": true,
+ "required_confirmations": [
+  "catalog_crc_mismatch",
+  "manifest_mismatch"
+ ],
+ "warnings": [
+  "catalog_crc_mismatch",
+  "manifest_mismatch"
+ ],
+ "integrity": [
+  {
+   "rel_path": "ui-tileslayouts_assets_all.bundle",
+   "catalog_crc_status": "catalog_crc_mismatch",
+   "manifest_status": "manifest_mismatch",
+   "catalog": {
+    "resolution": "found",
+    "record_offset": null,
+    "stored_crc32": "3949995c",
+    "comparison": "catalog_crc_mismatch"
+   },
+   "manifest_dat": {
+    "entry_status": "manifest_match",
+    "stored_crc32": "2decd7bf",
+    "comparison": "manifest_mismatch"
+   },
+   "source_installation": "preflight (live)"
+  }
+ ]
+}

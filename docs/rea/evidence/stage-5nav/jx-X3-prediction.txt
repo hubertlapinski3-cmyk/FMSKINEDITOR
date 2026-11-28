@@ -1,0 +1,16 @@
+JX X3 prediction (written before the launch), taken from the wired preview with the custom file applied. Game stock. Rects in UI units (SquadScreen content rect [15.6, 85.9, 2468.8, 1319.3]).
+
+X3 (slot replace). m_bottom = SquadHierachy, MedicalCentre, Happiness (Happiness 4x2 at offset y4, replacing Loans), the test E variant B. Test E measured Happiness at 2160.2, 1246.1, 311.5 x 147.5 showing HAPPINESS with Loans gone; SquadHierachy and MedicalCentre unchanged at rows 10 and 12.
+
+Every host (graded against):
+HumanActionsControlPanelBlock  col     0 row      0  rect [27.6, 97.9, 2116, 66]
+Tactics                        col    26 row      0  rect [2159.6, 97.9, 312, 312]
+FirstTeamOverview              col     0 row      1  rect [27.6, 179.9, 2116, 1214]
+Training                       col    26 row      4  rect [2159.6, 425.9, 312, 312]
+Atmosphere                     col    26 row      8  rect [2159.6, 753.9, 312, 148]
+SquadHierachy                  col    26 row     10  rect [2159.6, 917.9, 312, 148]
+MedicalCentre                  col    26 row     12  rect [2159.6, 1081.9, 312, 148]
+Happiness                      col    26 row     14  rect [2159.6, 1245.9, 312, 148]
+
+
+Outcomes: 'shows as predicted' (every host within 1.5 px; the tile text reads HAPPINESS); 'ignored' (the stock layout shows); 'other'.

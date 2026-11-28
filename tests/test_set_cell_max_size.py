@@ -6,7 +6,7 @@ from pathlib import Path
 from skin_editor import build5g, playops
 from skin_editor.render import preview
 
-DUMP = Path(r"__absent_fixture_path__")
+DUMP = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\layout-dumps\layout-dump-C-27.1.0.2505117.json")
 PROFILE = "PlayerReportOverviewComposition-Large"
 
 

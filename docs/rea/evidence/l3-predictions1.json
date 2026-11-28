@@ -1,0 +1,176 @@
+[
+ {
+  "panel": "ClubProfileCard",
+  "candidates": [
+   "ClubProfileCardGridComposition-Large"
+  ],
+  "status": "content rect unknown, predict after measuring the rect only"
+ },
+ {
+  "panel": "ClubScreen",
+  "candidates": [
+   "ClubComposition-Large-FMC",
+   "ClubComposition-Large",
+   "ClubWithoutFinancesTileComposition-Large-FMC",
+   "ClubComposition-Large"
+  ],
+  "status": "content rect unknown, predict after measuring the rect only"
+ },
+ {
+  "panel": "PlayerSearchReport",
+  "candidates": [],
+  "status": "composition not named by the join (no screen_grids row for this panel)"
+ },
+ {
+  "panel": "PortalScreen",
+  "candidates": [
+   "Portal-Large-FMC",
+   "Portal-Large",
+   "PortalUnemployed-Large-FMC",
+   "PortalUnemployed-Large",
+   "InternationalPortalInBetweenCamps-Large-FMC",
+   "InternationalPortalInBetweenCamps-Large",
+   "InternationalPortalInCamp-Large-FMC",
+   "InternationalPortalInCamp-Large",
+   "InternationalPortalInMajorCompetitionComposition-Large-FMC",
+   "InternationalPortalInMajorCompetitionComposition-Large",
+   "InternationalPortalKnockedOutComposition-Large-FMC",
+   "InternationalPortalKnockedOutComposition-Large"
+  ],
+  "status": "content rect unknown, predict after measuring the rect only"
+ },
+ {
+  "panel": "RecruitmentScreen",
+  "candidates": [
+   "RecruitmentSimplifiedComposition-Large",
+   "RecruitmentComposition-Large",
+   "RecruitmentSimplifiedComposition-Large",
+   "RecruitmentMLSComposition-Large",
+   "RecruitmentSimplifiedComposition-Large",
+   "RecruitmentMLS-BComposition-Large",
+   "RecruitmentSimplifiedComposition-Large",
+   "RecruitmentBTeamComposition-Large"
+  ],
+  "status": "content rect unknown, predict after measuring the rect only"
+ },
+ {
+  "panel": "SquadScreen",
+  "candidates": [
+   "SquadComposition-Large",
+   "SquadCompositionFMC-Large"
+  ],
+  "status": "predicted",
+  "rect": [
+   15.6,
+   85.9,
+   2468.8,
+   1319.3
+  ],
+  "predictions": {
+   "SquadComposition-Large": {
+    "grid": [
+     30,
+     16
+    ],
+    "hosts": {
+     "HumanActionsControlPanelBlock": [
+      27.6,
+      97.9,
+      2116,
+      66
+     ],
+     "FirstTeamOverview": [
+      27.6,
+      179.9,
+      2116,
+      1214
+     ],
+     "Tactics": [
+      2159.6,
+      97.9,
+      312,
+      312
+     ],
+     "Training": [
+      2159.6,
+      425.9,
+      312,
+      312
+     ],
+     "Atmosphere": [
+      2159.6,
+      753.9,
+      312,
+      148
+     ]
+    }
+   },
+   "SquadCompositionFMC-Large": {
+    "grid": [
+     30,
+     16
+    ],
+    "hosts": {
+     "SquadDynamics": [
+      1339.6,
+      97.9,
+      312,
+      312
+     ],
+     "Feedback": [
+      1339.6,
+      753.9,
+      312,
+      148
+     ],
+     "FirstTeam": [
+      27.6,
+      97.9,
+      640,
+      804
+     ],
+     "MedicalCentre": [
+      1339.6,
+      425.9,
+      312,
+      312
+     ],
+     "YouthSetup": [
+      683.6,
+      97.9,
+      640,
+      394
+     ],
+     "Loans": [
+      683.6,
+      507.9,
+      640,
+      394
+     ]
+    }
+   }
+  }
+ },
+ {
+  "panel": "TacticalEffectivenessCard",
+  "candidates": [
+   "TacticalEffectivenessGridComposition-Large"
+  ],
+  "status": "content rect unknown, predict after measuring the rect only"
+ },
+ {
+  "panel": "TacticalPlannerTool",
+  "candidates": [],
+  "status": "composition not named by the join (no screen_grids row for this panel)"
+ },
+ {
+  "panel": "TrainingScreen",
+  "candidates": [
+   "TrainingOverviewGridComposition-Large",
+   "TrainingOverviewNationGridComposition-Large",
+   "TrainingScreenGridCompositionFMC-Large",
+   "TrainingScreenInternationalGridCompositionFMC-Large"
+  ],
+  "status": "content rect unknown, predict after measuring the rect only"
+ }
+]

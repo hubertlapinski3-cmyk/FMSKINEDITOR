@@ -1,0 +1,29 @@
+{
+ "package": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\stage5h-packages\\A-squad-standard-swap-1440x900",
+ "package_sha256": "7ff995a80a3385f6020854e6b575fa6638326ff4db3d4fd2b922b9f14e9e6eb2",
+ "bundle": "9420942fee00dbf9852cc1def96933ed3787aadf41ad2af4623065fb10bcaa84",
+ "profile": {
+  "install_id": "9762c3bb3aaf8a94",
+  "game_build": "27.1.0.2505117",
+  "catalog_sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d",
+  "catalog_hash_sha256": "da9456cc6a92f7e35c05b08715c03073427681ffab5ca4363deb37809a5aa092",
+  "manifest_dat_sha256": "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab"
+ },
+ "preflight": {
+  "ready": true,
+  "blocked": [],
+  "required_confirmations": [
+   "catalog_crc_mismatch"
+  ],
+  "warnings": [
+   "catalog_crc_mismatch"
+  ]
+ },
+ "apply": {
+  "tx_id": "20261118T220118Z-d0b84833",
+  "state": "completed",
+  "installed_sha256": "9420942fee00dbf9852cc1def96933ed3787aadf41ad2af4623065fb10bcaa84",
+  "installed_matches_package": true
+ },
+ "rollback_pending": true
+}

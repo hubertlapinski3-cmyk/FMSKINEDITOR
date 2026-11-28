@@ -213,7 +213,7 @@ class ContentAddressedCaches(unittest.TestCase):
             self.assertNotEqual(first_assets, AssetResolver(root, cache)._index_file())
 
 
-ARCHIVE = Path(os.environ.get("UIDOC_ARCHIVE", r"__absent_fixture_path__"))     # the archived bundle sets: the tests never read the live game folder
+ARCHIVE = Path(os.environ.get("UIDOC_ARCHIVE", r"%USERPROFILE%\Documents\FMSKINSTUDIO\bundle-sets-20261117"))     # the archived bundle sets: the tests never read the live game folder
 
 
 def archived(tag):
@@ -223,7 +223,7 @@ def archived(tag):
 
 B_AA = Path(os.environ.get("UIDOC_B_AA") or archived("B"))
 C_AA = Path(os.environ.get("UIDOC_C_AA") or archived("C"))
-C_DUMP = Path(os.environ.get("UIDOC_C_DUMP", r"__absent_fixture_path__"))
+C_DUMP = Path(os.environ.get("UIDOC_C_DUMP", r"%USERPROFILE%\Documents\FMSKINSTUDIO\layout-dumps\layout-dump-C-27.1.0.2505117.json"))
 FIXTURE = Path(__file__).resolve().parent / "fixtures" / "render" / "screen-team-instructions-large" / "fixture.json"
 
 
@@ -237,7 +237,7 @@ def real_doc(aa, dump_, cache, order="natural", label=None):
 def b_dump():
     # the B build needs B's layout dump: the archived copy of the stored dump (the workspace's current.json now
     # holds the C dump since the Stage 5 re-import), with the workspace fallback for machines without the archive
-    archived = Path(os.environ.get("UIDOC_B_DUMP", r"__absent_fixture_path__"))
+    archived = Path(os.environ.get("UIDOC_B_DUMP", r"%USERPROFILE%\Documents\FMSKINSTUDIO\layout-dumps\B-stored-backup-20261117\current.json"))
     if archived.is_file():
         d, _raw = layout_dump.read_file(archived)
         return d

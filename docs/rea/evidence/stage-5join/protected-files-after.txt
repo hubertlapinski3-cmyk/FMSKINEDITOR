@@ -1,0 +1,11 @@
+dab2971044bb0bff97603a8399ec4eccf138944502e88469eb2b291d66b352ea  UNCHANGED  skin_editor\\render\\assets.py
+a39d1e30007d31ed095d601584d600f7890dcec641c09ee29363e99e8f25e11d  UNCHANGED  skin_editor\\render\\guids.py
+79301c856ec34196c9e5db44de0f56a0edbba90cdbc33e379a0ecc037dae870e  UNCHANGED  skin_editor\\render\\layouts.py
+e5595a0024c41dc05d61ce5655c5251cf4324be86327e07afb0d1fb90449a706  UNCHANGED  skin_editor\\render\\sheets.py
+51aa2604856ca68bc9dbb246e2e357e9f564f4b351f8b8ccd048331d4ab26cbe  UNCHANGED  skin_editor\\uidoc\\model.py
+354b32fbe64bb2b0661c4c0355b85e244689a4098c16dd8477de12e6f634592f  UNCHANGED  skin_editor\\uidoc\\composition.py
+b4a3efd423a6ae0bf2bf1bccf55a428175b6aba50db39c01fe2964e5089512c6  UNCHANGED  skin_editor\\uxml.py
+789aa024deb2c133867f1758632229e1259516d13b9d1bd0c073227cdd568e1d  UNCHANGED  skin_editor\\asset_hash.py
+d2b591e61be623495ce689b3f426ce2baee9c4a6750e5766ac3e470c79e9ab5e  EDITED-BY-5C2  skin_editor\\uidoc\\build.py
+51070078a06938f6dae960f865a449fe9f834ae942042c6c617bb14b72a17e0f  EDITED-BY-5C2  skin_editor\\uidoc\\inventory.py
+ee3197891501a9300fad25d8409e0f95ce96228d80eb64539e802375f3dfa611  EDITED-BY-5C2  tests\\test_uidoc.py

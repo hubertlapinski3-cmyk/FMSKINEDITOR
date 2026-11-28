@@ -12,7 +12,7 @@ from pathlib import Path
 
 from skin_editor import bundles, config, layout_dump, layout_scan
 
-ARCHIVE = Path(os.environ.get("UIDOC_ARCHIVE", r"__absent_fixture_path__"))
+ARCHIVE = Path(os.environ.get("UIDOC_ARCHIVE", r"%USERPROFILE%\Documents\FMSKINSTUDIO\bundle-sets-20261117"))
 SETC = Path(os.environ.get("UIDOC_C_AA") or (next(iter(sorted(ARCHIVE.glob("set-C-*"))), Path("missing")) / "StandaloneWindows64"))
 MANIFEST = SETC.parent / "MANIFEST.json"
 BUILD = "27.1.0.2505117"

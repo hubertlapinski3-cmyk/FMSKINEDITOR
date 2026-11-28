@@ -9,7 +9,7 @@ from pathlib import Path
 
 from skin_editor import tiles
 
-ARCHIVE = Path(os.environ.get("UIDOC_ARCHIVE", r"__absent_fixture_path__"))
+ARCHIVE = Path(os.environ.get("UIDOC_ARCHIVE", r"%USERPROFILE%\Documents\FMSKINSTUDIO\bundle-sets-20261117"))
 SETC = Path(os.environ.get("UIDOC_C_AA") or (next(iter(sorted(ARCHIVE.glob("set-C-*"))), Path("missing")) / "StandaloneWindows64"))
 TILES = SETC / "ui-tileslayouts_assets_all.bundle"
 COMP_PATH_ID = "4181126630784745451"
@@ -98,7 +98,7 @@ class AddCellWriter(unittest.TestCase):
     def test_launch_2_bundle_leaf_diff_is_only_the_swapped_slices(self):
         import hashlib
         import UnityPy
-        built = Path(r"__absent_fixture_path__"
+        built = Path(r"%USERPROFILE%\AppData\Local\FM27SkinEditor\build\scanner-part2-reorder"
                      r"\20261120T161249Z\ui-tileslayouts_assets_all.bundle")
         h = hashlib.sha256(built.read_bytes()).hexdigest()
         self.assertEqual(h, "90cb8e4c0e30de4d603488ea04699d3c523afb0919cadca029bd0ccbfba63592")

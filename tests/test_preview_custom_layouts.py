@@ -7,8 +7,8 @@ from pathlib import Path
 from skin_editor import custom_layouts as cl
 from skin_editor.render import one_rule, preview, screen
 
-DUMP = Path(r"__absent_fixture_path__")
-COPIES = Path(r"__absent_fixture_path__")
+DUMP = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\layout-dumps\layout-dump-C-27.1.0.2505117.json")
+COPIES = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\rea-game-derived\custom-layouts\2026-11-21")
 PROFILE = "PlayerReportOverviewComposition-Large"
 ORDER = ["TacticalEffectiveness", "FItness", "PlayerForm", "PlayerTrainingOverview", "PlayerSeasonStats", "CareerStats"]
 

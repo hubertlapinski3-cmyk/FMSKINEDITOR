@@ -1,0 +1,77 @@
+{
+ "measured_source": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\uidoc-outputs\\identity-tier2-B-to-C-20261117.json",
+ "results": [
+  {
+   "scope": "team_instructions",
+   "rebase_report": {
+    "layouts": 8,
+    "named_B": 49,
+    "resolved": 44,
+    "ambiguous": 5,
+    "unresolved": 0,
+    "resolved_share_of_B_named": 0.898
+   },
+   "measured": {
+    "layouts": 8,
+    "named_B": 49,
+    "resolved": 44,
+    "ambiguous": 5,
+    "unresolved": 0,
+    "resolved_share_of_B_named": 0.898
+   },
+   "match": true,
+   "seconds": 0.1,
+   "matched_tiers": {
+    "2": 44
+   }
+  },
+  {
+   "scope": "shape_changed_layouts",
+   "rebase_report": {
+    "layouts": 983,
+    "named_B": 19894,
+    "resolved": 12550,
+    "ambiguous": 6965,
+    "unresolved": 379,
+    "resolved_share_of_B_named": 0.6308
+   },
+   "measured": {
+    "layouts": 983,
+    "named_B": 19894,
+    "resolved": 12550,
+    "ambiguous": 6965,
+    "unresolved": 379,
+    "resolved_share_of_B_named": 0.6308
+   },
+   "match": true,
+   "seconds": 0.8,
+   "matched_tiers": {
+    "2": 12550
+   }
+  },
+  {
+   "scope": "all_common_layouts",
+   "rebase_report": {
+    "layouts": 7442,
+    "named_B": 71506,
+    "resolved": 47789,
+    "ambiguous": 23338,
+    "unresolved": 379,
+    "resolved_share_of_B_named": 0.6683
+   },
+   "measured": {
+    "layouts": 7442,
+    "named_B": 71506,
+    "resolved": 47789,
+    "ambiguous": 23338,
+    "unresolved": 379,
+    "resolved_share_of_B_named": 0.6683
+   },
+   "match": true,
+   "seconds": 2.3,
+   "matched_tiers": {
+    "2": 47789
+   }
+  }
+ ]
+}

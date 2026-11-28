@@ -1,0 +1,488 @@
+{
+  "stage": "3E",
+  "status": "COMPLETE - original bundle restored and verified",
+  "result": "ABORTED (outcome E: unexpected tile disappearance) - with substantive findings; the intended geometry change was not observed",
+  "reason": "baseline captured, but the geometry matches SquadComposition-Large (breakpoint 3). The replacement edits SquadComposition-Standard only, so at this window size/UI scale no visible change is expected (outcome D). Section 4 requires stopping when Standard cannot be confirmed",
+  "game_build": "27.1.0.2505117",
+  "steam_appid": 4530370,
+  "preflight": {
+    "game_process_running": false,
+    "steam_state": {
+      "StateFlags": 4,
+      "UpdateResult": 0,
+      "downloading_dir_empty": true,
+      "BytesToDownload_equals_Downloaded": true,
+      "auto_update_behavior": 0,
+      "note": "Steam client running; an auto-update could still start if a new build appears"
+    },
+    "launch_options": {
+      "localconfig_LaunchOptions_entries": 0,
+      "verify_build_occurrences_in_localconfig": 0,
+      "shortcuts": "Desktop and Start Menu .url files are plain steam://rungameid/4530370 without arguments",
+      "verify_build_ruled_out": true,
+      "caveat": "command line not observed at runtime; doorstop_config.ini adds no game arguments as far as read"
+    },
+    "hashes_match_expected": {
+      "target bundle": true,
+      "catalog.bin": true,
+      "manifest.dat": true,
+      "cache -1323679235.bin": true,
+      "cache -1323679235.hash": true,
+      "catalog.hash": true
+    },
+    "replacement_bundle": {
+      "path": "Documents/FMSKINSTUDIO/stage3b-test-bundles/composition/ui-tileslayouts_assets_all.bundle",
+      "sha256": "ec4876b29de9f1a6b33ef19f5901c3d07a6552687233e557c286b80559478b31",
+      "size": 941549,
+      "matches_expected": true
+    },
+    "aa_files_inventoried": 590,
+    "inventory": "docs/rea/evidence/stage-3e/preflight-inventory.json",
+    "baseline_captured": true,
+    "breakpoint_confirmed": true
+  },
+  "files_modified": false,
+  "game_launched_by_assistant": false,
+  "catalog_modified": false,
+  "backup_created": false,
+  "bundle_installed": false,
+  "next": "owner closes FM27 (keep the 1440x900 windowed Large setting); assistant confirms no process, re-runs inventory, backs up, installs, verifies, stops at the launch checkpoint",
+  "baseline": {
+    "taken": "2026-11-18 09:40",
+    "game_build": "27.1.0.2505117",
+    "unity": "6000.3.18f1-custom",
+    "fm_pid": 23712,
+    "inspector_plugin": "0.2.2",
+    "screenshot": {
+      "file": "docs/rea/evidence/stage-3e/stage3e-baseline-squad.png",
+      "size_px": [
+        2560,
+        1440
+      ],
+      "sha256": "536e784732d2ae08c6f6b2c3330b0e4d2a3c51d38be547d5ada8496a0b0386d5"
+    },
+    "inspector_files": [
+      "stage3e-baseline-grid.json (fm_dump_tree of the grid, depth 2)",
+      "baseline-get_screen.json (first 400 visible nodes)"
+    ],
+    "logs": {
+      "Player.log": {
+        "file": "baseline-Player.log",
+        "sha256": "b73421a3eb774e3d6952ff3688872cd927b7cc3e2a40b616bc1381b9dcae2b45",
+        "saved": "2026-11-18 09:41 (game running)"
+      },
+      "BepInEx LogOutput.log": {
+        "file": "baseline-BepInEx-LogOutput.log",
+        "sha256": "cbc1f46da9d3b4aa20de144cada8d34ad866f86edda0b1aec74748720ceb0111"
+      }
+    },
+    "grid_element_bounds_ui_units_x_y_w_h": {
+      "Tactics": [
+        2160.2,
+        97.7,
+        311.5,
+        311.5
+      ],
+      "Training": [
+        2160.2,
+        425.8,
+        311.5,
+        311.5
+      ],
+      "Atmosphere": [
+        2160.2,
+        753.9,
+        311.5,
+        147.5
+      ],
+      "HumanActionsControlPanelBlock": [
+        28.3,
+        97.7,
+        2115.2,
+        66.4
+      ],
+      "FirstTeamOverview": [
+        28.3,
+        179.7,
+        2115.2,
+        1213.9
+      ]
+    },
+    "grid_path": "P2/0/4/0/0/0/0/0/0/0/1/0/0/0/0 (VisualElement#GridLayoutElementContent, bounds 15.6, 85.9, 2468.8 x 1319.3)",
+    "row_pitch_ui_units": 82.0,
+    "composition_match": {
+      "observed": "Tactics 4 rows at row 0; Training 4 rows tall at row 4; Atmosphere 2 rows at row 8; HumanActions 1 row; right column starts at the right edge",
+      "SquadComposition-Large": "Tactics (16,0,4,4), Training (16,4,4,4), Atmosphere (16,8,4,2): matches",
+      "SquadComposition-Standard": "Training (12,4,4,2), Atmosphere (12,6,4,2): does not match (Training would be 2 rows tall, Atmosphere at row 6)",
+      "conclusion": "active composition = Large (breakpoint 3)"
+    },
+    "expected_standard_baseline_not_observed": "Training y=4 h=2 and Atmosphere y=6 (about y 425.8 and 589.9 UI units at this scale)"
+  },
+  "baseline_attempt_2": {
+    "taken": "2026-11-18 (after owner set Medium UI)",
+    "files": [
+      "evidence/stage-3e/stage3e-baseline2-grid.json",
+      "evidence/stage-3e/stage3e-baseline2-squad.png"
+    ],
+    "bounds_ui_units": {
+      "grid": [
+        16.3,
+        93.1,
+        2057.3,
+        1074.4
+      ],
+      "Tactics": [
+        1750.4,
+        105.3,
+        311.9,
+        311.9
+      ],
+      "Training": [
+        1750.4,
+        433.5,
+        311.9,
+        311.9
+      ],
+      "Atmosphere": [
+        1750.4,
+        761.7,
+        311.9,
+        147.8
+      ],
+      "SquadHierachy": [
+        1750.4,
+        925,
+        311.9,
+        148.6
+      ],
+      "HumanActionsControlPanelBlock": [
+        27.8,
+        105.3,
+        1706.3,
+        66.1
+      ],
+      "FirstTeamOverview": [
+        27.8,
+        187,
+        1706.3,
+        968.3
+      ]
+    },
+    "composition": "still Large (Training 4 rows tall, Atmosphere at row 8); not Standard",
+    "left_tile_width_columns_estimate": "about 21 (was about 26), so the grid is narrower but not yet at the Standard breakpoint"
+  },
+  "baseline_attempt_3": {
+    "owner_setting": "2K, Large UI",
+    "files": [
+      "evidence/stage-3e/stage3e-baseline3-grid.json",
+      "evidence/stage-3e/stage3e-baseline3-squad.png"
+    ],
+    "bounds_ui_units": {
+      "grid": [
+        15.8,
+        101.1,
+        1648.5,
+        828.2
+      ],
+      "Tactics": [
+        1340.1,
+        112.9,
+        311.7,
+        312.4
+      ],
+      "Training": [
+        1340.1,
+        441,
+        311.7,
+        311.7
+      ],
+      "Atmosphere": [
+        1340.1,
+        769.1,
+        311.7,
+        147.7
+      ],
+      "HumanActionsControlPanelBlock": [
+        28.2,
+        112.9,
+        1296.1,
+        66.3
+      ],
+      "FirstTeamOverview": [
+        28.2,
+        194.9,
+        1296.1,
+        721.9
+      ]
+    },
+    "composition": "still Large: Training 4 rows, Atmosphere at row 8. Left block is exactly 16 columns, so the grid is at Large's natural 20x10 size; one more step down in available space should select Standard (12+4 columns, 8 rows)"
+  },
+  "baseline_attempt_4": {
+    "owner_setting": "1920x1080, Large UI",
+    "files": [
+      "evidence/stage-3e/stage3e-baseline4-grid.json",
+      "evidence/stage-3e/stage3e-baseline4-squad.png"
+    ],
+    "observation": "grid geometry in UI units identical to 2560x1440 Large (grid 1648.5 x 828.6, Training 312.4 tall, Atmosphere at row 8): window size at 16:9 does not change the layout; UI scale setting does",
+    "composition": "still Large",
+    "hypothesis_unverified": "breakpoint follows available grid columns (about 20 at Large/16:9). A narrower aspect ratio (16:10, about 18 columns) at Large UI may select Standard (16 columns)"
+  },
+  "baseline_attempt_5": {
+    "owner_setting": "1024x768",
+    "files": [
+      "evidence/stage-3e/stage3e-baseline5-grid.json",
+      "evidence/stage-3e/stage3e-baseline5-squad.png"
+    ],
+    "bounds_ui_units": {
+      "grid": [
+        16,
+        95,
+        992,
+        664
+      ],
+      "Tactics": [
+        28,
+        599,
+        312,
+        148
+      ],
+      "Training": [
+        356,
+        599,
+        312,
+        148
+      ],
+      "Atmosphere": [
+        684,
+        599,
+        312,
+        148
+      ],
+      "HumanActionsControlPanelBlock": [
+        28,
+        107,
+        968,
+        66
+      ],
+      "FirstTeamOverview": [
+        28,
+        189,
+        968,
+        394
+      ]
+    },
+    "composition": "SquadComposition-Small (breakpoint 1): Tactics, Training, Atmosphere side by side in one row at the bottom (bundle: Tactics (0,6), Training (4,6), Atmosphere (8,6), each 4x2; Overview 12x5). Not Standard",
+    "inference": "1024x768 (4:3, 12 columns x 8 rows) -> Small; 16:9 at >=1080p (20 x 10) -> Large; Standard (16 x 8) should lie between: 16:10 at 1080p-class scale. Unverified"
+  },
+  "baseline_attempt_6": {
+    "owner_setting": "1920x1200 windowed, Large UI",
+    "files": [
+      "evidence/stage-3e/stage3e-baseline6-grid.json",
+      "evidence/stage-3e/stage3e-baseline6-squad.png"
+    ],
+    "bounds_ui_units": {
+      "grid": [
+        15.7,
+        112.9,
+        1648.5,
+        910
+      ],
+      "Tactics": [
+        1339.6,
+        124.2,
+        312.4,
+        312.4
+      ],
+      "Training": [
+        1339.6,
+        452.4,
+        312.4,
+        312.4
+      ],
+      "Atmosphere": [
+        1339.6,
+        780.5,
+        312.4,
+        147.9
+      ]
+    },
+    "composition": "still Large. Grid width identical (1648.5) at 1920x1080, 1920x1200 and 2560x1440, so the grid width in UI units depends on window WIDTH (scale = width/~1680 above ~1680 px), not height or aspect",
+    "inference": "below ~1680 px width the scale stays 1.0 (1024 px -> 992-unit grid, Small). Standard (16 columns, grid about 1300-1600 units) should appear at window widths of about 1400-1600 px. Unverified"
+  },
+  "baseline_final": {
+    "window": "1440x900 windowed",
+    "ui_setting": "Large",
+    "composition": "SquadComposition-Standard (breakpoint 2)",
+    "bounds_ui_units": {
+      "grid": [
+        22.8,
+        96.8,
+        1320.5,
+        745.6
+      ],
+      "Tactics": [
+        1018.8,
+        108.1,
+        312.1,
+        312.1
+      ],
+      "Training": [
+        1018.8,
+        436.4,
+        312.1,
+        148
+      ],
+      "Atmosphere": [
+        1018.8,
+        600.5,
+        312.1,
+        148
+      ],
+      "HumanActionsControlPanelBlock": [
+        35.1,
+        108.1,
+        967.6,
+        66.4
+      ],
+      "FirstTeamOverview": [
+        35.1,
+        190.7,
+        967.6,
+        639.4
+      ]
+    },
+    "row_pitch": 82.0,
+    "grid_top_y": 108.1,
+    "match": "Training row 4 (108.1+4*82=436.1), 2 rows tall; Atmosphere row 6 (600.1), 2 rows; Tactics row 0, 4 rows; Human actions 12 columns wide: matches SquadComposition-Standard (Training (12,4,4,2), Atmosphere (12,6,4,2))",
+    "expected_after_replacement": "Training top y about 518.4 (row 5) with height 148, overlapping Atmosphere (top 600.5) by about 66 units; other tiles unchanged",
+    "files": {
+      "screenshot": "stage3e-baseline7-squad.png",
+      "grid": "stage3e-baseline7-grid.json",
+      "Player.log": "baseline-final-Player.log",
+      "BepInEx": "baseline-final-BepInEx-LogOutput.log"
+    },
+    "hashes": {
+      "screenshot": "6f427bd0c14a6d996620354197d1c02ab47eb2d1be3f8d61c9eb7e3deb33ae7e",
+      "grid": "44fc777b21a2753a70f7ea64ce04174ed8e84286a9c551ec8b4be27f3d984d37",
+      "Player.log": "ab00b48d07e6ab0b9dce731a1c807f401249bc1b14d28aceabfac4f83c893c16",
+      "BepInEx": "cbc1f46da9d3b4aa20de144cada8d34ad866f86edda0b1aec74748720ceb0111"
+    },
+    "note": "the Player.log copy was taken while the game was running; the post-test comparison must use only new entries"
+  },
+  "install": {
+    "time": "2026-11-18 09:54:44",
+    "installed_bundle": "fm_Data/StreamingAssets/aa/StandaloneWindows64/ui-tileslayouts_assets_all.bundle",
+    "installed_sha256": "ec4876b29de9f1a6b33ef19f5901c3d07a6552687233e557c286b80559478b31",
+    "backup": "Documents/FMSKINSTUDIO/stage3e-backup-20261118T095444/ui-tileslayouts_assets_all.bundle",
+    "backup_sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "backup_verified": true,
+    "only_target_changed": true,
+    "controls_unchanged": [
+      "manifest.dat",
+      "catalog.bin",
+      "catalog.hash",
+      "settings.json",
+      "GameAssembly.dll",
+      "fm.exe",
+      "cache -1323679235.bin",
+      "cache -1323679235.hash"
+    ],
+    "inventories": [
+      "evidence/stage-3e/pre-install-inventory.json",
+      "evidence/stage-3e/post-install-inventory.json"
+    ],
+    "script": "evidence/stage-3e/install_one_bundle.py"
+  },
+  "observation": {
+    "launch": "owner launched through Steam at about 09:56 (new fm.exe pid 4920), 1440x900 windowed, Large UI; owner also opened Preferences (screenshot of the dialog showed 1440x900 / Windowed / Information Display Large / Text Scaling Larger)",
+    "crc_mismatch_logged": true,
+    "log_line": "CRC Mismatch. Provided 3949995c, calculated 71f3eb63 from data. Will not load AssetBundle 'aa\\StandaloneWindows64\\ui-tileslayouts_assets_all.bundle'",
+    "log_position": "Player.log line 24, before the first plugin timestamp (2026-11-18T09:56:36); the Unity text matches the prediction from memory",
+    "other_new_log_entries": "none relevant: no second CRC message, no Addressables provider failure, no catalog error, no integrity message; only the usual theme-style-sheet warnings, backtrace network errors and the AutoDev self-check warning that were also in earlier logs",
+    "second_load_attempt_logged": false,
+    "training_geometry": {
+      "baseline": [
+        1018.8,
+        436.4,
+        312.1,
+        148
+      ],
+      "after": [
+        1018.8,
+        436.4,
+        312.1,
+        148
+      ],
+      "moved_to_row_5": false
+    },
+    "unexpected": "the Atmosphere (Dynamics) tile is missing: absent from the grid dump taken twice and from a full UI-tree scan (fm_find, not partial); present in baseline dumps and in the baseline screenshot",
+    "other_tiles": "Tactics, HumanActionsControlPanelBlock and FirstTeamOverview bounds identical to baseline",
+    "classification": "not A or B (Training did not move); matches C (CRC mismatch logged, intended geometry not observed) with an unexpected change (Atmosphere missing); treated as outcome E (unexpected behaviour) -> restore",
+    "interpretation": "Unity refused the CRC-checked load, as predicted. The absence of any later error is consistent with a successful no-CRC retry, but no log line proves a retry. A tile disappearing while the Training tile stays at row 4 is consistent with the modified composition having been loaded and the layout resolving the Training/Atmosphere overlap by dropping Atmosphere; this is a hypothesis, not established. Atmosphere could be missing for another reason.",
+    "supports_retry_hypothesis": "weakly: CRC mismatch confirmed enforced by Unity; no subsequent load failure; a composition-driven change (missing tile) appeared. Not proven",
+    "files": {
+      "stage3e-post-squad.png": "b96c3d70a4b00e420d639c97a909b65ab6d0a481496f77e0730e39d323933049",
+      "stage3e-post-grid.json": "b46440cf8d8ec00bf9727efb45ce7120bbff661c84f08dadb5aae304fd5bdab2",
+      "stage3e-post2-grid.json": "11d7106fd7586544bf96fc6dbee87a311f1f66543b613ebdc585b979da5b095d",
+      "post-Player.log": "86f09c881d14fb001b9fb2a644276b93a9bd1dd71107efbcd29200caee6df856",
+      "post-BepInEx-LogOutput.log": "0c3e84df83c0c782e7bf04a06252cdf8c76ecbc8047a8e03a7e536368e253d34"
+    }
+  },
+  "restoration": {
+    "time": "2026-11-18 about 10:02, game closed (no fm.exe)",
+    "restored_sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "restored_equals_original": true,
+    "preflight_vs_post_restore_aa_differences": [],
+    "controls_equal_to_preflight": [
+      "manifest.dat",
+      "catalog.bin",
+      "catalog.hash",
+      "settings.json",
+      "GameAssembly.dll",
+      "fm.exe",
+      "cache -1323679235.bin",
+      "cache -1323679235.hash",
+      "target bundle"
+    ],
+    "game_made_changes_to_aa_during_test": [],
+    "cache_dir_listing_unchanged": true,
+    "inventories": [
+      "preflight-inventory.json",
+      "pre-install-inventory.json",
+      "post-install-inventory.json",
+      "post-test-inventory.json",
+      "post-restore-inventory.json"
+    ],
+    "steam_verification_run": false
+  },
+  "hashes_summary": {
+    "original": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "replacement": "ec4876b29de9f1a6b33ef19f5901c3d07a6552687233e557c286b80559478b31",
+    "restored": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "catalog.bin_unchanged": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d"
+  },
+  "final_session_log": {
+    "file": "final-session-Player.log",
+    "sha256": "e5ca9061aab58db38f5d0c2637f2be967e4ca69e306993ad35014e80d427bf1e",
+    "notes": "same single CRC Mismatch line; shutdown NullReferenceException in ColourSpaceConverter.OnDisable also appears in the stock baseline session, so it is pre-existing noise"
+  },
+  "only_authorised_file_replaced": true,
+  "findings": {
+    "unity_enforces_catalog_crc": true,
+    "crc_mismatch_text": "CRC Mismatch. Provided 3949995c, calculated 71f3eb63 from data. Will not load AssetBundle '<path>'",
+    "retry_without_crc_logged": false,
+    "retry_proven": false,
+    "no_later_load_error": true,
+    "game_started_and_squad_screen_rendered": true,
+    "integrity_or_modified_message": false,
+    "catalog_or_startup_failure": false,
+    "intended_change_observed": false,
+    "unexpected_change": "Atmosphere (Dynamics) tile absent from the Squad grid and UI tree",
+    "supports_retry_hypothesis": "partial: mismatch enforced; no failure afterwards; a composition-driven side effect appeared; not proven that the modified composition was loaded"
+  },
+  "next_decision_for_owner": [
+    "whether to investigate why Atmosphere disappeared (overlap handling of the edited composition is the leading hypothesis) with a non-overlapping edit such as swapping Training and Atmosphere positions, built offline first",
+    "whether to read the retry/completion code (RetryingProviderOperation) before another trial",
+    "no second test is run without a separate approval"
+  ]
+}

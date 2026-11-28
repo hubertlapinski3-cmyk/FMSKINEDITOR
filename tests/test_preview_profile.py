@@ -5,7 +5,7 @@ from pathlib import Path
 
 from skin_editor.render import preview, screen
 
-DUMP = Path(r"__absent_fixture_path__")
+DUMP = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\layout-dumps\layout-dump-C-27.1.0.2505117.json")
 
 MEASURED = {
     "PlayerAttributesBlock": [28.3, 286.1, 2443.4, 803.7],

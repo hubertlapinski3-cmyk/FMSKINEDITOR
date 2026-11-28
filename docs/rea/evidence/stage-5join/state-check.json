@@ -1,0 +1,58 @@
+{
+ "state_options": [
+  {
+   "state": "normal",
+   "label": "normal",
+   "evidence": "always offered"
+  },
+  {
+   "state": "hover",
+   "label": "hover",
+   "evidence": "offered: a normal interaction state"
+  },
+  {
+   "state": "pressed",
+   "label": "pressed / active",
+   "evidence": "offered: a normal interaction state"
+  },
+  {
+   "state": "checked",
+   "label": "checked",
+   "evidence": "the sheets declare a :checked rule"
+  },
+  {
+   "state": "selected",
+   "label": "selected",
+   "evidence": "the sheets declare a :selected rule"
+  },
+  {
+   "state": "focus",
+   "label": "focus",
+   "evidence": "the sheets declare a :focus rule"
+  }
+ ],
+ "states_requested": [
+  "hover",
+  "pressed"
+ ],
+ "per_host": {
+  "host0": {
+   "nodes": 19,
+   "with_states": 19,
+   "state_properties": 1,
+   "rules": 1
+  },
+  "host1": {
+   "nodes": 20,
+   "with_states": 20,
+   "state_properties": 1,
+   "rules": 1
+  }
+ },
+ "rules_total": {
+  "nodes": 230,
+  "with_states": 230,
+  "state_properties": 27,
+  "rules": 9
+ }
+}

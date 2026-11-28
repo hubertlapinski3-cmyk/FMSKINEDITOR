@@ -1,0 +1,51 @@
+{
+ "tx_id": "20261118T220118Z-d0b84833",
+ "rollback": {
+  "tx_id": "20261118T220118Z-d0b84833",
+  "install_id": "9762c3bb3aaf8a94",
+  "package_id": null,
+  "package_schema": null,
+  "package_dir": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\stage5h-packages\\A-squad-standard-swap-1440x900",
+  "project": null,
+  "game_build": "27.1.0.2505117",
+  "steam_build_id": "26620374",
+  "catalog_sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d",
+  "manifest_sha256": "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab",
+  "state": "rolled_back",
+  "created_utc": "20261118T220118Z",
+  "updated_utc": "20261118T221206Z",
+  "initiating": "install.apply",
+  "preflight": "{\"ready\": true, \"blocked\": [], \"warnings\": [{\"code\": \"catalog_crc_mismatch\", \"rel_path\": \"ui-tileslayouts_assets_all.bundle\", \"message\": \"the catalog record for ui-tileslayouts_assets_all.bundle holds the ORIGINAL CRC; Unity will log a mismatch for the installed file. the catalog is never patched: Unity logs a CRC mismatch for this file and, in the one tested build and scenario (27.1.0.2505117, one composition edit, Stage 3G), still loaded the modified bundle - observed, not guaranteed; the exact retry path was not observed\"}], \"required_confirmations\": [\"catalog_crc_mismatch\"], \"file_operations\": [{\"rel_path\": \"ui-tileslayouts_assets_all.bundle\", \"target_path\": \"C:\\\\Program Files (x86)\\\\Steam\\\\steamapps\\\\common\\\\Football Manager 27\\\\fm_Data\\\\StreamingAssets\\\\aa\\\\StandaloneWindows64\\\\ui-tileslayouts_assets_all.bundle\", \"op\": \"replace\", \"source\": \"C:\\\\Users\\\\Admin\\\\Documents\\\\FMSKINSTUDIO\\\\stage5h-packages\\\\A-squad-standard-swap-1440x900\\\\ui-tileslayouts_assets_all.bundle\", \"expected_sha256\": \"9420942fee00dbf9852cc1def96933ed3787aadf41ad2af4623065fb10bcaa84\", \"original_exists\": true, \"original_sha256\": \"569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6\", \"original_size\": 933527, \"target_state\": \"stock\"}], \"target_profile\": {\"install_id\": \"9762c3bb3aaf8a94\", \"game_build\": \"27.1.0.2505117\", \"steam_build_id\": \"26620374\", \"unity_version\": \"6000.3.18f1-custom\", \"game_dir\": \"C:\\\\Program Files (x86)\\\\Steam\\\\steamapps\\\\common\\\\Football Manager 27\", \"aa_roots\": [\"C:\\\\Program Files (x86)\\\\Steam\\\\steamapps\\\\common\\\\Football Manager 27\\\\fm_Data\\\\StreamingAssets\\\\aa\\\\StandaloneWindows64\"], \"catalog_sha256\": \"7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d\", \"manifest_dat_sha256\": \"bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab\"}, \"package_identity\": {\"id\": \"20261118T000000Z\", \"schema\": 2, \"project\": \"runtime-A\", \"game_build\": \"27.1.0.2505117\", \"dir\": \"C:\\\\Users\\\\Admin\\\\Documents\\\\FMSKINSTUDIO\\\\stage5h-packages\\\\A-squad-standard-swap-1440x900\"}, \"integrity_summary\": [{\"rel_path\": \"ui-tileslayouts_assets_all.bundle\", \"catalog_crc_status\": \"catalog_crc_mismatch\", \"manifest_status\": \"manifest_not_checked\", \"catalog\": {\"resolution\": \"found\", \"record_offset\": 411888, \"stored_crc32\": \"3949995c\", \"comparison\": \"catalog_crc_mismatch\"}, \"manifest_dat\": {\"entry_status\": \"no manifest.dat beside the source\", \"stored_crc32\": null, \"comparison\": \"not_checked\"}, \"source_installation\": null}], \"diagnostics\": []}",
+  "overrides": "[\"catalog_crc_mismatch\"]",
+  "completed_utc": null,
+  "error": null,
+  "recovery": null
+ },
+ "recovery_scan": {
+  "install_id": "9762c3bb3aaf8a94",
+  "transactions": []
+ },
+ "comparison": {
+  "aa_files_baseline": 590,
+  "aa_files_after": 590,
+  "aa_identical": true,
+  "controls_identical": true,
+  "controls": {
+   "manifest.dat": {
+    "baseline": "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab",
+    "after": "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab"
+   },
+   "GameAssembly.dll": {
+    "baseline": "3f4a26c4869d6429d2e73c276adc64bdfaf6f3c86ce44fe0de93d14683a5d7e9",
+    "after": "3f4a26c4869d6429d2e73c276adc64bdfaf6f3c86ce44fe0de93d14683a5d7e9"
+   },
+   "fm.exe": {
+    "baseline": "a8247abcb57f409b4b45daf28234f09aca335a34e93b753004f1d438efb02349",
+    "after": "a8247abcb57f409b4b45daf28234f09aca335a34e93b753004f1d438efb02349"
+   }
+  },
+  "aa_differing": [],
+  "controls_missing_or_different": [],
+  "extra_files": []
+ }
+}

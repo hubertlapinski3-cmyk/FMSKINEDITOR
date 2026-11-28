@@ -1,0 +1,670 @@
+[
+ {
+  "type": "PanelRootElement",
+  "name": "DefaultLayerSettings",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "UIDocumentRootElement",
+  "name": "MainUIDocument-container",
+  "classes": [
+   "unity-ui-document__root"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "MenuBody",
+  "classes": [
+   "main-menu-layer-body"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "Panel",
+  "name": "PortalScreen",
+  "classes": [
+   "panel",
+   "panel--visible"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRoot",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableSwitchElement",
+  "name": "HumanInitialised",
+  "classes": [
+   "switch-element",
+   "bindable-switch-element",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingVariables",
+  "name": "BindingVariables",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ComponentElement",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SISafeAreaElement",
+  "name": "Overview",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "Content",
+  "classes": [
+   "base-layer-content",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "MultiGridLayoutElement",
+  "name": "",
+  "classes": [
+   "dashboard-grid-layout",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "MultiGridLayoutElementVisible",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ScalableBindableGridLayoutElement",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRemapper",
+  "name": "",
+  "classes": [
+   "grid-content-wrapper"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "FixedAspectGridLayoutElement",
+  "name": "",
+  "classes": [
+   "si-tile-layout"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIScrollView",
+  "name": "",
+  "classes": [
+   "unity-scroll-view",
+   "unity-scroll-view--scroll",
+   "unity-scroll-view--vertical",
+   "siscrollview"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-and-vertical-scroll-container",
+  "classes": [
+   "unity-scroll-view__content-and-vertical-scroll-container"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-viewport",
+  "classes": [
+   "unity-scroll-view__content-viewport",
+   "unity-scroll-view__content-viewport--vertical"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-container",
+  "classes": [
+   "unity-scroll-view__content-container",
+   "unity-scroll-view__content-container--vertical"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "GridLayoutElementContent",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableVariableSizedGridElement",
+  "name": "PortalAdaptiveContent",
+  "classes": [
+   "si-tile",
+   "grid-element-scope"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRemapper",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BlockElement",
+  "name": "",
+  "classes": [
+   "grid-element--Block"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ComponentElement",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "block-figma-base-template",
+  "classes": [
+   "height-100-percent"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingExpect",
+  "name": "TileBindingExpect",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "layout-block-base-container",
+  "classes": [
+   "layout-block-base-container"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "states-templates-tile-content",
+  "classes": [
+   "states-templates-tile-content",
+   "padding-top-global-padding-regular"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "",
+  "classes": [
+   "flex-grow-class",
+   "align-self-stretch-class",
+   "row-direction-normal",
+   "align-items-stretch",
+   "flex-basis-0"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ExpandableContentElement",
+  "name": "",
+  "classes": [
+   "switch-element",
+   "flex-grow-class",
+   "align-self-stretch",
+   "row-direction-normal"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "LHS",
+  "classes": [
+   "margin-right-global-gap-extra-large",
+   "align-items-stretch",
+   "flex-basis-0",
+   "flex-grow-class",
+   "portal-lhs"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "News",
+  "classes": [
+   "margin-bottom-global-gap-large",
+   "align-items-stretch",
+   "flex-grow-class",
+   "flex-basis-0"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "News",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableSwitchElement",
+  "name": "",
+  "classes": [
+   "switch-element",
+   "bindable-switch-element",
+   "flex-no-shrink-class",
+   "margin-bottom-global-gap-regular"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRemapper",
+  "name": "",
+  "classes": [
+   "flex-no-shrink-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "standard-news",
+  "classes": [
+   "news-tile-size_large"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingExpect",
+  "name": "TileBindingExpect",
+  "classes": [
+   "height-100-percent",
+   "news-item-title"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableSwitchElement",
+  "name": "",
+  "classes": [
+   "switch-element",
+   "bindable-switch-element",
+   "height-100-percent"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "tile-square-4x4",
+  "classes": [
+   "height-100-percent",
+   "hide-tile-title",
+   "tile-content"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingExpect",
+  "name": "TileTemplateBindingExpect",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "layout-tile-base-container",
+  "classes": [
+   "layout-tile-base-container"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingVariables",
+  "name": "TileVariables",
+  "classes": [
+   "flex-grow-class",
+   "align-self-stretch-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIButton",
+  "name": "layout-tile-interaction-button",
+  "classes": [
+   "sibutton",
+   "navigatable",
+   "HasSIClickable",
+   "interactable-tile",
+   "layout-tile-interaction-button",
+   "layout-tile-interaction-button-background"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "states-templates-tile-content",
+  "classes": [
+   "flex-grow-class",
+   "row-direction-normal",
+   "border-radius-global-border",
+   "align-self-stretch"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "main-container",
+  "classes": [
+   "flex-grow-class",
+   "align-self-stretch-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "",
+  "classes": [
+   "news-static-4-4-tile-content",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingExpect",
+  "name": "",
+  "classes": [
+   "flex-grow-class",
+   "align-self-stretch"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIButton",
+  "name": "",
+  "classes": [
+   "sibutton",
+   "navigatable",
+   "HasSIClickable",
+   "padding-gap-none",
+   "margin-gap-none",
+   "flex-grow-class",
+   "flex-shrink-class",
+   "no-background",
+   "news-button"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "newsBackground",
+  "classes": [
+   "flex-grow-class",
+   "align-self-stretch"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "",
+  "classes": [
+   "flex-grow-class",
+   "margin-global-gap-large",
+   "justify-content-space-between"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingExpect",
+  "name": "",
+  "classes": [
+   "row-direction-normal",
+   "width-100-percent",
+   "flex-no-shrink-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "Footer",
+  "classes": [
+   "row-direction-normal",
+   "width-100-percent",
+   "flex-no-shrink-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIText",
+  "name": "SIText_headlinesubtitle",
+  "classes": [
+   "sitext",
+   "body-sm",
+   "secondary-text-colour",
+   "sitext-hover-cursor",
+   "content-ellipsis",
+   "embeddablehover"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ }
+]

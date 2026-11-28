@@ -1,0 +1,5406 @@
+{
+  "schema": "fm-all1-panel-compositions/1",
+  "build": "27.1.0.2505117 (carried over to 27.1.1.2511875)",
+  "panels_count": 144,
+  "panels": {
+    "CalendarTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CalendarToolGeneralGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CalendarToolGeneralGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CalendarToolGeneralGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CalendarToolGeneralGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CalendarToolGeneralGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CalendarToolGeneralGridCompositionSet"
+        ]
+      }
+    },
+    "CompetitionsOverviewTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionsOverview4CompsGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionsOverview4CompsGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionsOverview4CompsGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionsOverview4CompsGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionsOverview4CompsGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionsOverview4CompsGridCompositionSet"
+        ]
+      }
+    },
+    "JobMarketReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "JobMarketComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "JobMarketCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "JobMarketComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "JobMarketCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "JobMarketComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "JobMarketCompositionSet"
+        ]
+      }
+    },
+    "MyCareerMyContractCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyContractCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyContractCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyContractCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyContractCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyContractCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyContractCardGridCompositionSet"
+        ]
+      }
+    },
+    "MyCareerMyHistoryCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyHistoryCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyHistoryCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyHistoryCardGridCompositionSet"
+        ]
+      }
+    },
+    "MyCareerMyProfileCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyCareerMyProfileCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyCareerMyProfileCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyCareerMyProfileCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyCareerMyProfileCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyCareerMyProfileCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyCareerMyProfileCardGridCompositionSet"
+        ]
+      }
+    },
+    "MyCareerMyRelationshipsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyRelationshipsCardComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyRelationshipsCardCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyRelationshipsCardComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyRelationshipsCardCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "MyRelationshipsCardComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "MyRelationshipsCardCompositionSet"
+        ]
+      }
+    },
+    "NewsAroundTheWorldSite": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsAroundTheWorldComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsAroundTheWorldCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsAroundTheWorldComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsAroundTheWorldCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsAroundTheWorldComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsAroundTheWorldCompositionSet"
+        ]
+      }
+    },
+    "NewsForYouSite": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsForYouComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsForYouCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsForYouComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsForYouCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsForYouComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsForYouCompositionSet"
+        ]
+      }
+    },
+    "NewsHomeSite": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsHomeComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsHomeCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsHomeComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsHomeCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsHomeComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsHomeCompositionSet"
+        ]
+      }
+    },
+    "NewsTransfersHubSite": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsTransfersHubComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsTransfersHubCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsTransfersHubComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsTransfersHubCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsTransfersHubComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsTransfersHubCompositionSet"
+        ]
+      }
+    },
+    "PortalMessagesTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PortalMessagesToolGridComposition-Large",
+          "3_Tiles_8x4-Expandable_2x4x2"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PortalMessagesToolGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PortalMessagesToolGridComposition-Large",
+          "3_Tiles_8x4-Expandable_2x4x2"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PortalMessagesToolGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PortalMessagesToolGridComposition-Large",
+          "3_Tiles_8x4-Expandable_2x4x2"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PortalMessagesToolGridCompositionSet"
+        ]
+      }
+    },
+    "PortalScreen": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      }
+    },
+    "TeamSpeakToDynamicCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      }
+    },
+    "GameWorldBackground": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      }
+    },
+    "OverviewTitleBar": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      }
+    },
+    "Watermark": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      }
+    },
+    "BestXICard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "BestXICardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "BestXICardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "BestXICardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "BestXICardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "BestXICardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "BestXICardGridCompositionSet"
+        ]
+      }
+    },
+    "CalendarToolFixturesTab": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "CalendarToolGeneralGridComposition-Large",
+          "CalendarToolFixturesGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "CalendarToolGeneralGridCompositionSet",
+          "CalendarToolFixturesGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "CalendarToolGeneralGridComposition-Large",
+          "CalendarToolFixturesGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "CalendarToolGeneralGridCompositionSet",
+          "CalendarToolFixturesGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "CalendarToolGeneralGridComposition-Large",
+          "CalendarToolFixturesGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "CalendarToolGeneralGridCompositionSet",
+          "CalendarToolFixturesGridCompositionSet"
+        ]
+      }
+    },
+    "CalendarToolTrainingTab": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "CalendarToolGeneralGridComposition-Large",
+          "CalendarToolTrainingGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "CalendarToolGeneralGridCompositionSet",
+          "CalendarToolTrainingGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "CalendarToolGeneralGridComposition-Large",
+          "CalendarToolTrainingGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "CalendarToolGeneralGridCompositionSet",
+          "CalendarToolTrainingGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "CalendarToolGeneralGridComposition-Large",
+          "CalendarToolTrainingGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "CalendarToolGeneralGridCompositionSet",
+          "CalendarToolTrainingGridCompositionSet"
+        ]
+      }
+    },
+    "ClubAffiliatesCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubAffiliatesCardComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubAffiliatesCardCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubAffiliatesCardComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubAffiliatesCardCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubAffiliatesCardComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubAffiliatesCardCompositionSet"
+        ]
+      }
+    },
+    "ClubAllStaffTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "OverviewTabGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "OverviewTabGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "OverviewTabGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "OverviewTabGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "OverviewTabGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "OverviewTabGridCompositionSet"
+        ]
+      }
+    },
+    "ClubBoardCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubBoardCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubBoardCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubBoardCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubBoardCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubBoardCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubBoardCardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubFacilitiesCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubFacilitiesCardGridComposition-NONE"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubFacilitiesCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubFacilitiesCardGridComposition-NONE"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubFacilitiesCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubFacilitiesCardGridComposition-NONE"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubFacilitiesCardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubFinancesCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubFinancesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubFinancesCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubFinancesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubFinancesCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubFinancesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubFinancesCardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubFinancesSummaryCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubFinancesSummaryCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubFinancesSummaryCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubFinancesSummaryCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubFinancesSummaryCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubFinancesSummaryCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubFinancesSummaryCardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubHistoryBestXICard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryBestXICardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryBestXICardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryBestXICardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryBestXICardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryBestXICardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryBestXICardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubHistoryCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryCardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubHistoryHonoursCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryHonoursCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryHonoursCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryHonoursCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryHonoursCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryHonoursCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryHonoursCardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubHistoryLandmarksCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryLandmarksCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryLandmarksCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryLandmarksCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryLandmarksCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryLandmarksCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryLandmarksCardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubHistoryRecordsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryRecordsAllTimeBlockGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryRecordsAllTimeBlockGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryRecordsAllTimeBlockGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryRecordsAllTimeBlockGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubHistoryRecordsAllTimeBlockGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubHistoryRecordsAllTimeBlockGridCompositionSet"
+        ]
+      }
+    },
+    "ClubInfoCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubInfoCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubInfoCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubInfoCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubInfoCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubInfoCardGridComposition"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubInfoCardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubProfileCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubProfileCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubProfileCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubProfileCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubProfileCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large",
+          "ClubProfileCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet",
+          "ClubProfileCardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubScreen": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet"
+        ]
+      }
+    },
+    "ClubStatsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ClubStatsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ClubStatsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ClubStatsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ClubStatsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ClubStatsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ClubStatsCardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubSupportersCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ClubSupportersCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ClubSupportersCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ClubSupportersCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ClubSupportersCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ClubSupportersCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ClubSupportersCardGridCompositionSet"
+        ]
+      }
+    },
+    "ClubVisionCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ClubVisionCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ClubVisionCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ClubVisionCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ClubVisionCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ClubVisionCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ClubVisionCardGridCompositionSet"
+        ]
+      }
+    },
+    "CompetitionEstimatedTradeValuesCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionEstimatedTradeValuesCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionEstimatedTradeValuesCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionEstimatedTradeValuesCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionEstimatedTradeValuesCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionEstimatedTradeValuesCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionEstimatedTradeValuesCardGridCompositionSet"
+        ]
+      }
+    },
+    "CompetitionSiteAboutDraftHistoryCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionSiteAboutDraftHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionSiteAboutDraftHistoryCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionSiteAboutDraftHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionSiteAboutDraftHistoryCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionSiteAboutDraftHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionSiteAboutDraftHistoryCardGridCompositionSet"
+        ]
+      }
+    },
+    "CompetitionWaiverListTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionWaiverListToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionWaiverListToolGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionWaiverListToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionWaiverListToolGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionWaiverListToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionWaiverListToolGridCompositionSet"
+        ]
+      }
+    },
+    "Data Hub": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "DataHubKeyFindingsGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "DataHubKeyFindingsGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "DataHubKeyFindingsGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "DataHubKeyFindingsGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "DataHubKeyFindingsGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "DataHubKeyFindingsGridCompositionSet"
+        ]
+      }
+    },
+    "DisciplineTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "DisciplineToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "DisciplineToolGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "DisciplineToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "DisciplineToolGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "DisciplineToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "DisciplineToolGridCompositionSet"
+        ]
+      }
+    },
+    "DraftAllocationsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "DraftAllocationsCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "DraftAllocationsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "DraftAllocationsCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "DraftAllocationsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "DraftAllocationsCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "DraftAllocationsCardGridCompositionSet"
+        ]
+      }
+    },
+    "FFPCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FfpCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FfpCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FfpCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FfpCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FfpCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FfpCardGridCompositionSet"
+        ]
+      }
+    },
+    "FinanceSponsorshipsIncomeCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinanceSponsorshipsIncomeCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinanceSponsorshipsIncomeCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinanceSponsorshipsIncomeCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinanceSponsorshipsIncomeCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinanceSponsorshipsIncomeCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinanceSponsorshipsIncomeCardGridCompositionSet"
+        ]
+      }
+    },
+    "FinancesDebtsAndLoansCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesDebtsAndLoansCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesDebtsAndLoansCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesDebtsAndLoansCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesDebtsAndLoansCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesDebtsAndLoansCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesDebtsAndLoansCardGridCompositionSet"
+        ]
+      }
+    },
+    "FinancesExpenditureCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesExpenditureCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesExpenditureCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesExpenditureCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesExpenditureCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesExpenditureCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesExpenditureCardGridCompositionSet"
+        ]
+      }
+    },
+    "FinancesIncomeCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesIncomeCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesIncomeCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesIncomeCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesIncomeCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesIncomeCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesIncomeCardGridCompositionSet"
+        ]
+      }
+    },
+    "FinancesLeagueSpecificCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesLeagueSpecificCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesLeagueSpecificCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesLeagueSpecificCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesLeagueSpecificCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesLeagueSpecificCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesLeagueSpecificCardGridCompositionSet"
+        ]
+      }
+    },
+    "FinancesProjectionsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesProjectionsCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesProjectionsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesProjectionsCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesProjectionsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesProjectionsCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesProjectionsCardGridCompositionSet"
+        ]
+      }
+    },
+    "FinancesWagesCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesWagesCardGridComposition-Standard"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesWagesCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesWagesCardGridComposition-Standard"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesWagesCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "FinancesWagesCardGridComposition-Standard"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "FinancesWagesCardGridCompositionSet"
+        ]
+      }
+    },
+    "JobCentreCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "JobCentreGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "JobCentreGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "JobCentreGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "JobCentreGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "JobCentreGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "JobCentreGridCompositionSet"
+        ]
+      }
+    },
+    "ManagerHistoryCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ManagerHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ManagerHistoryCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ManagerHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ManagerHistoryCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "ManagerHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "ManagerHistoryCardGridCompositionSet"
+        ]
+      }
+    },
+    "MedicalCentreCurrentInjuriesReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreCurrentInjuriesReportGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreCurrentInjuriesReportGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreCurrentInjuriesReportGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreCurrentInjuriesReportGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreCurrentInjuriesReportGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreCurrentInjuriesReportGridCompositionSet"
+        ]
+      }
+    },
+    "MedicalCentrePlayerSummaryCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentrePlayerSummaryCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentrePlayerSummaryCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentrePlayerSummaryCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentrePlayerSummaryCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentrePlayerSummaryCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentrePlayerSummaryCardGridCompositionSet"
+        ]
+      }
+    },
+    "MedicalCentreRecentlyReturnedReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreRecentlyReturnedReportGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreRecentlyReturnedReportGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreRecentlyReturnedReportGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreRecentlyReturnedReportGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreRecentlyReturnedReportGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreRecentlyReturnedReportGridCompositionSet"
+        ]
+      }
+    },
+    "MedicalCentreRiskAssessmentReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreRiskAssessmentGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreRiskAssessmentGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreRiskAssessmentGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreRiskAssessmentGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreRiskAssessmentGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreRiskAssessmentGridCompositionSet"
+        ]
+      }
+    },
+    "MedicalCentreSeasonSummaryCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreSeasonSummaryCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreSeasonSummaryCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreSeasonSummaryCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreSeasonSummaryCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MedicalCentreSeasonSummaryCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MedicalCentreSeasonSummaryCardGridCompositionSet"
+        ]
+      }
+    },
+    "MentoringCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MentoringCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MentoringCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MentoringCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MentoringCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "MentoringCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "MentoringCardGridCompositionSet"
+        ]
+      }
+    },
+    "NewsCompetitionHubSite": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionHub9CompsGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionHub9CompsGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionHub9CompsGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionHub9CompsGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "CompetitionHub9CompsGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "CompetitionHub9CompsGridCompositionSet"
+        ]
+      }
+    },
+    "NewsTeamSite": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "NewsClubComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "NewsClubCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "NewsClubComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "NewsClubCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "NewsClubComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "NewsClubCompositionSet"
+        ]
+      }
+    },
+    "NotInterestedCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentNotInterestedCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentNotInterestedCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentNotInterestedCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentNotInterestedCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentNotInterestedCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentNotInterestedCardGridCompositionSet"
+        ]
+      }
+    },
+    "OnThePitchOppositionInstructionsTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "OppositionInstructionsComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "OppositionInstructionsCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "OppositionInstructionsComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "OppositionInstructionsCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "OppositionInstructionsComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "OppositionInstructionsCompositionSet"
+        ]
+      }
+    },
+    "OnThePitchPenaltiesTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "OnThePitchPenaltiesToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "OnThePitchPenaltiesToolGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "OnThePitchPenaltiesToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "OnThePitchPenaltiesToolGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "OnThePitchPenaltiesToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "OnThePitchPenaltiesToolGridCompositionSet"
+        ]
+      }
+    },
+    "OnThePitchSetPiecesTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "OnThePitchSetPiecesToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "OnThePitchSetPiecesToolGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "OnThePitchSetPiecesToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "OnThePitchSetPiecesToolGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "OnThePitchSetPiecesToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "OnThePitchSetPiecesToolGridCompositionSet"
+        ]
+      }
+    },
+    "PlayerSearchReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "PlayerSearchReportGridCompositionBottomBarLarge"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "PlayerSearchReportGridCompositionSet",
+          "PlayerSearchReportBottomBarGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "PlayerSearchReportGridCompositionBottomBarLarge"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "PlayerSearchReportGridCompositionSet",
+          "PlayerSearchReportBottomBarGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "PlayerSearchReportGridCompositionBottomBarLarge"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "PlayerSearchReportGridCompositionSet",
+          "PlayerSearchReportBottomBarGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentClausesCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentClausesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentClausesCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentClausesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentClausesCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentClausesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentClausesCardGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentContractsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentContractsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentContractsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentContractsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentContractsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentContractsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentContractsCardGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentFocusTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentFocusToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentFocusToolGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentFocusToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentFocusToolGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentFocusToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentFocusToolGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentObjectivesCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentObjectivesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentObjectivesCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentObjectivesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentObjectivesCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentObjectivesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentObjectivesCardGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentPlayerRecommendationsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentPlayerRecommendationsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentPlayerRecommendationsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentPlayerRecommendationsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentPlayerRecommendationsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentPlayerRecommendationsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentPlayerRecommendationsCardGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentScoutAssignmentsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentScoutAssignmentsCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentScoutAssignmentsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentScoutAssignmentsCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentScoutAssignmentsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentScoutAssignmentsCardGridComposition"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentScoutAssignmentsCardGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentScoutPrioritiesCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentScoutPrioritiesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentScoutPrioritiesCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentScoutPrioritiesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentScoutPrioritiesCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentScoutPrioritiesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentScoutPrioritiesCardGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentScoutingBudgetCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentScoutingBudgetCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentScoutingBudgetCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentScoutingBudgetCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentScoutingBudgetCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "ClubComposition-Large",
+        "compositions": [
+          "ClubComposition-Large",
+          "RecruitmentScoutingBudgetCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "ClubTileCompositionSet",
+          "RecruitmentScoutingBudgetCardGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentScreen": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentShortlistTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "PlayerSearchReportGridCompositionBottomBarLarge"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "PlayerSearchReportShortlistGridCompositionSet",
+          "PlayerSearchReportBottomBarGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "PlayerSearchReportGridCompositionBottomBarLarge"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "PlayerSearchReportShortlistGridCompositionSet",
+          "PlayerSearchReportBottomBarGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "PlayerSearchReportGridCompositionBottomBarLarge"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "PlayerSearchReportShortlistGridCompositionSet",
+          "PlayerSearchReportBottomBarGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentSquadPlannerReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentSquadPlannerReportGridComposition"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentSquadPlannerReportGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentSquadPlannerReportGridComposition"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentSquadPlannerReportGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentSquadPlannerReportGridComposition"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentSquadPlannerReportGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentTeamReportPrioritiesCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTeamReportPrioritiesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTeamReportPrioritiesCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTeamReportPrioritiesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTeamReportPrioritiesCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTeamReportPrioritiesCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTeamReportPrioritiesCardGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentTransferActivityTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTransferActivityCardComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTransferActivityCardCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTransferActivityCardComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTransferActivityCardCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTransferActivityCardComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTransferActivityCardCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentTransferBudgetsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTransferBudgetsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTransferBudgetsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTransferBudgetsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTransferBudgetsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTransferBudgetsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTransferBudgetsCardGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentTransferHistoryReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "TransferHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "TransferHistoryCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "TransferHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "TransferHistoryCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "TransferHistoryCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "TransferHistoryCardGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentTransferWindowCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTransferWindowCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTransferWindowCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTransferWindowCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTransferWindowCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentTransferWindowCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentTransferWindowCardGridCompositionSet"
+        ]
+      }
+    },
+    "RecruitmentWageBudgetCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentWageBudgetCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentWageBudgetCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentWageBudgetCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentWageBudgetCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentWageBudgetCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentWageBudgetCardGridCompositionSet"
+        ]
+      }
+    },
+    "ScoutingRangeCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentWageBudgetCardGridComposition-Large",
+          "ScoutingRangeCardGridComposition"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentWageBudgetCardGridCompositionSet",
+          "ScoutingRangeCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentWageBudgetCardGridComposition-Large",
+          "ScoutingRangeCardGridComposition"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentWageBudgetCardGridCompositionSet",
+          "ScoutingRangeCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "RecruitmentWageBudgetCardGridComposition-Large",
+          "ScoutingRangeCardGridComposition"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "RecruitmentWageBudgetCardGridCompositionSet",
+          "ScoutingRangeCardGridCompositionSet"
+        ]
+      }
+    },
+    "SquadAtmosphereCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadAtmosphereCardComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadAtmosphereCardCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadAtmosphereCardComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadAtmosphereCardCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadAtmosphereCardComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadAtmosphereCardCompositionSet"
+        ]
+      }
+    },
+    "SquadCaptainsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadCaptainsCardGridComposition"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadCaptainsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadCaptainsCardGridComposition"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadCaptainsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadCaptainsCardGridComposition"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadCaptainsCardGridCompositionSet"
+        ]
+      }
+    },
+    "SquadHappinessTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadHappinessToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadHappinessToolGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadHappinessToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadHappinessToolGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadHappinessToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadHappinessToolGridCompositionSet"
+        ]
+      }
+    },
+    "SquadHierarchyTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadHierarchyToolComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadHierarchyToolCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadHierarchyToolComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadHierarchyToolCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadHierarchyToolComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadHierarchyToolCompositionSet"
+        ]
+      }
+    },
+    "SquadInternationalsTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadInternationalsToolComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadInternationalsToolCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadInternationalsToolComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadInternationalsToolCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadInternationalsToolComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadInternationalsToolCompositionSet"
+        ]
+      }
+    },
+    "SquadLoansCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadLoansCardPlayersOnLoanComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadLoansCardPlayersOnLoanCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadLoansCardPlayersOnLoanComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadLoansCardPlayersOnLoanCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadLoansCardPlayersOnLoanComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadLoansCardPlayersOnLoanCompositionSet"
+        ]
+      }
+    },
+    "SquadNumbersTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadNumbersToolComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadNumbersToolCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadNumbersToolComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadNumbersToolCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadNumbersToolComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadNumbersToolCompositionSet"
+        ]
+      }
+    },
+    "SquadRegistrationCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadRegistrationCardComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadRegistrationCardCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadRegistrationCardComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadRegistrationCardCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "RecruitmentComposition-Large",
+        "compositions": [
+          "RecruitmentComposition-Large",
+          "SquadRegistrationCardComposition-Large"
+        ],
+        "composition_sets": [
+          "RecruitmentTileCompositionSet",
+          "SquadRegistrationCardCompositionSet"
+        ]
+      }
+    },
+    "SquadScreen": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet"
+        ]
+      }
+    },
+    "SquadSocialGroupsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "SquadSocialGroupsCardComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "SquadSocialGroupsCardCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "SquadSocialGroupsCardComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "SquadSocialGroupsCardCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "SquadSocialGroupsCardComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "SquadSocialGroupsCardCompositionSet"
+        ]
+      }
+    },
+    "SquadTargetsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "SquadTargetsCardComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "SquadTargetsCardCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "SquadTargetsCardComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "SquadTargetsCardCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "SquadTargetsCardComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "SquadTargetsCardCompositionSet"
+        ]
+      }
+    },
+    "SquadYouthSetupReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "SquadYouthSetupReportComposition",
+          "SquadYouthSetupReportOverviewGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "SquadYouthSetupReportCompositionSet",
+          "SquadYouthSetupReportOverviewGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "SquadYouthSetupReportComposition",
+          "SquadYouthSetupReportOverviewGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "SquadYouthSetupReportCompositionSet",
+          "SquadYouthSetupReportOverviewGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "SquadYouthSetupReportComposition",
+          "SquadYouthSetupReportOverviewGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "SquadYouthSetupReportCompositionSet",
+          "SquadYouthSetupReportOverviewGridCompositionSet"
+        ]
+      }
+    },
+    "StaffResponsibilitiesCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "StaffResponsibilitiesOverviewCardGridComposition-Large",
+          "StaffResponsibilitiesDelegationCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "StaffResponsibilitiesOverviewCardGridCompositionSet",
+          "StaffResponsibilitiesDelegationCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "StaffResponsibilitiesOverviewCardGridComposition-Large",
+          "StaffResponsibilitiesDelegationCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "StaffResponsibilitiesOverviewCardGridCompositionSet",
+          "StaffResponsibilitiesDelegationCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "StaffResponsibilitiesOverviewCardGridComposition-Large",
+          "StaffResponsibilitiesDelegationCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "StaffResponsibilitiesOverviewCardGridCompositionSet",
+          "StaffResponsibilitiesDelegationCardGridCompositionSet"
+        ]
+      }
+    },
+    "StaffSearchReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "StaffSearchReportBottomBarGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerSearchReportShortlistGridCompositionSet",
+          "StaffSearchReportBottomBarGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "StaffSearchReportBottomBarGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerSearchReportShortlistGridCompositionSet",
+          "StaffSearchReportBottomBarGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "StaffSearchReportBottomBarGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerSearchReportShortlistGridCompositionSet",
+          "StaffSearchReportBottomBarGridCompositionSet"
+        ]
+      }
+    },
+    "StaffShortlist": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "StaffSearchReportBottomBarGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerSearchReportShortlistGridCompositionSet",
+          "StaffSearchReportBottomBarGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "StaffSearchReportBottomBarGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerSearchReportShortlistGridCompositionSet",
+          "StaffSearchReportBottomBarGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerSearchReportGridComposition-Large",
+          "StaffSearchReportBottomBarGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerSearchReportShortlistGridCompositionSet",
+          "StaffSearchReportBottomBarGridCompositionSet"
+        ]
+      }
+    },
+    "StaffTransferActivityCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "StaffTransferActivityCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "StaffTransferActivityCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "StaffTransferActivityCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "StaffTransferActivityCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "StaffTransferActivityCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "StaffTransferActivityCardGridCompositionSet"
+        ]
+      }
+    },
+    "TacticalEffectivenessCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "TacticalEffectivenessGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "TacticalEffectivenessGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "TacticalEffectivenessGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "TacticalEffectivenessGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "TacticalEffectivenessGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "TacticalEffectivenessGridCompositionSet"
+        ]
+      }
+    },
+    "TacticalPlannerTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet"
+        ]
+      }
+    },
+    "TeamFactsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamFactsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamFactsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamFactsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamFactsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamFactsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamFactsCardGridCompositionSet"
+        ]
+      }
+    },
+    "TeamIndividualTrainingTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamIndividualTrainingToolTileComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamIndividualTrainingToolTileCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamIndividualTrainingToolTileComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamIndividualTrainingToolTileCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamIndividualTrainingToolTileComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamIndividualTrainingToolTileCompositionSet"
+        ]
+      }
+    },
+    "TeamReportSite": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamReportOverviewTabGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamReportOverviewTabGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamReportOverviewTabGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamReportOverviewTabGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamReportOverviewTabGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamReportOverviewTabGridCompositionSet"
+        ]
+      }
+    },
+    "TeamSquadReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamSquadReportComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamSquadReportCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamSquadReportComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamSquadReportCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TeamSquadReportComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TeamSquadReportCompositionSet"
+        ]
+      }
+    },
+    "TrainingCoachAssignmentsTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TrainingCoachAssignmentsToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TrainingCoachAssignmentsToolGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TrainingCoachAssignmentsToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TrainingCoachAssignmentsToolGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TrainingCoachAssignmentsToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TrainingCoachAssignmentsToolGridCompositionSet"
+        ]
+      }
+    },
+    "TrainingIntensityCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TrainingIntensityCardTileComposition-NONE"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TrainingIntensityCardTileCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TrainingIntensityCardTileComposition-NONE"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TrainingIntensityCardTileCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TacticalPlannerCoreComposition-Large",
+        "compositions": [
+          "TacticalPlannerCoreComposition-Large",
+          "TrainingIntensityCardTileComposition-NONE"
+        ],
+        "composition_sets": [
+          "TacticalPlannerCoreCompositionSet",
+          "TrainingIntensityCardTileCompositionSet"
+        ]
+      }
+    },
+    "TrainingScreen": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet"
+        ]
+      }
+    },
+    "TransferRoomInTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "TransferRoomInToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "TransferRoomInToolGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "TransferRoomInToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "TransferRoomInToolGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "TransferRoomInToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "TransferRoomInToolGridCompositionSet"
+        ]
+      }
+    },
+    "TransferRoomOutTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "TransferRoomOutToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "TransferRoomOutToolGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "TransferRoomOutToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "TransferRoomOutToolGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "TransferRoomOutToolGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "TransferRoomOutToolGridCompositionSet"
+        ]
+      }
+    },
+    "YouthReportSiteYouthCandidatesTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "SquadYouthCandidatesCardComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "SquadYouthCandidatesCardCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "SquadYouthCandidatesCardComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "SquadYouthCandidatesCardCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "SquadYouthCandidatesCardComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "SquadYouthCandidatesCardCompositionSet"
+        ]
+      }
+    },
+    "YouthReportSiteYouthDynamicsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "SquadYouthDynamicsTabComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "SquadYouthDynamicsTabCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "SquadYouthDynamicsTabComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "SquadYouthDynamicsTabCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "SquadYouthDynamicsTabComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "SquadYouthDynamicsTabCompositionSet"
+        ]
+      }
+    },
+    "PersonBiographyCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PersonBiographyCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PersonBiographyCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PersonBiographyCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PersonBiographyCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PersonBiographyCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PersonBiographyCardGridCompositionSet"
+        ]
+      }
+    },
+    "PlayerContractCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerContractUserOwnedNoWorkPermitGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerContractUserOwnedNoWorkPermitGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerContractUserOwnedNoWorkPermitGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerContractUserOwnedNoWorkPermitGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerContractUserOwnedNoWorkPermitGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerContractUserOwnedNoWorkPermitGridCompositionSet"
+        ]
+      }
+    },
+    "PlayerFormCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerFormCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerFormCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerFormCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerFormCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerFormCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerFormCardGridCompositionSet"
+        ]
+      }
+    },
+    "PlayerReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportOverviewComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportOverviewCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportOverviewComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportOverviewCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportOverviewComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportOverviewCompositionSet"
+        ]
+      }
+    },
+    "PlayerReportDevelopmentProgressReportCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportDevelopmentProgressReportCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportDevelopmentProgressReportCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportDevelopmentProgressReportCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportDevelopmentProgressReportCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportDevelopmentProgressReportCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportDevelopmentProgressReportCardGridCompositionSet"
+        ]
+      }
+    },
+    "PlayerReportFitnessCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportFitnessCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportFitnessCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportFitnessCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportFitnessCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportFitnessCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportFitnessCardGridCompositionSet"
+        ]
+      }
+    },
+    "PlayerReportPersonal": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportPersonal-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportPersonalCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportPersonal-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportPersonalCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "PlayerReportPersonal-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "PlayerReportPersonalCompositionSet"
+        ]
+      }
+    },
+    "NonPlayerReportCareerManagerialStatsTabbedCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportCareerManagerialStatsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportCareerManagerialStatsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportCareerManagerialStatsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportCareerManagerialStatsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportCareerManagerialStatsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportCareerManagerialStatsCardGridCompositionSet"
+        ]
+      }
+    },
+    "CoachReportCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CoachReportCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CoachReportCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CoachReportCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CoachReportCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CoachReportCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CoachReportCardGridCompositionSet"
+        ]
+      }
+    },
+    "NonPlayerReport": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportOverviewGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportOverviewGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportOverviewGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportOverviewGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportOverviewGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportOverviewGridCompositionSet"
+        ]
+      }
+    },
+    "NonPlayerReportOverviewHistoryCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportOverviewGridComposition-Large",
+          "NonPlayerReportOverviewHistoryCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportOverviewGridCompositionSet",
+          "NonPlayerReportOverviewHistoryCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportOverviewGridComposition-Large",
+          "NonPlayerReportOverviewHistoryCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportOverviewGridCompositionSet",
+          "NonPlayerReportOverviewHistoryCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportOverviewGridComposition-Large",
+          "NonPlayerReportOverviewHistoryCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportOverviewGridCompositionSet",
+          "NonPlayerReportOverviewHistoryCardGridCompositionSet"
+        ]
+      }
+    },
+    "NonPlayerReportPersonal": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportPersonalGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportPersonalGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportPersonalGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportPersonalGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NonPlayerReportPersonalGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NonPlayerReportPersonalGridCompositionSet"
+        ]
+      }
+    },
+    "CompetitionSite": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionSiteDomesticCupComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionSiteDomesticCupCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionSiteDomesticCupComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionSiteDomesticCupCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionSiteDomesticCupComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionSiteDomesticCupCompositionSet"
+        ]
+      }
+    },
+    "CompetitionAboutPastWinnersCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "AboutPastWinnersGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "AboutPastWinnersGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "AboutPastWinnersGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "AboutPastWinnersGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "AboutPastWinnersGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "AboutPastWinnersGridCompositionSet"
+        ]
+      }
+    },
+    "CompetitionAboutRankingsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionAboutRankingsCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionAboutRankingsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionAboutRankingsCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionAboutRankingsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionAboutRankingsCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionAboutRankingsCardGridCompositionSet"
+        ]
+      }
+    },
+    "CompetitionAboutRecordsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionAboutRecordsCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionAboutRecordsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionAboutRecordsCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionAboutRecordsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionAboutRecordsCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionAboutRecordsCardGridCompositionSet"
+        ]
+      }
+    },
+    "CompetitionFixturesTool": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionFixturesToolGridComposition_FixturesResults-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionFixturesToolGridCompositionSet_FixturesResults"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionFixturesToolGridComposition_FixturesResults-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionFixturesToolGridCompositionSet_FixturesResults"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionFixturesToolGridComposition_FixturesResults-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionFixturesToolGridCompositionSet_FixturesResults"
+        ]
+      }
+    },
+    "CompetitionInjuryListCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionInjuryListCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionInjuryListCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionInjuryListCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionInjuryListCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionInjuryListCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionInjuryListCardGridCompositionSet"
+        ]
+      }
+    },
+    "CompetitionQualificationPlacesCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionQualificationPlacesCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionQualificationPlacesCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionQualificationPlacesCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionQualificationPlacesCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "CompetitionQualificationPlacesCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "CompetitionQualificationPlacesCardGridCompositionSet"
+        ]
+      }
+    },
+    "ContinentAwardWinnersCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "ContinentAwardWinnersCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "ContinentAwardWinnersCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "ContinentAwardWinnersCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "ContinentAwardWinnersCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "ContinentAwardWinnersCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "ContinentAwardWinnersCardGridCompositionSet"
+        ]
+      }
+    },
+    "ContinentCompetitionsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "ContinentCompetitionsCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "ContinentCompetitionsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "ContinentCompetitionsCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "ContinentCompetitionsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "ContinentCompetitionsCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "ContinentCompetitionsCardGridCompositionSet"
+        ]
+      }
+    },
+    "NewsCompetitionSite": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsCompetitionComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsCompetitionCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsCompetitionComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsCompetitionCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsCompetitionComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsCompetitionCompositionSet"
+        ]
+      }
+    },
+    "NationAwardWinnersCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationAwardWinnersCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationAwardWinnersCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationAwardWinnersCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationAwardWinnersCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationAwardWinnersCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationAwardWinnersCardGridCompositionSet"
+        ]
+      }
+    },
+    "NationCompetitionsCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationCompetitionsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationCompetitionsCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationCompetitionsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationCompetitionsCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationCompetitionsCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationCompetitionsCardGridCompositionSet"
+        ]
+      }
+    },
+    "NationSiteClubsListCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationSiteClubsListComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationSiteClubsListCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationSiteClubsListComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationSiteClubsListCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationSiteClubsListComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationSiteClubsListCompositionSet"
+        ]
+      }
+    },
+    "NationSiteTransfersCard": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationSiteTransfersCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationSiteTransfersCardGridCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationSiteTransfersCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationSiteTransfersCardGridCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationSiteTransfersCardGridComposition"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationSiteTransfersCardGridCompositionSet"
+        ]
+      }
+    },
+    "NewsNationSite": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsNationComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsNationCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsNationComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsNationCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NewsNationComposition-Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NewsNationCompositionSet"
+        ]
+      }
+    },
+    "NationalTeamSite": {
+      "M1": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationalTeamSiteComposition - Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationalTeamSiteCompositionSet"
+        ]
+      },
+      "M2": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationalTeamSiteComposition - Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationalTeamSiteCompositionSet"
+        ]
+      },
+      "M3": {
+        "opened": true,
+        "main_composition": "SquadComposition-Large",
+        "compositions": [
+          "SquadComposition-Large",
+          "NationalTeamSiteComposition - Large"
+        ],
+        "composition_sets": [
+          "SquadTileCompositionSet",
+          "NationalTeamSiteCompositionSet"
+        ]
+      }
+    },
+    "FMMenuScreen": {
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      }
+    },
+    "GameCreationGameSummaryScreen": {
+      "M2": {
+        "opened": true,
+        "main_composition": "Portal-Large",
+        "compositions": [
+          "Portal-Large"
+        ],
+        "composition_sets": [
+          "PortalCompositionSet"
+        ]
+      }
+    },
+    "FMCDynamicsBespokeInductionStartCards": {
+      "M3": {
+        "opened": true,
+        "main_composition": "TrainingOverviewGridComposition-Large",
+        "compositions": [
+          "TrainingOverviewGridComposition-Large",
+          "ClubProfileCardGridComposition-Large"
+        ],
+        "composition_sets": [
+          "TrainingOverviewGridCompositionSet",
+          "ClubProfileCardGridCompositionSet"
+        ]
+      }
+    }
+  }
+}

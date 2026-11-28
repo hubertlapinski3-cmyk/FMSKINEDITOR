@@ -1,0 +1,13 @@
+CL3 B2 prediction (written before the launch). In the live profile file PlayerReportOverviewComposition-Large, cell 1 (TacticalEffectiveness) is replaced by the bundle's Happiness cell BY NAME ONLY (element id Happiness, name key Happiness, instance ids 0, the bundle's configuration and asset GUID). Game stock. Rects in UI units.
+
+Prediction: Happiness is in the first bottom slot and its title text reads 'HAPPINESS'; the layout is otherwise the stock one (columns 0, 4, 8, 12, 16, 24):
+[15.6, 273.4, 2468.8, 1074.2]
+PlayerAttributesBlock      col  0 row  0  rect [27.6, 285.4, 2444, 804]
+Happiness                  col  0 row 10  rect [27.6, 1105.4, 312, 230]
+FItness                    col  4 row 10  rect [355.6, 1105.4, 312, 230]
+PlayerForm                 col  8 row 10  rect [683.6, 1105.4, 312, 230]
+PlayerTrainingOverview     col 12 row 10  rect [1011.6, 1105.4, 312, 230]
+PlayerSeasonStats          col 16 row 10  rect [1339.6, 1105.4, 640, 230]
+CareerStats                col 24 row 10  rect [1995.6, 1105.4, 312, 230]
+
+Outcomes: 'swap by name works' if 'HAPPINESS' shows in the first slot; 'ignored' if 'TACTICAL EFFECTIVENESS' still shows; 'broken' if the slot is empty or Player.log has errors about the file.

@@ -1,0 +1,20 @@
+I2 predictions (committed BEFORE the launch, 2026-11-20).
+
+Profile composition: PlayerReportOverviewComposition-Large, breakpoint 3, grid 30 x 13 at 2560x1440 Small.
+
+The same seven hosts as H2, at H2's measured rectangles, columns and rows:
+- PlayerAttributesBlock rect 28.3, 286.1, 2443.4, 803.7 — col 0, row 0
+- cell at col 0, row 10 — rect 28.3, 1105.5, 311.5, 230.5
+- FItness rect 356.4, 1105.5, 311.5, 230.5 — col 4, row 10
+- PlayerForm rect 683.6, 1105.5, 312.5, 230.5 — col 8, row 10
+- PlayerTrainingOverview rect 1011.7, 1105.5, 312.5, 230.5 — col 12, row 10
+- PlayerSeasonStats rect 1339.8, 1105.5, 640.6, 230.5 — col 16, row 10
+- CareerStats rect 1996.1, 1105.5, 311.5, 230.5 — col 24, row 10
+
+Both outcomes for the cell at column 0, row 10:
+(a) the Happiness tile (text starts HAPPINESS) — the Happiness/TacticalEffectiveness swap depends on the player
+    (goalkeeper vs outfield).
+(b) the TacticalEffectiveness tile (text TACTICAL EFFECTIVENESS) — the swap follows the game setting found in
+    Step 1 (none was found in the hashed preference/config files) and is the same for every player.
+
+The outfield player is Waldemar Anton, invited through the new nav-policy text-link entry.

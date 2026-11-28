@@ -1,0 +1,1660 @@
+.venv\Scripts\python.exe : test_by_name (test_adapters.TestAdapterFramework.test_by_name) ... ok
+At line:1 char:55
++ ... kin-editor; .venv\Scripts\python.exe -m unittest discover -s tests -v ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_by_name (t...by_name) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_every_adapter_declares_its_surface_and_its_limits 
+(test_adapters.TestAdapterFramework.test_every_adapter_declares_its_surface_and_its_limits) ... ok
+test_findings_reject_a_bad_level (test_adapters.TestAdapterFramework.test_findings_reject_a_bad_level) ... ok
+test_identify_is_structural_never_a_name (test_adapters.TestAdapterFramework.test_identify_is_structural_never_a_name) 
+... ok
+test_no_adapter_can_apply_a_reference_or_identity_edit_today 
+(test_adapters.TestAdapterFramework.test_no_adapter_can_apply_a_reference_or_identity_edit_today) ... ok
+test_a_clean_move_has_no_findings (test_adapters.TestCompositionValidation.test_a_clean_move_has_no_findings) ... ok
+test_a_missing_composition_or_geometry_is_an_error_never_a_silent_pass 
+(test_adapters.TestCompositionValidation.test_a_missing_composition_or_geometry_is_an_error_never_a_silent_pass) ... ok
+test_an_edit_time_confirmation_is_an_override_too_and_says_so 
+(test_adapters.TestCompositionValidation.test_an_edit_time_confirmation_is_an_override_too_and_says_so) ... ok
+test_an_overlap_is_an_error_that_names_both_tiles_and_the_region 
+(test_adapters.TestCompositionValidation.test_an_overlap_is_an_error_that_names_both_tiles_and_the_region) ... ok
+test_describe_lists_positions_and_says_sizes_come_from_the_dump 
+(test_adapters.TestCompositionValidation.test_describe_lists_positions_and_says_sizes_come_from_the_dump) ... ok
+test_the_build_parameter_override_is_recorded 
+(test_adapters.TestCompositionValidation.test_the_build_parameter_override_is_recorded) ... ok
+test_the_existing_bounds_checks_still_block 
+(test_adapters.TestCompositionValidation.test_the_existing_bounds_checks_still_block) ... ok
+test_two_edited_cells_colliding_report_the_pair_once 
+(test_adapters.TestCompositionValidation.test_two_edited_cells_colliding_report_the_pair_once) ... ok
+test_an_output_record_carries_hashes_crc_and_diff 
+(test_adapters.TestDiffAndManifest.test_an_output_record_carries_hashes_crc_and_diff) ... ok
+test_compare_separates_the_three_layers (test_adapters.TestDiffAndManifest.test_compare_separates_the_three_layers) 
+... ok
+test_pptr_multiset (test_adapters.TestDiffAndManifest.test_pptr_multiset) ... ok
+test_read_package_accepts_schema_1_and_2_and_refuses_anything_else 
+(test_adapters.TestDiffAndManifest.test_read_package_accepts_schema_1_and_2_and_refuses_anything_else) ... ok
+test_schema2_package_keeps_every_schema1_key_and_adds_the_sections 
+(test_adapters.TestDiffAndManifest.test_schema2_package_keeps_every_schema1_key_and_adds_the_sections) ... ok
+test_a_read_is_read_only_and_says_when_no_adapter_owns_the_object 
+(test_adapters.TestEngineMethods.test_a_read_is_read_only_and_says_when_no_adapter_owns_the_object) ... ok
+test_a_read_of_a_bundle_that_exists_nowhere_is_a_clean_not_found 
+(test_adapters.TestEngineMethods.test_a_read_of_a_bundle_that_exists_nowhere_is_a_clean_not_found) ... ok
+test_an_empty_project_reviews_to_a_ready_plan 
+(test_adapters.TestEngineMethods.test_an_empty_project_reviews_to_a_ready_plan) ... ok
+test_the_adapter_table_lists_all_five_with_their_evidence 
+(test_adapters.TestEngineMethods.test_the_adapter_table_lists_all_five_with_their_evidence) ... ok
+test_the_build_method_accepts_the_two_recorded_overrides 
+(test_adapters.TestEngineMethods.test_the_build_method_accepts_the_two_recorded_overrides) ... ok
+test_a_tile_move_is_collected_and_validated (test_adapters.TestPlan.test_a_tile_move_is_collected_and_validated) ... ok
+test_an_empty_project_reviews_to_an_empty_ready_plan 
+(test_adapters.TestPlan.test_an_empty_project_reviews_to_an_empty_ready_plan) ... ok
+test_an_overlapping_tile_move_blocks_the_review 
+(test_adapters.TestPlan.test_an_overlapping_tile_move_blocks_the_review) ... ok
+test_sheet_ops_cover_the_snapshot_and_report_a_missing_sheet 
+(test_adapters.TestPlan.test_sheet_ops_cover_the_snapshot_and_report_a_missing_sheet) ... ok
+test_the_impact_rows_use_the_registry_and_never_guess 
+(test_adapters.TestPlan.test_the_impact_rows_use_the_registry_and_never_guess) ... ok
+test_without_a_registry_the_impact_is_reported_not_evaluated 
+(test_adapters.TestPlan.test_without_a_registry_the_impact_is_reported_not_evaluated) ... ok
+test_a_resolved_identity_or_reference_edit_is_not_blocked_by_the_policy 
+(test_adapters.TestPolicy.test_a_resolved_identity_or_reference_edit_is_not_blocked_by_the_policy) ... ok
+test_a_value_edit_with_a_complete_graph_is_ready 
+(test_adapters.TestPolicy.test_a_value_edit_with_a_complete_graph_is_ready) ... ok
+test_a_value_edit_with_an_unknown_graph_still_builds_with_uncertain_readiness 
+(test_adapters.TestPolicy.test_a_value_edit_with_an_unknown_graph_still_builds_with_uncertain_readiness) ... ok
+test_an_adapter_error_blocks_and_ready_becomes_blocked 
+(test_adapters.TestPolicy.test_an_adapter_error_blocks_and_ready_becomes_blocked) ... ok
+test_an_unclassifiable_edit_blocks_with_no_override 
+(test_adapters.TestPolicy.test_an_unclassifiable_edit_blocks_with_no_override) ... ok
+test_identity_and_reference_block_until_resolved 
+(test_adapters.TestPolicy.test_identity_and_reference_block_until_resolved) ... ok
+test_the_explicit_override_passes_a_blocked_impact_and_is_recorded 
+(test_adapters.TestPolicy.test_the_explicit_override_passes_a_blocked_impact_and_is_recorded) ... ok
+test_a_clean_real_move_builds_and_the_manifest_records_one_changed_object 
+(test_adapters.TestStage3Regression.test_a_clean_real_move_builds_and_the_manifest_records_one_changed_object) ... ok
+test_a_colliding_real_move_needs_a_recorded_override_to_build 
+(test_adapters.TestStage3Regression.test_a_colliding_real_move_needs_a_recorded_override_to_build) ... ok
+test_rpc_and_methods_commands (test_api.Cli.test_rpc_and_methods_commands) ... ok
+test_shell_origins_only_and_token_still_required (test_api.Cors.test_shell_origins_only_and_token_still_required) ... 
+%USERPROFILE%\AppData\Local\Programs\Python\Python314\Lib\tempfile.py:538: ResourceWarning: Implicitly cleaning up 
+<HTTPError 403: 'Forbidden'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_migration_is_an_exact_round_trip_and_keeps_the_old_file 
+(test_api.FolderProjects.test_migration_is_an_exact_round_trip_and_keeps_the_old_file) ... ok
+test_saving_a_model_keeps_a_folder_project_a_folder 
+(test_api.FolderProjects.test_saving_a_model_keeps_a_folder_project_a_folder) ... ok
+test_text_edits_compile_and_report_problems_with_lines 
+(test_api.FolderProjects.test_text_edits_compile_and_report_problems_with_lines) ... ok
+test_jobs_run_in_order_with_progress_events_and_errors 
+(test_api.Jobs.test_jobs_run_in_order_with_progress_events_and_errors) ... ok
+test_slow_subscribers_lose_old_events_and_never_block 
+(test_api.Jobs.test_slow_subscribers_lose_old_events_and_never_block) ... ok
+test_calls_errors_and_batches (test_api.Rpc.test_calls_errors_and_batches) ... ok
+test_jobs_through_rpc_and_introspection (test_api.Rpc.test_jobs_through_rpc_and_introspection) ... ok
+test_project_routing_choices_are_explicit_and_saved (test_api.Rpc.test_project_routing_choices_are_explicit_and_saved) 
+... ok
+test_typed_application_errors (test_api.Rpc.test_typed_application_errors) ... ok
+test_types_optionals_and_unknowns (test_api.Schema.test_types_optionals_and_unknowns) ... ok
+test_project_wide_find (test_api.Search.test_project_wide_find) ... ok
+test_every_route_of_the_first_server_has_a_method_and_back 
+(test_api.Table.test_every_route_of_the_first_server_has_a_method_and_back) ... ok
+test_methods_point_at_real_engine_operations (test_api.Table.test_methods_point_at_real_engine_operations) ... ok
+test_http_rpc_and_event_stream (test_api.Transport.test_http_rpc_and_event_stream) ... ok
+test_a_switch_shows_one_branch_and_says_so (test_assets.Labels.test_a_switch_shows_one_branch_and_says_so) ... ok
+test_bound_text_is_labelled_sample_or_empty_and_set_text_is_not 
+(test_assets.Labels.test_bound_text_is_labelled_sample_or_empty_and_set_text_is_not) ... ok
+test_the_html_marks_sample_text_and_names_the_font 
+(test_assets.Labels.test_the_html_marks_sample_text_and_names_the_font) ... ok
+test_a_tint_is_multiplied_in_and_flagged_mapped (test_assets.Pass.test_a_tint_is_multiplied_in_and_flagged_mapped) ... 
+ok
+test_an_inherited_font_reuses_the_declaring_ancestors_resolution 
+(test_assets.Pass.test_an_inherited_font_reuses_the_declaring_ancestors_resolution) ... ok
+test_an_unresolvable_reference_is_a_labelled_placeholder_not_a_silent_gap 
+(test_assets.Pass.test_an_unresolvable_reference_is_a_labelled_placeholder_not_a_silent_gap) ... ok
+test_the_bundle_a_value_is_resolved_against_is_the_one_its_sheet_was_read_from 
+(test_assets.Pass.test_the_bundle_a_value_is_resolved_against_is_the_one_its_sheet_was_read_from) ... ok
+test_the_two_worked_examples_resolve_with_their_own_source_bundles 
+(test_assets.Real.test_the_two_worked_examples_resolve_with_their_own_source_bundles) ... skipped 'not run, build 
+mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_parse_and_font_family (test_assets.Refs.test_parse_and_font_family) ... ok
+test_initial_needs_no_declaration_and_the_initial_value 
+(test_atlas.Amendment1.test_initial_needs_no_declaration_and_the_initial_value) ... ok
+test_sources_include_inherited_and_initial (test_atlas.Amendment1.test_sources_include_inherited_and_initial) ... ok
+test_matches_unchanged_and_states_added (test_atlas.CascadeExtension.test_matches_unchanged_and_states_added) ... ok
+test_every_sheet_searched_and_hits_split (test_atlas.CodeSearch.test_every_sheet_searched_and_hits_split) ... ok
+test_checked_winner_is_not_hover_only (test_atlas.ContractShapes.test_checked_winner_is_not_hover_only) ... ok
+test_code_search_finds_a_colour_the_needles_miss 
+(test_atlas.ContractShapes.test_code_search_finds_a_colour_the_needles_miss) ... ok
+test_output_keys_are_the_contracts (test_atlas.ContractShapes.test_output_keys_are_the_contracts) ... ok
+test_sheet_name_unique_inside_a_bundle (test_atlas.ContractShapes.test_sheet_name_unique_inside_a_bundle) ... ok
+test_dumps_is_deterministic_lf (test_atlas.IndexValidation.test_dumps_is_deterministic_lf) ... ok
+test_valid_and_broken (test_atlas.IndexValidation.test_valid_and_broken) ... ok
+test_complete_and_assembled_tags (test_atlas.Markup.test_complete_and_assembled_tags) ... ok
+test_line_numbers_follow_the_printed_sheet (test_atlas.RuleEvidence.test_line_numbers_follow_the_printed_sheet) ... ok
+test_resting_winner_and_hover_only (test_atlas.RuleEvidence.test_resting_winner_and_hover_only) ... ok
+test_sheet_outside_the_measured_root_does_not_apply 
+(test_atlas.RuleEvidence.test_sheet_outside_the_measured_root_does_not_apply) ... ok
+test_specificity_beats_later_rule (test_atlas.RuleEvidence.test_specificity_beats_later_rule) ... ok
+test_parse (test_atlas_join.Colours.test_parse) ... ok
+test_same_colour_is_8_bit (test_atlas_join.Colours.test_same_colour_is_8_bit) ... ok
+test_the_review_offers_the_requested_row_and_the_low_impact_aligned_row 
+(test_build5g.AddCellPlacementOptions.test_the_review_offers_the_requested_row_and_the_low_impact_aligned_row) ... ok
+test_a_move_is_built_into_the_compositions_own_bundle_including_ui_tactics 
+(test_build5g.BundleRoute.test_a_move_is_built_into_the_compositions_own_bundle_including_ui_tactics) ... ok
+test_an_injected_extra_change_fails_the_cell_layer_and_is_named 
+(test_build5g.BundleRoute.test_an_injected_extra_change_fails_the_cell_layer_and_is_named) ... ok
+test_only_target_bundles_are_rebuilt (test_build5g.BundleRoute.test_only_target_bundles_are_rebuilt) ... ok
+test_referrers_are_reported_as_affected_not_rebuilt 
+(test_build5g.BundleRoute.test_referrers_are_reported_as_affected_not_rebuilt) ... ok
+test_the_cell_layer_matches_the_intended_move_exactly 
+(test_build5g.BundleRoute.test_the_cell_layer_matches_the_intended_move_exactly) ... ok
+test_the_archived_set_c_and_the_live_workspace_are_unchanged 
+(test_build5g.Guards.test_the_archived_set_c_and_the_live_workspace_are_unchanged) ... ok
+test_a_replaced_bundle_with_a_manifest_entry_is_a_manifest_mismatch 
+(test_build5g.ManifestIntegrity.test_a_replaced_bundle_with_a_manifest_entry_is_a_manifest_mismatch) ... ok
+test_a_resize_and_an_add_report_the_optional_tiles_they_hide 
+(test_build5g.OptionalSlotEffects.test_a_resize_and_an_add_report_the_optional_tiles_they_hide) ... ok
+test_add_and_replace_build_without_an_override_and_remove_or_reorder_stay_refused (test_build5g.OptionalSlotsPromotion.
+test_add_and_replace_build_without_an_override_and_remove_or_reorder_stay_refused) ... ok
+test_install_preflight_on_a_scratch_copy_of_set_c 
+(test_build5g.Preflight.test_install_preflight_on_a_scratch_copy_of_set_c) ... ok
+test_the_calibration_c_baseline_is_byte_identical 
+(test_build5g.Preflight.test_the_calibration_c_baseline_is_byte_identical) ... ok
+test_the_calibration_no_change_gate_is_byte_identical 
+(test_build5g.Preflight.test_the_calibration_no_change_gate_is_byte_identical) ... ok
+test_a_supported_wallpaper_takes_the_skin_folder_route_and_writes_the_picture 
+(test_build5g.Routing.test_a_supported_wallpaper_takes_the_skin_folder_route_and_writes_the_picture) ... ok
+test_an_unsupported_asset_is_refused_with_its_reason 
+(test_build5g.Routing.test_an_unsupported_asset_is_refused_with_its_reason) ... ok
+test_every_kind_has_a_route_and_a_reason (test_build5g.Routing.test_every_kind_has_a_route_and_a_reason) ... ok
+test_the_skin_route_refuses_a_fragment_the_writer_cannot_write 
+(test_build5g.Routing.test_the_skin_route_refuses_a_fragment_the_writer_cannot_write) ... ok
+test_a_mixed_session_produces_one_skin_folder_and_one_package 
+(test_build5g.Safety.test_a_mixed_session_produces_one_skin_folder_and_one_package) ... ok
+test_an_identity_mismatch_is_refused (test_build5g.Safety.test_an_identity_mismatch_is_refused) ... ok
+test_stale_and_unresolved_operations_are_refused 
+(test_build5g.Safety.test_stale_and_unresolved_operations_are_refused) ... ok
+test_the_overlap_gate_does_not_flag_pre_existing_design_overlaps 
+(test_build5g.Safety.test_the_overlap_gate_does_not_flag_pre_existing_design_overlaps) ... ok
+test_the_overlap_gate_runs_on_the_composition_after_all_moves 
+(test_build5g.Safety.test_the_overlap_gate_runs_on_the_composition_after_all_moves) ... ok
+test_two_builds_of_the_same_session_are_byte_identical 
+(test_build5g.Safety.test_two_builds_of_the_same_session_are_byte_identical) ... ok
+test_two_moves_on_the_same_cell_conflict (test_build5g.Safety.test_two_moves_on_the_same_cell_conflict) ... ok
+test_every_stock_overlap_is_listed_with_the_rule 
+(test_build5g.StockOverlaps.test_every_stock_overlap_is_listed_with_the_rule) ... ok
+test_a_cell_at_the_packed_row_builds_without_an_override 
+(test_build5g.TestAddCellPromotion.test_a_cell_at_the_packed_row_builds_without_an_override) ... ok
+test_a_row_the_runtime_would_pack_elsewhere_is_refused_with_the_packed_row_named 
+(test_build5g.TestAddCellPromotion.test_a_row_the_runtime_would_pack_elsewhere_is_refused_with_the_packed_row_named) 
+... ok
+test_a_resize_enlargement_builds_and_a_shrink_below_the_config_is_refused 
+(test_build5g.TestOnlyResize.test_a_resize_enlargement_builds_and_a_shrink_below_the_config_is_refused) ... ok
+test_a_small_layout_is_not_truncated (test_cap.Budget.test_a_small_layout_is_not_truncated) ... skipped 'not run, 
+build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_the_largest_layout_is_capped_and_opens_lazily 
+(test_cap.Budget.test_the_largest_layout_is_capped_and_opens_lazily) ... skipped 'not run, build mismatch: written 
+against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_the_thirteen_are_inside_the_cached_budget (test_cap.Budget.test_the_thirteen_are_inside_the_cached_budget) ... 
+skipped 'not run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_cut_is_breadth_first_and_children_are_all_or_none 
+(test_cap.Cap.test_cut_is_breadth_first_and_children_are_all_or_none) ... ok
+test_open_expands_one_branch_and_moves_nothing_else (test_cap.Cap.test_open_expands_one_branch_and_moves_nothing_else) 
+... ok
+test_opening_a_stub_of_an_opened_branch_goes_one_more_level 
+(test_cap.Cap.test_opening_a_stub_of_an_opened_branch_goes_one_more_level) ... ok
+test_small_tree_is_untouched (test_cap.Cap.test_small_tree_is_untouched) ... ok
+test_zero_cap_means_every_node (test_cap.Cap.test_zero_cap_means_every_node) ... ok
+test_a_capture_without_the_flag_says_so (test_captures.Bindings.test_a_capture_without_the_flag_says_so) ... ok
+test_delivered_texts_are_the_visible_sitext_values_as_read 
+(test_captures.Bindings.test_delivered_texts_are_the_visible_sitext_values_as_read) ... ok
+test_summary_counts_binder_state_and_never_fills_in_a_path 
+(test_captures.Bindings.test_summary_counts_binder_state_and_never_fills_in_a_path) ... ok
+test_a_missing_hash_is_supplied_lazily_only_for_candidates 
+(test_captures.Matching.test_a_missing_hash_is_supplied_lazily_only_for_candidates) ... ok
+test_ambiguous_name_without_a_matching_hash_is_not_guessed 
+(test_captures.Matching.test_ambiguous_name_without_a_matching_hash_is_not_guessed) ... ok
+test_hash_name_ambiguity_and_missing_are_all_reported 
+(test_captures.Matching.test_hash_name_ambiguity_and_missing_are_all_reported) ... ok
+test_a_truncated_line_and_a_foreign_file_are_refused 
+(test_captures.Readers.test_a_truncated_line_and_a_foreign_file_are_refused) ... ok
+test_an_aborted_capture_is_reported_not_repaired 
+(test_captures.Readers.test_an_aborted_capture_is_reported_not_repaired) ... ok
+test_expectations_are_exactly_what_was_measured 
+(test_captures.Readers.test_expectations_are_exactly_what_was_measured) ... ok
+test_reads_header_elements_footer_and_summarises 
+(test_captures.Readers.test_reads_header_elements_footer_and_summarises) ... ok
+test_template_sources_with_subtree_sizes (test_captures.Readers.test_template_sources_with_subtree_sizes) ... ok
+test_parsed_layouts_carry_the_content_hash_used_for_matching 
+(test_captures.RealHash.test_parsed_layouts_carry_the_content_hash_used_for_matching) ... skipped 'not run, build 
+mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_a_signature_match_with_another_rule_count_is_not_a_match 
+(test_captures.SheetContent.test_a_signature_match_with_another_rule_count_is_not_a_match) ... ok
+test_identified_ambiguous_not_found_and_unreadable 
+(test_captures.SheetContent.test_identified_ambiguous_not_found_and_unreadable) ... ok
+test_signature_is_stable_and_order_and_property_count_sensitive 
+(test_captures.SheetContent.test_signature_is_stable_and_order_and_property_count_sensitive) ... ok
+test_another_mode_says_so (test_captures.Transitions.test_another_mode_says_so) ... ok
+test_the_summary_counts_classes_and_pseudo_changes_and_keeps_events_out_of_the_elements 
+(test_captures.Transitions.test_the_summary_counts_classes_and_pseudo_changes_and_keeps_events_out_of_the_elements) 
+... ok
+test_a_real_sheet_edit_reports_its_catalog_and_manifest_integrity 
+(test_catalog.TestBuildIntegration.test_a_real_sheet_edit_reports_its_catalog_and_manifest_integrity) ... ok
+test_a_stale_catalog_identity_is_its_own_status_not_a_silent_comparison 
+(test_catalog.TestBuildIntegration.test_a_stale_catalog_identity_is_its_own_status_not_a_silent_comparison) ... ok
+test_without_a_profile_the_integrity_is_recorded_as_not_checked_never_faked 
+(test_catalog.TestBuildIntegration.test_without_a_profile_the_integrity_is_recorded_as_not_checked_never_faked) ... ok
+test_bad_pointers_and_truncated_records_are_rejected_and_isolated 
+(test_catalog.TestCatalogParser.test_bad_pointers_and_truncated_records_are_rejected_and_isolated) ... ok
+test_crc_status_values_stay_separate (test_catalog.TestCatalogParser.test_crc_status_values_stay_separate) ... ok
+test_duplicate_filenames_are_ambiguous_never_one_picked 
+(test_catalog.TestCatalogParser.test_duplicate_filenames_are_ambiguous_never_one_picked) ... ok
+test_known_record_offsets_fields_and_lookup 
+(test_catalog.TestCatalogParser.test_known_record_offsets_fields_and_lookup) ... ok
+test_read_never_modifies_the_file (test_catalog.TestCatalogParser.test_read_never_modifies_the_file) ... ok
+test_the_record_anchor_is_structural_not_a_size_search 
+(test_catalog.TestCatalogParser.test_the_record_anchor_is_structural_not_a_size_search) ... ok
+test_unknown_header_or_version_is_unsupported_not_guessed 
+(test_catalog.TestCatalogParser.test_unknown_header_or_version_is_unsupported_not_guessed) ... ok
+test_unreadable_catalog_is_a_clean_failure (test_catalog.TestCatalogParser.test_unreadable_catalog_is_a_clean_failure) 
+... ok
+test_all_four_stage_3_reference_values_reproduce 
+(test_catalog.TestCrc.test_all_four_stage_3_reference_values_reproduce) ... ok
+test_the_compressed_file_crc_is_not_the_uncompressed_crc 
+(test_catalog.TestCrc.test_the_compressed_file_crc_is_not_the_uncompressed_crc) ... ok
+test_status_annotate_and_bundle_through_the_engine_without_touching_the_game 
+(test_catalog.TestEngineMethods.test_status_annotate_and_bundle_through_the_engine_without_touching_the_game) ... ok
+test_the_scan_job_result_keeps_its_shape_and_the_annotation_is_cancellable 
+(test_catalog.TestEngineMethods.test_the_scan_job_result_keeps_its_shape_and_the_annotation_is_cancellable) ... ok
+test_a_unique_whole_file_crc_is_a_match_and_says_how_it_was_found 
+(test_catalog.TestFmManifest.test_a_unique_whole_file_crc_is_a_match_and_says_how_it_was_found) ... ok
+test_missing_and_ambiguous_entries_are_distinct_states 
+(test_catalog.TestFmManifest.test_missing_and_ambiguous_entries_are_distinct_states) ... ok
+test_missing_manifest_is_unsupported_and_a_failed_read_is_reported 
+(test_catalog.TestFmManifest.test_missing_manifest_is_unsupported_and_a_failed_read_is_reported) ... ok
+test_the_real_manifest_if_present_is_never_written 
+(test_catalog.TestFmManifest.test_the_real_manifest_if_present_is_never_written) ... ok
+test_the_uncompressed_bundle_crc_is_never_used_here 
+(test_catalog.TestFmManifest.test_the_uncompressed_bundle_crc_is_never_used_here) ... ok
+test_a_changed_bundle_is_reannotated (test_catalog.TestInventoryIntegration.test_a_changed_bundle_is_reannotated) ... 
+ok
+test_a_changed_catalog_identity_reannotates_everything 
+(test_catalog.TestInventoryIntegration.test_a_changed_catalog_identity_reannotates_everything) ... ok
+test_a_failed_or_absent_catalog_is_reported_not_faked 
+(test_catalog.TestInventoryIntegration.test_a_failed_or_absent_catalog_is_reported_not_faked) ... ok
+test_a_stale_profile_catalog_is_said_out_loud 
+(test_catalog.TestInventoryIntegration.test_a_stale_profile_catalog_is_said_out_loud) ... ok
+test_annotation_can_be_cancelled_and_keeps_what_it_wrote 
+(test_catalog.TestInventoryIntegration.test_annotation_can_be_cancelled_and_keeps_what_it_wrote) ... ok
+test_annotation_fills_every_status_honestly 
+(test_catalog.TestInventoryIntegration.test_annotation_fills_every_status_honestly) ... ok
+test_annotation_is_incremental_without_any_bundle_reparse 
+(test_catalog.TestInventoryIntegration.test_annotation_is_incremental_without_any_bundle_reparse) ... ok
+test_integrity_bundle_names_every_hash_for_what_it_is 
+(test_catalog.TestInventoryIntegration.test_integrity_bundle_names_every_hash_for_what_it_is) ... ok
+test_a_new_package_carries_the_integrity_keys_optionally 
+(test_catalog.TestSchemaCompat.test_a_new_package_carries_the_integrity_keys_optionally) ... ok
+test_schema1_and_integrityless_schema2_both_load 
+(test_catalog.TestSchemaCompat.test_schema1_and_integrityless_schema2_both_load) ... ok
+test_records_and_reference_values (test_catalog.TestSetCCatalog.test_records_and_reference_values) ... ok
+test_the_record_crc_equals_the_bundle_uncompressed_crc_for_sampled_bundles 
+(test_catalog.TestSetCCatalog.test_the_record_crc_equals_the_bundle_uncompressed_crc_for_sampled_bundles) ... ok
+test_lists_competition_sheets_that_redefine_the_edited_token 
+(test_competition.BundesligaWarnings.test_lists_competition_sheets_that_redefine_the_edited_token) ... ok
+test_the_warning_block_reports_the_project_choice_off_by_default 
+(test_competition.BundesligaWarnings.test_the_warning_block_reports_the_project_choice_off_by_default) ... ok
+test_warns_only_where_a_colour_font_or_size_rule_touches_the_edit 
+(test_competition.BundesligaWarnings.test_warns_only_where_a_colour_font_or_size_rule_touches_the_edit) ... ok
+test_analyse (test_core.Diagnostic.test_analyse) ... ok
+test_build_install_restore (test_core.Flow.test_build_install_restore) ... ok
+test_a_restore_copy_inside_the_game_folder_is_never_the_game 
+(test_core.GameFolderDetection.test_a_restore_copy_inside_the_game_folder_is_never_the_game)
+2026-11-12: 'FM Blog Classic Skin 112 Restore/original/game/fm_Data' sorted before 'fm_Data' and was taken as the 
+game. ... ok
+test_crimson_preset (test_core.Index.test_crimson_preset) ... ok
+test_index (test_core.Index.test_index) ... ok
+test_reach (test_core.Index.test_reach) ... ok
+test_cold_start_two_clicks (test_core.Launcher.test_cold_start_two_clicks)
+Two clicks at the same moment with no server running: one server, the loser waits, both open the URL. ... skipped 
+'needs bash and curl'
+test_generate (test_core.Launcher.test_generate) ... ok
+http://127.0.0.1:8793/?t=7LMHRskOUYr9LDoDMy663OTTznH7I-nt
+test_server_state_ping_quit (test_core.Launcher.test_server_state_ping_quit) ... ok
+test_apply_gate_contrast (test_core.Patch.test_apply_gate_contrast) ... ok
+test_skip_and_noop (test_core.Patch.test_skip_and_noop) ... ok
+test_specificity_raise (test_core.Patch.test_specificity_raise) ... ok
+test_validate (test_core.Patch.test_validate) ... ok
+test_alpha_round_trip_through_sheetpatcher (test_core.Rgba.test_alpha_round_trip_through_sheetpatcher) ... ok
+test_contrast_composites_alpha (test_core.Rgba.test_contrast_composites_alpha) ... ok
+test_conversions_at_the_boundaries (test_core.Rgba.test_conversions_at_the_boundaries) ... ok
+test_index_keys_literals_on_full_rgba (test_core.Rgba.test_index_keys_literals_on_full_rgba) ... ok
+test_migration (test_core.Rgba.test_migration) ... ok
+test_out_of_range_bundle_colours_are_failures_not_guesses 
+(test_core.Rgba.test_out_of_range_bundle_colours_are_failures_not_guesses)
+Real-bundle findings 2026-11-11: #AF78FF with alpha 100.0, and .continue-button---carabao-cup ... ok
+test_percent_alpha_only_at_the_ingestion_boundaries 
+(test_core.Rgba.test_percent_alpha_only_at_the_ingestion_boundaries) ... ok
+test_modified_ui_bundle_or_updated_catalog_blocks_install 
+(test_core.TamperBeforeInstall.test_modified_ui_bundle_or_updated_catalog_blocks_install) ... ok
+test_clean_build_passes (test_core.UntouchedGate.test_clean_build_passes) ... ok
+test_nan_in_vanilla_does_not_break_the_comparison 
+(test_core.UntouchedGate.test_nan_in_vanilla_does_not_break_the_comparison) ... ok
+test_object_set_must_match_and_the_gate_blocks_install 
+(test_core.UntouchedGate.test_object_set_must_match_and_the_gate_blocks_install) ... ok
+test_untouched_sheet_mutated_after_the_build_fails_and_is_named 
+(test_core.UntouchedGate.test_untouched_sheet_mutated_after_the_build_fails_and_is_named) ... ok
+test_vanilla_pool_entry_altered_in_a_changed_sheet_fails 
+(test_core.UntouchedGate.test_vanilla_pool_entry_altered_in_a_changed_sheet_fails) ... ok
+test_decode (test_core.Uss.test_decode) ... ok
+test_decoder_reads_what_token_patch_writes (test_core.Uss.test_decoder_reads_what_token_patch_writes) ... ok
+test_a_stale_or_ambiguous_handle_is_refused 
+(test_declaration_writer.DeclarationWriter.test_a_stale_or_ambiguous_handle_is_refused) ... ok
+test_every_other_rule_and_declaration_is_identical_and_colors_only_grow 
+(test_declaration_writer.DeclarationWriter.test_every_other_rule_and_declaration_is_identical_and_colors_only_grow) 
+... ok
+test_literal_to_literal (test_declaration_writer.DeclarationWriter.test_literal_to_literal) ... ok
+test_the_patcher_applies_a_declaration_edit_and_records_it 
+(test_declaration_writer.DeclarationWriter.test_the_patcher_applies_a_declaration_edit_and_records_it) ... ok
+test_two_bundle_builds_are_byte_identical_and_only_one_object_changes 
+(test_declaration_writer.DeclarationWriter.test_two_bundle_builds_are_byte_identical_and_only_one_object_changes) ... 
+ok
+test_var_to_literal_changes_only_that_declaration 
+(test_declaration_writer.DeclarationWriter.test_var_to_literal_changes_only_that_declaration) ... ok
+test_ambiguous_referrers_are_unknown_never_assumed 
+(test_depgraph.TestAffected.test_ambiguous_referrers_are_unknown_never_assumed) ... ok
+test_identity_edit_requires_the_resolved_referrers_and_names_what_is_unknown 
+(test_depgraph.TestAffected.test_identity_edit_requires_the_resolved_referrers_and_names_what_is_unknown) ... ok
+test_identity_is_complete_when_every_bundle_is_built_and_there_is_no_guid 
+(test_depgraph.TestAffected.test_identity_is_complete_when_every_bundle_is_built_and_there_is_no_guid) ... ok
+test_input_checks (test_depgraph.TestAffected.test_input_checks) ... ok
+test_reference_edit_needs_the_targets_to_decide_the_dependency_list 
+(test_depgraph.TestAffected.test_reference_edit_needs_the_targets_to_decide_the_dependency_list) ... ok
+test_value_edit_rebuilds_only_the_own_bundle_and_lists_referrers_as_possible 
+(test_depgraph.TestAffected.test_value_edit_rebuilds_only_the_own_bundle_and_lists_referrers_as_possible) ... ok
+test_a_bundle_that_leaves_the_inventory_loses_its_edges 
+(test_depgraph.TestBuild.test_a_bundle_that_leaves_the_inventory_loses_its_edges) ... ok
+test_a_failing_bundle_is_isolated_and_leaves_no_edges 
+(test_depgraph.TestBuild.test_a_failing_bundle_is_isolated_and_leaves_no_edges) ... ok
+test_a_stale_bundle_is_recorded_as_failed_stale 
+(test_depgraph.TestBuild.test_a_stale_bundle_is_recorded_as_failed_stale) ... ok
+test_cancel_keeps_finished_bundles_and_still_resolves 
+(test_depgraph.TestBuild.test_cancel_keeps_finished_bundles_and_still_resolves) ... ok
+test_progress_and_summary (test_depgraph.TestBuild.test_progress_and_summary) ... ok
+test_rebuild_flag_and_widening_the_scope (test_depgraph.TestBuild.test_rebuild_flag_and_widening_the_scope) ... ok
+test_scope_ui_builds_assets_only_for_ui_bundles 
+(test_depgraph.TestBuild.test_scope_ui_builds_assets_only_for_ui_bundles) ... ok
+test_second_build_skips_everything_and_a_changed_hash_rebuilds_only_that_bundle 
+(test_depgraph.TestBuild.test_second_build_skips_everything_and_a_changed_hash_rebuilds_only_that_bundle) ... ok
+test_cab_names (test_depgraph.TestExtraction.test_cab_names) ... ok
+test_pptr_and_guid_with_provenance_and_collapse 
+(test_depgraph.TestExtraction.test_pptr_and_guid_with_provenance_and_collapse) ... ok
+test_roles_come_from_the_object_own_fields (test_depgraph.TestExtraction.test_roles_come_from_the_object_own_fields) 
+... ok
+test_the_field_role_hint_needs_a_known_field 
+(test_depgraph.TestExtraction.test_the_field_role_hint_needs_a_known_field) ... ok
+test_the_reference_limit_is_reported (test_depgraph.TestExtraction.test_the_reference_limit_is_reported) ... ok
+test_a_field_hint_narrows_but_is_labelled_as_weaker 
+(test_depgraph.TestGuidResolution.test_a_field_hint_narrows_but_is_labelled_as_weaker) ... ok
+test_ambiguous_referrers_are_found_by_used_by_through_their_candidates 
+(test_depgraph.TestGuidResolution.test_ambiguous_referrers_are_found_by_used_by_through_their_candidates) ... ok
+test_layout_pair_names_the_layout_from_the_inline_sheet_pointer 
+(test_depgraph.TestGuidResolution.test_layout_pair_names_the_layout_from_the_inline_sheet_pointer) ... ok
+test_single_and_missing_guid (test_depgraph.TestGuidResolution.test_single_and_missing_guid) ... ok
+test_two_unrelated_assets_stay_ambiguous_and_keep_candidates 
+(test_depgraph.TestGuidResolution.test_two_unrelated_assets_stay_ambiguous_and_keep_candidates) ... ok
+test_cycles_and_self_references_are_reported_not_followed_forever 
+(test_depgraph.TestQueries.test_cycles_and_self_references_are_reported_not_followed_forever) ... ok
+test_depth_and_node_limits_are_reported (test_depgraph.TestQueries.test_depth_and_node_limits_are_reported) ... ok
+test_derived_bundle_edges_are_marked_not_direct 
+(test_depgraph.TestQueries.test_derived_bundle_edges_are_marked_not_direct) ... ok
+test_the_unique_key_rejects_a_duplicate_and_the_bundle_keeps_its_previous_graph 
+(test_depgraph.TestQueries.test_the_unique_key_rejects_a_duplicate_and_the_bundle_keeps_its_previous_graph) ... ok
+test_uses_and_used_by_are_the_same_edges (test_depgraph.TestQueries.test_uses_and_used_by_are_the_same_edges) ... ok
+test_a_queued_graph_build_can_be_cancelled 
+(test_depgraph.TestRealExtractionAndEngine.test_a_queued_graph_build_can_be_cancelled) ... ok
+test_extraction_from_a_real_bundle_file_and_stale_detection 
+(test_depgraph.TestRealExtractionAndEngine.test_extraction_from_a_real_bundle_file_and_stale_detection) ... ok
+test_graph_methods_through_the_engine_do_not_touch_the_game_folder 
+(test_depgraph.TestRealExtractionAndEngine.test_graph_methods_through_the_engine_do_not_touch_the_game_folder) ... ok
+test_a_stage_4b_database_is_upgraded_in_place 
+(test_depgraph.TestRegistryUpgrade.test_a_stage_4b_database_is_upgraded_in_place) ... ok
+test_bundle_level_edges (test_depgraph.TestResolution.test_bundle_level_edges) ... ok
+test_missing_cab_is_unresolved_with_its_reason 
+(test_depgraph.TestResolution.test_missing_cab_is_unresolved_with_its_reason) ... ok
+test_resolution_follows_the_inventory_without_rereading_bundles 
+(test_depgraph.TestResolution.test_resolution_follows_the_inventory_without_rereading_bundles) ... ok
+test_same_file_external_builtin_and_failures 
+(test_depgraph.TestResolution.test_same_file_external_builtin_and_failures) ... ok
+test_the_same_cab_in_two_bundles_is_ambiguous_with_both_candidates 
+(test_depgraph.TestResolution.test_the_same_cab_in_two_bundles_is_ambiguous_with_both_candidates) ... ok
+test_unresolved_and_direct_flags_are_kept_not_dropped 
+(test_depgraph.TestResolution.test_unresolved_and_direct_flags_are_kept_not_dropped) ... ok
+test_a_missing_dependency_bundle_is_reported_unresolved_not_dropped 
+(test_depgraph.TestStage2DAndStage3Relationships.test_a_missing_dependency_bundle_is_reported_unresolved_not_dropped) 
+... ok
+test_bundle_dependencies_of_the_gameworld_bundle 
+(test_depgraph.TestStage2DAndStage3Relationships.test_bundle_dependencies_of_the_gameworld_bundle) ... ok
+test_composition_set_reaches_the_six_compositions 
+(test_depgraph.TestStage2DAndStage3Relationships.test_composition_set_reaches_the_six_compositions) ... ok
+test_identity_edit_of_the_composition_set_requires_the_gameworld_bundle (test_depgraph.TestStage2DAndStage3Relationship
+s.test_identity_edit_of_the_composition_set_requires_the_gameworld_bundle) ... ok
+test_layout_to_inline_sheet_and_to_the_composition_set_through_externals (test_depgraph.TestStage2DAndStage3Relationshi
+ps.test_layout_to_inline_sheet_and_to_the_composition_set_through_externals) ... ok
+test_panel_squadscreen_reaches_its_layout_by_the_uxml_guid 
+(test_depgraph.TestStage2DAndStage3Relationships.test_panel_squadscreen_reaches_its_layout_by_the_uxml_guid) ... ok
+test_stage3_composition_edit_is_a_value_edit_that_rebuilds_one_bundle (test_depgraph.TestStage2DAndStage3Relationships.
+test_stage3_composition_edit_is_a_value_edit_that_rebuilds_one_bundle) ... ok
+test_standard_composition_places_the_five_tile_layouts_by_guid 
+(test_depgraph.TestStage2DAndStage3Relationships.test_standard_composition_places_the_five_tile_layouts_by_guid) ... ok
+test_the_build_is_clean (test_depgraph.TestStage2DAndStage3Relationships.test_the_build_is_clean) ... ok
+test_the_graph_view_is_rebuilt_from_the_same_data_not_a_second_copy 
+(test_depgraph.TestStage2DAndStage3Relationships.test_the_graph_view_is_rebuilt_from_the_same_data_not_a_second_copy) 
+... ok
+test_the_screen_view_is_a_projection_of_the_registry_graph 
+(test_depgraph.TestStage2DAndStage3Relationships.test_the_screen_view_is_a_projection_of_the_registry_graph) ... ok
+test_the_screen_view_shows_gaps_instead_of_hiding_them 
+(test_depgraph.TestStage2DAndStage3Relationships.test_the_screen_view_shows_gaps_instead_of_hiding_them) ... ok
+test_every_listed_file_hashes_to_its_recorded_normalised_value 
+(test_evidence_manifest.Manifest.test_every_listed_file_hashes_to_its_recorded_normalised_value) ... ok
+test_every_listed_file_hashes_to_its_recorded_raw_value 
+(test_evidence_manifest.Manifest.test_every_listed_file_hashes_to_its_recorded_raw_value) ... ok
+test_every_normalised_entry_has_a_raw_entry_and_the_tool_lists_the_same_files 
+(test_evidence_manifest.Manifest.test_every_normalised_entry_has_a_raw_entry_and_the_tool_lists_the_same_files) ... ok
+test_the_raw_hash_sees_a_line_ending_change_the_normalised_one_cannot 
+(test_evidence_manifest.Manifest.test_the_raw_hash_sees_a_line_ending_change_the_normalised_one_cannot) ... ok
+test_every_theme_and_screen_has_a_verdict_in_a_known_word_and_a_note 
+(test_findings.Data.test_every_theme_and_screen_has_a_verdict_in_a_known_word_and_a_note) ... ok
+test_findings_point_at_real_themes_and_screens_and_say_what_kind_they_are 
+(test_findings.Data.test_findings_point_at_real_themes_and_screens_and_say_what_kind_they_are) ... ok
+test_the_themes_match_the_gallery_and_the_numbers_quoted_agree_with_the_role_map 
+(test_findings.Data.test_the_themes_match_the_gallery_and_the_numbers_quoted_agree_with_the_role_map) ... ok
+test_findings_get_reports_only_the_screenshots_this_workspace_holds_by_name 
+(test_findings.Engine.test_findings_get_reports_only_the_screenshots_this_workspace_holds_by_name) ... ok
+test_docs_api_lists_every_method_the_engine_has 
+(test_first_skin_guide.ApiDoc.test_docs_api_lists_every_method_the_engine_has) ... ok
+test_every_bold_label_in_the_guide_is_in_the_studio 
+(test_first_skin_guide.Guide.test_every_bold_label_in_the_guide_is_in_the_studio) ... ok
+test_the_readme_points_to_the_guide (test_first_skin_guide.Guide.test_the_readme_points_to_the_guide) ... ok
+test_the_start_choices_and_the_navigation_are_named_as_the_studio_names_them 
+(test_first_skin_guide.Guide.test_the_start_choices_and_the_navigation_are_named_as_the_studio_names_them) ... ok
+test_a_hidden_live_element_the_render_draws_is_a_failure_named_visibility 
+(test_fix_round.FixRound.test_a_hidden_live_element_the_render_draws_is_a_failure_named_visibility) ... skipped 'not 
+run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_each_state_reading_is_counted_once_on_its_real_chain_and_the_variants_are_outside_the_totals (test_fix_round.FixRo
+und.test_each_state_reading_is_counted_once_on_its_real_chain_and_the_variants_are_outside_the_totals) ... skipped 
+'not run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_emitted_plus_skipped_equals_nodes_times_properties_and_paired_plus_unpaired_equals_the_dump (test_fix_round.FixRou
+nd.test_emitted_plus_skipped_equals_nodes_times_properties_and_paired_plus_unpaired_equals_the_dump) ... skipped 'not 
+run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_every_fail_row_has_a_cause_grade_or_an_explicit_unexplained_and_a_unique_id 
+(test_fix_round.FixRound.test_every_fail_row_has_a_cause_grade_or_an_explicit_unexplained_and_a_unique_id) ... skipped 
+'not run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_layers_stand_alone_inferred_and_are_in_no_total_and_no_examination 
+(test_fix_round.FixRound.test_layers_stand_alone_inferred_and_are_in_no_total_and_no_examination) ... skipped 'not 
+run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_release_notes_numbers_are_read_from_the_report_json 
+(test_fix_round.FixRound.test_release_notes_numbers_are_read_from_the_report_json) ... skipped 'not run, build 
+mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_the_coverage_tables_sum_to_the_total (test_fix_round.FixRound.test_the_coverage_tables_sum_to_the_total) ... 
+skipped 'not run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_the_preface_counts_are_the_json_counts (test_fix_round.FixRound.test_the_preface_counts_are_the_json_counts) ... 
+skipped 'not run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_the_release_notes_pairing_sentence_is_the_json_s_pairing_table 
+(test_fix_round.FixRound.test_the_release_notes_pairing_sentence_is_the_json_s_pairing_table) ... skipped 'not run, 
+build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_unexplained_exists_and_is_used (test_fix_round.FixRound.test_unexplained_exists_and_is_used) ... skipped 'not 
+run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_every_fixture_runs_and_no_new_failure_appears 
+(test_fixtures.Calibration.test_every_fixture_runs_and_no_new_failure_appears) ... skipped 'not run, build mismatch: 
+written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_state_rules_come_from_the_games_pseudo_selectors 
+(test_fixtures.Calibration.test_state_rules_come_from_the_games_pseudo_selectors)
+I3: hover colours are what the game's own :hover rules declare; a state with no rule predicts no change (the cascade 
+of the render itself still applies no state). ... skipped 'not run, build mismatch: written against 27.0.1.2503222 
+(catalog dfa1892e), the configured game is ccf4d25f'
+test_a_guid_named_template_segment_counts_as_a_template_container 
+(test_fixtures.Framework.test_a_guid_named_template_segment_counts_as_a_template_container) ... ok
+test_colours_and_numbers_compare_exactly_in_their_own_forms 
+(test_fixtures.Framework.test_colours_and_numbers_compare_exactly_in_their_own_forms) ... ok
+test_delivered_text_pairs_by_structural_path_and_never_gives_a_node_someone_elses_text 
+(test_fixtures.Framework.test_delivered_text_pairs_by_structural_path_and_never_gives_a_node_someone_elses_text) ... ok
+test_every_discovered_folder_is_a_complete_fixture 
+(test_fixtures.Framework.test_every_discovered_folder_is_a_complete_fixture) ... ok
+test_report_publishes_passes_failures_and_not_applicables_together 
+(test_fixtures.Framework.test_report_publishes_passes_failures_and_not_applicables_together) ... ok
+test_the_tolerance_is_eight_pixels_or_five_percent_whichever_is_tighter 
+(test_fixtures.Framework.test_the_tolerance_is_eight_pixels_or_five_percent_whichever_is_tighter) ... ok
+test_a_failed_call_must_leave_its_traceback_in_the_documented_log_and_the_check_notices_when_it_does_not (test_frozen.F
+rozenEngine.test_a_failed_call_must_leave_its_traceback_in_the_documented_log_and_the_check_notices_when_it_does_not) 
+... ok
+test_a_repair_release_without_its_own_report_attaches_none_instead_of_mislabelling_an_old_one (test_frozen.FrozenEngine
+.test_a_repair_release_without_its_own_report_attaches_none_instead_of_mislabelling_an_old_one) ... ok
+test_every_frozen_build_runs_the_selftest_not_only_the_release_workflow 
+(test_frozen.FrozenEngine.test_every_frozen_build_runs_the_selftest_not_only_the_release_workflow) ... ok
+test_pyinstaller_is_pinned_and_its_resolved_version_is_printed_at_build_time 
+(test_frozen.FrozenEngine.test_pyinstaller_is_pinned_and_its_resolved_version_is_printed_at_build_time) ... ok
+test_the_bundle_round_trip_passes_on_the_committed_synthetic_fixture 
+(test_frozen.FrozenEngine.test_the_bundle_round_trip_passes_on_the_committed_synthetic_fixture) ... ok
+test_the_committed_fixture_is_exactly_what_the_generator_writes_so_it_holds_no_game_content 
+(test_frozen.FrozenEngine.test_the_committed_fixture_is_exactly_what_the_generator_writes_so_it_holds_no_game_content) 
+... ok
+test_the_freeze_collects_what_the_picture_codecs_read_at_run_time_and_the_release_runs_the_selftest (test_frozen.Frozen
+Engine.test_the_freeze_collects_what_the_picture_codecs_read_at_run_time_and_the_release_runs_the_selftest) ... ok
+test_the_freeze_ships_the_fixture (test_frozen.FrozenEngine.test_the_freeze_ships_the_fixture) ... ok
+test_the_frozen_entry_installs_it_before_anything_imports_unitypy_and_the_freeze_leaves_fmod_out (test_frozen.FrozenEng
+ine.test_the_frozen_entry_installs_it_before_anything_imports_unitypy_and_the_freeze_leaves_fmod_out) ... ok
+test_the_log_path_is_documented_where_the_other_logs_are_and_named_in_the_release_notes 
+(test_frozen.FrozenEngine.test_the_log_path_is_documented_where_the_other_logs_are_and_named_in_the_release_notes) ... 
+ok
+test_the_notes_and_the_readme_say_where_the_calibration_report_of_a_repair_release_lives 
+(test_frozen.FrozenEngine.test_the_notes_and_the_readme_say_where_the_calibration_report_of_a_repair_release_lives) 
+... ok
+test_the_round_trip_reports_a_broken_write_path_a_missing_fixture_and_a_wrong_object 
+(test_frozen.FrozenEngine.test_the_round_trip_reports_a_broken_write_path_a_missing_fixture_and_a_wrong_object) ... ok
+test_the_selftest_passes_here_and_names_a_module_that_fails_to_import_even_when_it_is_not_an_importerror (test_frozen.F
+rozenEngine.test_the_selftest_passes_here_and_names_a_module_that_fails_to_import_even_when_it_is_not_an_importerror) 
+... ok
+test_the_stand_in_is_idempotent_and_does_not_replace_a_real_package_already_loaded 
+(test_frozen.FrozenEngine.test_the_stand_in_is_idempotent_and_does_not_replace_a_real_package_already_loaded) ... ok
+test_the_stand_in_makes_unitypys_export_code_importable_and_says_plainly_that_audio_is_absent (test_frozen.FrozenEngine
+.test_the_stand_in_makes_unitypys_export_code_importable_and_says_plainly_that_audio_is_absent) ... ok
+test_the_version_is_one_number_everywhere_and_has_its_notes 
+(test_frozen.FrozenEngine.test_the_version_is_one_number_everywhere_and_has_its_notes) ... ok
+test_a_projects_files_and_exports_never_contain_the_screenshots 
+(test_gamescreens.Screens.test_a_projects_files_and_exports_never_contain_the_screenshots) ... ok
+test_add_list_read_remove_round_trip_and_it_stays_in_the_workspace_folder 
+(test_gamescreens.Screens.test_add_list_read_remove_round_trip_and_it_stays_in_the_workspace_folder) ... ok
+test_every_refusal_has_its_own_sentence (test_gamescreens.Screens.test_every_refusal_has_its_own_sentence) ... ok
+test_refusals_are_in_plain_words_and_nothing_escapes_the_folder 
+(test_gamescreens.Screens.test_refusals_are_in_plain_words_and_nothing_escapes_the_folder) ... ok
+test_a_composition_changed_outside_the_cells_lists_empty_cell_changes 
+(test_goldenboy_diff_tool.CellLayerInTheManifest.test_a_composition_changed_outside_the_cells_lists_empty_cell_changes)
+The composition object changed (e.g. a non-cell field), no cell did: the entry is present with ... ok
+test_changed_remapper_mappings_are_reported_per_layout 
+(test_goldenboy_diff_tool.CellLayerInTheManifest.test_changed_remapper_mappings_are_reported_per_layout) ... ok
+test_no_composition_or_layout_change_means_no_cell_layer_key 
+(test_goldenboy_diff_tool.CellLayerInTheManifest.test_no_composition_or_layout_change_means_no_cell_layer_key)
+A real diff lists only CHANGED objects among `changed`; with none of them a composition or a ... ok
+test_one_cell_moved_and_one_added_reports_exactly_that 
+(test_goldenboy_diff_tool.CellLayerInTheManifest.test_one_cell_moved_and_one_added_reports_exactly_that) ... ok
+test_the_manifest_schema_keeps_the_cell_layer_through_read_package 
+(test_goldenboy_diff_tool.CellLayerInTheManifest.test_the_manifest_schema_keeps_the_cell_layer_through_read_package)
+read_package accepts a schema 2 package whose diff/structure carries the new keys (data inside the ... ok
+test_a_pure_position_change_is_a_move_and_a_max_change_is_a_resize (test_goldenboy_diff_tool.InsertionSafeCellMatching.
+test_a_pure_position_change_is_a_move_and_a_max_change_is_a_resize) ... ok
+test_an_inserted_cell_moves_the_later_cells_instead_of_removing_and_readding_them (test_goldenboy_diff_tool.InsertionSa
+feCellMatching.test_an_inserted_cell_moves_the_later_cells_instead_of_removing_and_readding_them) ... ok
+test_duplicate_element_ids_stay_distinguishable_by_occurrence 
+(test_goldenboy_diff_tool.InsertionSafeCellMatching.test_duplicate_element_ids_stay_distinguishable_by_occurrence) ... 
+ok
+test_the_mapping_comes_from_the_non_scalar_mappings_attribute 
+(test_goldenboy_diff_tool.RemapperMappingCapture.test_the_mapping_comes_from_the_non_scalar_mappings_attribute) ... ok
+test_add_image_bundle_refuses_modified_or_unknown_files 
+(test_images.Flow.test_add_image_bundle_refuses_modified_or_unknown_files) ... ok
+test_snapshot_build_gate_install_and_removal (test_images.Flow.test_snapshot_build_gate_install_and_removal) ... ok
+test_icon_into_every_atlas (test_images.RealBundles.test_icon_into_every_atlas) ... skipped 'not run, build mismatch: 
+written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_texture_and_svg (test_images.RealBundles.test_texture_and_svg) ... skipped 'not run, build mismatch: written 
+against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_frontend_has_the_images_tab (test_images.Routes.test_frontend_has_the_images_tab) ... ok
+test_upload_preview_remove (test_images.Routes.test_upload_preview_remove) ... 
+%USERPROFILE%\AppData\Local\Programs\Python\Python314\Lib\tempfile.py:538: ResourceWarning: Implicitly cleaning up 
+<HTTPError 400: 'Bad Request'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_check_swap (test_images.Units.test_check_swap) ... ok
+test_flagged_triangles_keep_only_the_unit_circle (test_images.Units.test_flagged_triangles_keep_only_the_unit_circle)
+Game icons draw rounded edges as flagged triangles whose interpolated circle.xy must stay inside the unit circle. ... 
+ok
+test_pack_unpack_matches_unity_color32 (test_images.Units.test_pack_unpack_matches_unity_color32) ... ok
+test_sniff_and_fit (test_images.Units.test_sniff_and_fit) ... ok
+test_svg_to_vector_fills_holes_and_alpha (test_images.Units.test_svg_to_vector_fills_holes_and_alpha) ... ok
+test_allow_actions_gate_is_kept 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_allow_actions_gate_is_kept) ... ok
+test_allow_list_is_exact_and_has_no_substring_deny 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_allow_list_is_exact_and_has_no_substring_deny) ... ok
+test_auto_scope_is_policy_data_and_keeps_deny_and_categories (test_inspector_plugin_scan_tools.InspectorPluginDiscovery
+.test_auto_scope_is_policy_data_and_keeps_deny_and_categories) ... ok
+test_click_navigate_panels_and_text_capture_are_dispatched_from_tools_run (test_inspector_plugin_scan_tools.InspectorPl
+uginDiscovery.test_click_navigate_panels_and_text_capture_are_dispatched_from_tools_run) ... ok
+test_club_only_guard_accepts_the_club_alone_and_refuses_without_it (test_inspector_plugin_scan_tools.InspectorPluginDis
+covery.test_club_only_guard_accepts_the_club_alone_and_refuses_without_it) ... ok
+test_coverage_categories_and_counts 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_coverage_categories_and_counts) ... ok
+test_diagnostics_proves_what_loaded 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_diagnostics_proves_what_loaded) ... ok
+test_discover_is_a_tool_and_diagnostics_reports_counts 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_discover_is_a_tool_and_diagnostics_reports_counts) ... 
+ok
+test_discovery_records_exact_identities_and_never_allows 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_discovery_records_exact_identities_and_never_allows) 
+... ok
+test_every_ui_tool_runs_on_the_main_thread 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_every_ui_tool_runs_on_the_main_thread) ... ok
+test_exact_deny_list_names_preferences_and_online_entry_points (test_inspector_plugin_scan_tools.InspectorPluginDiscove
+ry.test_exact_deny_list_names_preferences_and_online_entry_points) ... ok
+test_load_card_failing_text_guard_is_refused_before_dispatch (test_inspector_plugin_scan_tools.InspectorPluginDiscovery
+.test_load_card_failing_text_guard_is_refused_before_dispatch) ... ok
+test_load_card_guard_is_club_only_and_keeps_expected_values (test_inspector_plugin_scan_tools.InspectorPluginDiscovery.
+test_load_card_guard_is_club_only_and_keeps_expected_values) ... ok
+test_load_card_is_one_exact_handler 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_load_card_is_one_exact_handler) ... ok
+test_more_overflow_is_exact_and_dropdown_only 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_more_overflow_is_exact_and_dropdown_only) ... ok
+test_navigate_uses_each_owner_method 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_navigate_uses_each_owner_method) ... ok
+test_no_bare_pooled_clickevent_anywhere 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_no_bare_pooled_clickevent_anywhere) ... ok
+test_panels_and_panel_tree_capture_text 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_panels_and_panel_tree_capture_text) ... ok
+test_player_row_is_resolved_live_and_submitted_once 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_player_row_is_resolved_live_and_submitted_once) ... ok
+test_policy_exact_lists_are_unchanged 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_policy_exact_lists_are_unchanged) ... ok
+test_policy_hot_reload_applies_good_edits_and_keeps_the_last_good_policy (test_inspector_plugin_scan_tools.InspectorPlu
+ginDiscovery.test_policy_hot_reload_applies_good_edits_and_keeps_the_last_good_policy) ... ok
+test_policy_json_is_the_only_policy_source 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_policy_json_is_the_only_policy_source) ... ok
+test_policy_loader_search_order_and_fail_closed 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_policy_loader_search_order_and_fail_closed) ... ok
+test_post_load_confirmation_requires_jack_wicked_and_quits_without_saving (test_inspector_plugin_scan_tools.InspectorPl
+uginDiscovery.test_post_load_confirmation_requires_jack_wicked_and_quits_without_saving) ... ok
+test_promoted_tab_entries_are_exact_and_inside_a_listed_bar (test_inspector_plugin_scan_tools.InspectorPluginDiscovery.
+test_promoted_tab_entries_are_exact_and_inside_a_listed_bar) ... ok
+test_quit_confirmation_is_exact_and_only_in_the_quit_path 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_quit_confirmation_is_exact_and_only_in_the_quit_path) 
+... ok
+test_quit_escalates_inside_the_plugin_before_the_15s_rule 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_quit_escalates_inside_the_plugin_before_the_15s_rule) 
+... ok
+test_quit_is_forcequitgame_and_caller_owns_the_15s_rule 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_quit_is_forcequitgame_and_caller_owns_the_15s_rule) 
+... ok
+test_readme_documents_0_2_8_and_the_two_phase_run_order 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_readme_documents_0_2_8_and_the_two_phase_run_order) 
+... ok
+test_record_clicks_is_off_by_default_and_never_clicks 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_record_clicks_is_off_by_default_and_never_clicks) ... 
+ok
+test_tab_classification_is_container_context_not_names 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_tab_classification_is_container_context_not_names) ... 
+ok
+test_tool_surface_and_dispatch 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_tool_surface_and_dispatch) ... ok
+test_version_is_scan_nav_build 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_version_is_scan_nav_build) ... ok
+test_views_are_panel_plus_sub_tab_and_counted 
+(test_inspector_plugin_scan_tools.InspectorPluginDiscovery.test_views_are_panel_plus_sub_tab_and_counted) ... ok
+test_a_backup_still_restores_when_nothing_changed 
+(test_install_guard.UpdatedGameRefusesEveryWrite.test_a_backup_still_restores_when_nothing_changed) ... ok
+test_force_does_not_override_a_changed_catalog 
+(test_install_guard.UpdatedGameRefusesEveryWrite.test_force_does_not_override_a_changed_catalog) ... ok
+test_restore_of_a_backup_is_refused_when_the_live_file_is_not_one_it_knows (test_install_guard.UpdatedGameRefusesEveryW
+rite.test_restore_of_a_backup_is_refused_when_the_live_file_is_not_one_it_knows)
+Catalog unchanged (no reference to compare with), but the live file is neither what the backup was taken from nor what 
+it installed. ... ok
+test_restore_of_a_backup_made_before_the_update_is_refused 
+(test_install_guard.UpdatedGameRefusesEveryWrite.test_restore_of_a_backup_made_before_the_update_is_refused) ... ok
+test_restore_vanilla_is_refused_after_a_game_update_and_writes_nothing (test_install_guard.UpdatedGameRefusesEveryWrite
+.test_restore_vanilla_is_refused_after_a_game_update_and_writes_nothing) ... ok
+test_snapshot_refuses_while_a_live_bundle_is_a_file_this_app_installed_and_force_does_not_override (test_install_guard.
+UpdatedGameRefusesEveryWrite.test_snapshot_refuses_while_a_live_bundle_is_a_file_this_app_installed_and_force_does_not_
+override) ... ok
+test_snapshot_still_works_when_every_live_bundle_is_stock_even_after_installs_and_restores (test_install_guard.UpdatedG
+ameRefusesEveryWrite.test_snapshot_still_works_when_every_live_bundle_is_stock_even_after_installs_and_restores) ... ok
+test_a_cancel_before_the_first_replacement_leaves_a_recoverable_state 
+(test_installtx.TestApply.test_a_cancel_before_the_first_replacement_leaves_a_recoverable_state) ... ok
+test_a_cancel_between_replacements_is_journalled_and_recoverable 
+(test_installtx.TestApply.test_a_cancel_between_replacements_is_journalled_and_recoverable) ... ok
+test_a_changed_target_installs_only_with_its_recorded_confirmation 
+(test_installtx.TestApply.test_a_changed_target_installs_only_with_its_recorded_confirmation) ... ok
+test_a_corrupted_staged_file_rolls_back_before_any_replacement 
+(test_installtx.TestApply.test_a_corrupted_staged_file_rolls_back_before_any_replacement) ... ok
+test_a_failure_after_the_first_of_several_replacements_rolls_everything_back 
+(test_installtx.TestApply.test_a_failure_after_the_first_of_several_replacements_rolls_everything_back) ... ok
+test_a_manifest_write_failure_never_erases_the_transaction_history 
+(test_installtx.TestApply.test_a_manifest_write_failure_never_erases_the_transaction_history) ... ok
+test_a_stale_build_refuses_without_writing (test_installtx.TestApply.test_a_stale_build_refuses_without_writing) ... ok
+test_a_successful_multi_file_install_is_journalled_and_verified 
+(test_installtx.TestApply.test_a_successful_multi_file_install_is_journalled_and_verified) ... ok
+test_a_target_changed_between_backup_and_replacement_conflicts_and_rolls_back 
+(test_installtx.TestApply.test_a_target_changed_between_backup_and_replacement_conflicts_and_rolls_back) ... ok
+test_the_game_running_refuses (test_installtx.TestApply.test_the_game_running_refuses) ... ok
+test_unapproved_or_unknown_confirmations_refuse_without_writing 
+(test_installtx.TestApply.test_unapproved_or_unknown_confirmations_refuse_without_writing) ... ok
+test_preflight_apply_history_transaction_and_rollback_through_the_api 
+(test_installtx.TestEngineMethods.test_preflight_apply_history_transaction_and_rollback_through_the_api) ... ok
+test_preflight_requires_both_crc_and_manifest_confirmations 
+(test_installtx.TestEngineMethods.test_preflight_requires_both_crc_and_manifest_confirmations) ... ok
+test_the_legacy_install_route_still_works_alongside_the_transactions 
+(test_installtx.TestEngineMethods.test_the_legacy_install_route_still_works_alongside_the_transactions) ... ok
+test_the_running_check_is_injected_and_refuses_explicitly 
+(test_installtx.TestEngineMethods.test_the_running_check_is_injected_and_refuses_explicitly) ... ok
+test_a_broken_package_is_blocked_and_never_confirmed_away 
+(test_installtx.TestPreflight.test_a_broken_package_is_blocked_and_never_confirmed_away) ... ok
+test_a_stale_game_build_or_stale_installation_blocks_and_is_never_confirmable 
+(test_installtx.TestPreflight.test_a_stale_game_build_or_stale_installation_blocks_and_is_never_confirmable) ... ok
+test_a_valid_package_against_stock_targets_is_ready 
+(test_installtx.TestPreflight.test_a_valid_package_against_stock_targets_is_ready) ... ok
+test_duplicate_outputs_and_unsafe_paths_block 
+(test_installtx.TestPreflight.test_duplicate_outputs_and_unsafe_paths_block) ... ok
+test_integrity_mismatches_are_warnings_that_need_confirmation_never_blocks 
+(test_installtx.TestPreflight.test_integrity_mismatches_are_warnings_that_need_confirmation_never_blocks) ... ok
+test_integrityless_and_schema1_packages_are_ready 
+(test_installtx.TestPreflight.test_integrityless_and_schema1_packages_are_ready) ... ok
+test_missing_and_changed_targets (test_installtx.TestPreflight.test_missing_and_changed_targets) ... ok
+test_preflight_itself_compares_manifest_dat_against_the_installation 
+(test_installtx.TestPreflight.test_preflight_itself_compares_manifest_dat_against_the_installation) ... ok
+test_an_independently_changed_target_refuses_resume_and_conflicts_on_rollback 
+(test_installtx.TestRecovery.test_an_independently_changed_target_refuses_resume_and_conflicts_on_rollback) ... ok
+test_interruption_after_the_backup_before_any_replacement 
+(test_installtx.TestRecovery.test_interruption_after_the_backup_before_any_replacement) ... ok
+test_interruption_mid_install_resumes_idempotently_and_completes 
+(test_installtx.TestRecovery.test_interruption_mid_install_resumes_idempotently_and_completes) ... ok
+test_manual_intervention_modifies_nothing (test_installtx.TestRecovery.test_manual_intervention_modifies_nothing) ... 
+ok
+test_recovery_from_a_fresh_connection_uses_the_persisted_state 
+(test_installtx.TestRecovery.test_recovery_from_a_fresh_connection_uses_the_persisted_state) ... ok
+test_the_journal_is_read_back_correctly_by_a_real_separate_process 
+(test_installtx.TestRecovery.test_the_journal_is_read_back_correctly_by_a_real_separate_process) ... ok
+test_a_corrupt_backup_fails_the_rollback_and_overwrites_nothing 
+(test_installtx.TestRollback.test_a_corrupt_backup_fails_the_rollback_and_overwrites_nothing) ... ok
+test_a_file_the_transaction_created_is_removed_only_if_it_still_is_the_output 
+(test_installtx.TestRollback.test_a_file_the_transaction_created_is_removed_only_if_it_still_is_the_output) ... ok
+test_an_independently_changed_target_is_never_overwritten 
+(test_installtx.TestRollback.test_an_independently_changed_target_is_never_overwritten) ... ok
+test_rollback_of_a_completed_install_restores_and_verifies_the_exact_originals 
+(test_installtx.TestRollback.test_rollback_of_a_completed_install_restores_and_verifies_the_exact_originals) ... ok
+test_crc_is_not_the_crc_of_the_compressed_file 
+(test_inventory.TestCrcAndHeader.test_crc_is_not_the_crc_of_the_compressed_file) ... ok
+test_crc_of_the_uncompressed_content_matches_the_independent_value 
+(test_inventory.TestCrcAndHeader.test_crc_of_the_uncompressed_content_matches_the_independent_value) ... ok
+test_header (test_inventory.TestCrcAndHeader.test_header) ... ok
+test_header_of_a_file_that_is_not_a_bundle 
+(test_inventory.TestCrcAndHeader.test_header_of_a_file_that_is_not_a_bundle) ... ok
+test_stage3_values_on_the_real_set_c_bundles 
+(test_inventory.TestCrcAndHeader.test_stage3_values_on_the_real_set_c_bundles) ... ok
+test_a_scan_can_be_cancelled_through_jobs_cancel 
+(test_inventory.TestEngineRpc.test_a_scan_can_be_cancelled_through_jobs_cancel) ... ok
+test_profile_scan_list_search_through_the_method_table 
+(test_inventory.TestEngineRpc.test_profile_scan_list_search_through_the_method_table) ... ok
+test_selecting_a_folder_that_is_not_a_game_is_refused 
+(test_inventory.TestEngineRpc.test_selecting_a_folder_that_is_not_a_game_is_refused) ... ok
+test_a_bad_bundle_does_not_stop_the_scan (test_inventory.TestInventory.test_a_bad_bundle_does_not_stop_the_scan) ... ok
+test_cancel_keeps_finished_bundles_and_records_the_scan 
+(test_inventory.TestInventory.test_cancel_keeps_finished_bundles_and_records_the_scan) ... ok
+test_changed_file_is_detected_and_reindexed (test_inventory.TestInventory.test_changed_file_is_detected_and_reindexed) 
+... ok
+test_first_scan_records_every_bundle (test_inventory.TestInventory.test_first_scan_records_every_bundle) ... ok
+test_kind_is_a_heuristic_from_the_name (test_inventory.TestInventory.test_kind_is_a_heuristic_from_the_name) ... ok
+test_missing_bundle_is_marked_and_kept (test_inventory.TestInventory.test_missing_bundle_is_marked_and_kept) ... ok
+test_modification_time_alone_is_not_trusted_after_the_window 
+(test_inventory.TestInventory.test_modification_time_alone_is_not_trusted_after_the_window) ... ok
+test_no_file_handle_stays_open_on_a_scanned_bundle 
+(test_inventory.TestInventory.test_no_file_handle_stays_open_on_a_scanned_bundle) ... ok
+test_progress_reaches_the_end (test_inventory.TestInventory.test_progress_reaches_the_end) ... ok
+test_same_bytes_new_mtime_keeps_the_record (test_inventory.TestInventory.test_same_bytes_new_mtime_keeps_the_record) 
+... ok
+test_scan_never_touches_the_game_folder (test_inventory.TestInventory.test_scan_never_touches_the_game_folder) ... ok
+test_second_scan_reuses_everything (test_inventory.TestInventory.test_second_scan_reuses_everything) ... ok
+test_verify_rehashes_but_keeps_the_parsed_records 
+(test_inventory.TestInventory.test_verify_rehashes_but_keeps_the_parsed_records) ... ok
+test_a_queued_job_is_still_cancelled_at_once 
+(test_inventory.TestJobCancel.test_a_queued_job_is_still_cancelled_at_once) ... ok
+test_a_running_cancellable_job_is_asked_to_stop_and_keeps_its_partial_result 
+(test_inventory.TestJobCancel.test_a_running_cancellable_job_is_asked_to_stop_and_keeps_its_partial_result) ... ok
+test_a_running_job_that_is_not_cancellable_is_left_alone 
+(test_inventory.TestJobCancel.test_a_running_job_that_is_not_cancellable_is_left_alone) ... ok
+test_methods_are_registered_with_schemas (test_inventory.TestMethodTable.test_methods_are_registered_with_schemas) ... 
+ok
+test_describe (test_inventory.TestProfile.test_describe) ... ok
+test_describing_writes_nothing_to_the_game_folder 
+(test_inventory.TestProfile.test_describing_writes_nothing_to_the_game_folder) ... ok
+test_drift (test_inventory.TestProfile.test_drift) ... ok
+test_identity_changes_when_the_catalog_changes 
+(test_inventory.TestProfile.test_identity_changes_when_the_catalog_changes) ... ok
+test_not_a_game_folder (test_inventory.TestProfile.test_not_a_game_folder) ... ok
+test_roles_are_checked (test_inventory.TestProfile.test_roles_are_checked) ... ok
+test_storage_roundtrip_and_active (test_inventory.TestProfile.test_storage_roundtrip_and_active) ... ok
+test_list_filters (test_inventory.TestRegistry.test_list_filters) ... ok
+test_search_and_identity (test_inventory.TestRegistry.test_search_and_identity) ... ok
+test_search_text_is_not_a_pattern (test_inventory.TestRegistry.test_search_text_is_not_a_pattern) ... ok
+test_the_database_is_a_rebuildable_cache (test_inventory.TestRegistry.test_the_database_is_a_rebuildable_cache) ... ok
+test_unknown_schema_is_refused_with_the_remedy 
+(test_inventory.TestRegistry.test_unknown_schema_is_refused_with_the_remedy) ... ok
+test_apply_class_layer_adds_only_missing_classes_by_stamped_position 
+(test_layers.Layers.test_apply_class_layer_adds_only_missing_classes_by_stamped_position) ... ok
+test_paths_of_reads_the_stamps_of_a_rendered_tree 
+(test_layers.Layers.test_paths_of_reads_the_stamps_of_a_rendered_tree) ... ok
+test_check_layout (test_layout.Cli.test_check_layout) ... ok
+test_import_layout (test_layout.Cli.test_import_layout) ... ok
+test_routes (test_layout.Http.test_routes) ... ok
+test_alias_hop_with_cross_screen (test_layout.Join.test_alias_hop_with_cross_screen) ... ok
+test_all_unverified_token_is_flagged (test_layout.Join.test_all_unverified_token_is_flagged) ... ok
+test_areas (test_layout.Join.test_areas) ... ok
+test_chain_crosses_include_and_panel_registry (test_layout.Join.test_chain_crosses_include_and_panel_registry) ... ok
+test_cycle_guard (test_layout.Join.test_cycle_guard) ... ok
+test_cycle_guard_boundaries (test_layout.Join.test_cycle_guard_boundaries) ... ok
+test_dump_round_trip_through_storage (test_layout.Join.test_dump_round_trip_through_storage) ... ok
+test_fixture_cannot_drift_from_the_contract (test_layout.Join.test_fixture_cannot_drift_from_the_contract) ... ok
+test_literal (test_layout.Join.test_literal) ... ok
+test_runtime_observed_is_labelled_not_verified (test_layout.Join.test_runtime_observed_is_labelled_not_verified) ... ok
+test_search (test_layout.Join.test_search) ... ok
+test_unverified_is_displayed_and_flagged_not_hidden 
+(test_layout.Join.test_unverified_is_displayed_and_flagged_not_hidden) ... ok
+test_zero_hit_and_unknown (test_layout.Join.test_zero_hit_and_unknown) ... ok
+test_contaminated_dump_is_refused_at_import_and_nothing_is_loaded 
+(test_layout.Store.test_contaminated_dump_is_refused_at_import_and_nothing_is_loaded) ... ok
+test_failed_swap_restores_current (test_layout.Store.test_failed_swap_restores_current) ... ok
+test_file_level_refusals (test_layout.Store.test_file_level_refusals) ... ok
+test_import_generations_and_changed (test_layout.Store.test_import_generations_and_changed) ... ok
+test_reference_hashes_recorded_by_snapshot_and_by_the_one_time_action 
+(test_layout.Store.test_reference_hashes_recorded_by_snapshot_and_by_the_one_time_action) ... ok
+test_refusal_leaves_storage_untouched (test_layout.Store.test_refusal_leaves_storage_untouched) ... ok
+test_source_contract (test_layout.Store.test_source_contract) ... ok
+test_source_never_written (test_layout.Store.test_source_never_written) ... ok
+test_staleness_compares_file_hashes_not_the_build_label 
+(test_layout.Store.test_staleness_compares_file_hashes_not_the_build_label) ... ok
+test_state_without_dump (test_layout.Store.test_state_without_dump) ... ok
+test_tamper_check_flags_a_modified_ui_bundle (test_layout.Store.test_tamper_check_flags_a_modified_ui_bundle) ... ok
+test_areas (test_layout.Validate.test_areas) ... ok
+test_cells_values (test_layout.Validate.test_cells_values) ... ok
+test_duplicates (test_layout.Validate.test_duplicates) ... ok
+test_error_cap (test_layout.Validate.test_error_cap) ... ok
+test_meta (test_layout.Validate.test_meta) ... ok
+test_record_shapes (test_layout.Validate.test_record_shapes) ... ok
+test_references (test_layout.Validate.test_references) ... ok
+test_schema (test_layout.Validate.test_schema) ... ok
+test_top_level (test_layout.Validate.test_top_level) ... ok
+test_valid (test_layout.Validate.test_valid) ... ok
+test_compositions_and_cells_verbatim (test_layout.ViewTests.test_compositions_and_cells_verbatim) ... ok
+test_outline_evidence_states_and_areas (test_layout.ViewTests.test_outline_evidence_states_and_areas) ... ok
+test_outline_one_include_level_and_cycle_guard (test_layout.ViewTests.test_outline_one_include_level_and_cycle_guard) 
+... ok
+test_outline_search_cap_and_truncation (test_layout.ViewTests.test_outline_search_cap_and_truncation) ... ok
+test_panel_without_tiles (test_layout.ViewTests.test_panel_without_tiles) ... ok
+test_read_only_enforced (test_layout.ViewTests.test_read_only_enforced) ... ok
+test_screen_browser_and_areas (test_layout.ViewTests.test_screen_browser_and_areas) ... ok
+test_screen_reach_by_area (test_layout.ViewTests.test_screen_reach_by_area) ... ok
+test_absent_is_refused_in_plain_words (test_layout_index_config.LayoutIndexPath.test_absent_is_refused_in_plain_words) 
+... ok
+test_areas_are_optional (test_layout_index_config.LayoutIndexPath.test_areas_are_optional) ... ok
+test_config_json_value_is_used (test_layout_index_config.LayoutIndexPath.test_config_json_value_is_used) ... ok
+test_environment_wins_over_config (test_layout_index_config.LayoutIndexPath.test_environment_wins_over_config) ... ok
+test_missing_file_names_the_path_and_the_tool 
+(test_layout_index_config.LayoutIndexPath.test_missing_file_names_the_path_and_the_tool) ... ok
+test_state_reports_not_configured_and_never_writes_the_config 
+(test_layout_index_config.LayoutIndexPath.test_state_reports_not_configured_and_never_writes_the_config) ... ok
+test_state_reports_the_source_and_presence 
+(test_layout_index_config.LayoutIndexPath.test_state_reports_the_source_and_presence) ... ok
+test_a_changed_bundle_hash_makes_the_dump_contaminated 
+(test_layout_scan.LayoutScanOnSetC.test_a_changed_bundle_hash_makes_the_dump_contaminated) ... ok
+test_cancel_before_the_import_leaves_no_dump 
+(test_layout_scan.LayoutScanOnSetC.test_cancel_before_the_import_leaves_no_dump) ... ok
+test_cancel_part_way_through_still_imports_nothing 
+(test_layout_scan.LayoutScanOnSetC.test_cancel_part_way_through_still_imports_nothing) ... ok
+test_guid_and_ord_are_resolved_from_the_bundles 
+(test_layout_scan.LayoutScanOnSetC.test_guid_and_ord_are_resolved_from_the_bundles) ... ok
+test_required_joins_are_closed (test_layout_scan.LayoutScanOnSetC.test_required_joins_are_closed) ... ok
+test_section_counts_match_the_archived_set 
+(test_layout_scan.LayoutScanOnSetC.test_section_counts_match_the_archived_set) ... ok
+test_source_hashes_cover_every_ui_bundle_the_build_read_and_match_the_archive_manifest (test_layout_scan.LayoutScanOnSe
+tC.test_source_hashes_cover_every_ui_bundle_the_build_read_and_match_the_archive_manifest) ... ok
+test_the_fingerprint_is_stable_across_two_runs 
+(test_layout_scan.LayoutScanOnSetC.test_the_fingerprint_is_stable_across_two_runs) ... ok
+test_a_failed_export_leaves_the_existing_skin_untouched 
+(test_live.AtomicExport.test_a_failed_export_leaves_the_existing_skin_untouched) ... ok
+test_client_reports_faults_and_offline (test_live.Live.test_client_reports_faults_and_offline) ... ok
+test_full_loop (test_live.Live.test_full_loop) ... ok
+test_game_not_running_falls_back_to_static_and_says_why 
+(test_live.Live.test_game_not_running_falls_back_to_static_and_says_why) ... ok
+test_missing_screenshot_file_degrades (test_live.Live.test_missing_screenshot_file_degrades) ... ok
+test_never_touches_bundles (test_live.Live.test_never_touches_bundles) ... ok
+test_no_button_or_actions_disabled_still_screenshots_with_a_note 
+(test_live.Live.test_no_button_or_actions_disabled_still_screenshots_with_a_note) ... ok
+test_real_pipe_is_offline_when_the_game_is_not_running 
+(test_live.Live.test_real_pipe_is_offline_when_the_game_is_not_running) ... ok
+test_every_predicted_host_passes_and_extra_slots_are_placeholders 
+(test_m3_exit.ExitCompare.test_every_predicted_host_passes_and_extra_slots_are_placeholders) ... skipped 'not run, 
+build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_a_changed_game_file_keeps_the_verify_advice_and_is_not_called_an_update 
+(test_messages.Messages.test_a_changed_game_file_keeps_the_verify_advice_and_is_not_called_an_update) ... ok
+test_an_unknown_layout_name_never_says_reinstall 
+(test_messages.Messages.test_an_unknown_layout_name_never_says_reinstall) ... ok
+test_game_updated_says_what_to_do_and_does_not_send_the_user_to_verify 
+(test_messages.Messages.test_game_updated_says_what_to_do_and_does_not_send_the_user_to_verify) ... ok
+test_the_reread_recovers_the_updated_game_in_one_call 
+(test_messages.Messages.test_the_reread_recovers_the_updated_game_in_one_call) ... ok
+test_the_reread_refuses_while_a_skin_is_still_installed_and_never_records_it_as_the_games_own 
+(test_messages.Messages.test_the_reread_refuses_while_a_skin_is_still_installed_and_never_records_it_as_the_games_own) 
+... ok
+test_no_test_or_tool_contains_the_live_game_folder_as_a_literal 
+(test_no_live_game_path.NoLiveGamePath.test_no_test_or_tool_contains_the_live_game_folder_as_a_literal) ... ok
+test_the_scan_sees_the_files_it_is_meant_to_scan 
+(test_no_live_game_path.NoLiveGamePath.test_the_scan_sees_the_files_it_is_meant_to_scan) ... ok
+test_each_mutating_call_fires_exactly_one_event_and_a_no_op_none 
+(test_overlay.Api.test_each_mutating_call_fires_exactly_one_event_and_a_no_op_none) ... ok
+test_a_batch_emits_one_event_per_project_with_every_reason 
+(test_overlay.Changes.test_a_batch_emits_one_event_per_project_with_every_reason) ... ok
+test_diff_reasons_names_what_changed_and_nothing_for_an_identical_model 
+(test_overlay.Changes.test_diff_reasons_names_what_changed_and_nothing_for_an_identical_model) ... ok
+test_outside_a_batch_a_record_is_emitted_at_once_and_an_empty_batch_emits_nothing 
+(test_overlay.Changes.test_outside_a_batch_a_record_is_emitted_at_once_and_an_empty_batch_emits_nothing) ... ok
+test_a_stored_tile_move_raises_tile_move_once (test_overlay.EachEditor.test_a_stored_tile_move_raises_tile_move_once) 
+... ok
+test_layout_table_font_and_image_edits_are_told_apart 
+(test_overlay.EachEditor.test_layout_table_font_and_image_edits_are_told_apart) ... ok
+test_a_guard_mismatch_and_a_missing_element_are_skipped_and_reported 
+(test_overlay.LayoutPatches.test_a_guard_mismatch_and_a_missing_element_are_skipped_and_reported) ... ok
+test_class_inline_and_attribute_ops_reach_the_node_by_id_and_layout 
+(test_overlay.LayoutPatches.test_class_inline_and_attribute_ops_reach_the_node_by_id_and_layout) ... ok
+test_a_moved_cell_keeps_its_anchoring_on_a_bigger_grid 
+(test_overlay.Moves.test_a_moved_cell_keeps_its_anchoring_on_a_bigger_grid) ... ok
+test_a_tile_move_changes_the_cell_position_and_says_so 
+(test_overlay.Moves.test_a_tile_move_changes_the_cell_position_and_says_so) ... ok
+test_moves_of_another_composition_are_ignored (test_overlay.Moves.test_moves_of_another_composition_are_ignored) ... ok
+test_a_token_edit_repaints_the_loans_tile_and_the_vanilla_render_is_unchanged 
+(test_overlay.Real.test_a_token_edit_repaints_the_loans_tile_and_the_vanilla_render_is_unchanged) ... skipped 'not 
+run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_a_class_patch_and_an_inline_patch_are_visible_from_their_own_edit 
+(test_overlay.RealPatches.test_a_class_patch_and_an_inline_patch_are_visible_from_their_own_edit) ... skipped 'not 
+run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_a_column_edit_changes_the_placeholder_header_row_and_vanilla_keeps_it 
+(test_overlay.RealTables.test_a_column_edit_changes_the_placeholder_header_row_and_vanilla_keeps_it) ... skipped 'not 
+run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_a_token_override_replaces_the_definition_and_leaves_the_bank_untouched 
+(test_overlay.Sheets.test_a_token_override_replaces_the_definition_and_leaves_the_bank_untouched) ... ok
+test_a_token_with_no_definition_is_reported_not_silently_dropped 
+(test_overlay.Sheets.test_a_token_with_no_definition_is_reported_not_silently_dropped) ... ok
+test_appended_replaced_and_removed_rules_on_a_game_sheet 
+(test_overlay.Sheets.test_appended_replaced_and_removed_rules_on_a_game_sheet) ... ok
+test_literal_swaps_keep_alpha_in_rgb_mode_and_match_exactly_in_rgba_mode 
+(test_overlay.Sheets.test_literal_swaps_keep_alpha_in_rgb_mode_and_match_exactly_in_rgba_mode) ... ok
+test_native_output_adds_one_author_sheet_last_and_reports_edits_it_cannot_make 
+(test_overlay.Sheets.test_native_output_adds_one_author_sheet_last_and_reports_edits_it_cannot_make) ... ok
+test_skipped_sheets_are_dropped_and_said (test_overlay.Sheets.test_skipped_sheets_are_dropped_and_said) ... ok
+test_the_project_hash_changes_with_an_edit_and_not_with_a_rename 
+(test_overlay.Sheets.test_the_project_hash_changes_with_an_edit_and_not_with_a_rename) ... ok
+test_a_huge_layout_is_capped_by_default_and_opens_by_path_over_rpc 
+(test_panel_rpc.PanelEndpoints.test_a_huge_layout_is_capped_by_default_and_opens_by_path_over_rpc)
+M8: render.layout cuts a 5,487-element layout to about 1,000 nodes by default; `open` expands one collapsed node; 
+max_nodes 0 asks for everything. ... skipped 'not run, build mismatch: written against 27.0.1.2503222 (catalog 
+dfa1892e), the configured game is ccf4d25f'
+test_the_L_editor_edits_a_layout_element_and_the_render_shows_it_once 
+(test_panel_rpc.PanelEndpoints.test_the_L_editor_edits_a_layout_element_and_the_render_shows_it_once) ... skipped 'not 
+run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_the_USS_editor_writes_a_rule_file_and_the_render_shows_it_once 
+(test_panel_rpc.PanelEndpoints.test_the_USS_editor_writes_a_rule_file_and_the_render_shows_it_once) ... skipped 'not 
+run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_the_V_editor_edits_a_table_view_and_the_placeholder_follows 
+(test_panel_rpc.PanelEndpoints.test_the_V_editor_edits_a_table_view_and_the_placeholder_follows) ... skipped 'not run, 
+build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_the_token_editor_saves_an_override_and_the_chain_endpoint_names_the_token 
+(test_panel_rpc.PanelEndpoints.test_the_token_editor_saves_an_override_and_the_chain_endpoint_names_the_token) ... 
+skipped 'not run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_a_chain_of_percentages_from_a_definite_top_stays_definite 
+(test_percent_rule.Rule.test_a_chain_of_percentages_from_a_definite_top_stays_definite) ... ok
+test_a_declared_flex_basis_wins_in_both_engines 
+(test_percent_rule.Rule.test_a_declared_flex_basis_wins_in_both_engines) ... ok
+test_a_definite_parent_keeps_its_percentage (test_percent_rule.Rule.test_a_definite_parent_keeps_its_percentage) ... ok
+test_a_row_parent_is_untouched_the_percentage_is_cross_axis 
+(test_percent_rule.Rule.test_a_row_parent_is_untouched_the_percentage_is_cross_axis) ... ok
+test_an_absolute_child_is_out_of_flow_and_keeps_its_percentage 
+(test_percent_rule.Rule.test_an_absolute_child_is_out_of_flow_and_keeps_its_percentage) ... ok
+test_it_only_fires_where_a_shrinkable_content_sized_sibling_makes_the_engines_differ 
+(test_percent_rule.Rule.test_it_only_fires_where_a_shrinkable_content_sized_sibling_makes_the_engines_differ) ... ok
+test_percent_height_under_a_flexed_parent_becomes_auto 
+(test_percent_rule.Rule.test_percent_height_under_a_flexed_parent_becomes_auto) ... ok
+test_a_build_writes_its_package_manifest (test_phase7.Checklist.test_a_build_writes_its_package_manifest) ... ok
+test_builds_list_marks_the_latest_and_skips_builds_without_a_package 
+(test_phase7.Checklist.test_builds_list_marks_the_latest_and_skips_builds_without_a_package) ... ok
+test_checklist_document_and_results_block (test_phase7.Checklist.test_checklist_document_and_results_block) ... ok
+test_crosscheck_dump_validates_and_screens_resolve 
+(test_phase7.RealIndex.test_crosscheck_dump_validates_and_screens_resolve) ... skipped 'not run, build mismatch: 
+written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_decode_edit_and_gate_on_the_real_bundles (test_phase7.RealTables.test_decode_edit_and_gate_on_the_real_bundles) 
+... skipped 'not run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is 
+ccf4d25f'
+test_every_composition_rewrites_unchanged_then_one_move_changes_exactly_one_leaf 
+(test_phase7.RealTiles.test_every_composition_rewrites_unchanged_then_one_move_changes_exactly_one_leaf) ... skipped 
+'not run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_the_4724_of_5162_figure_holds_on_the_real_index 
+(test_phase7.RealTiles.test_the_4724_of_5162_figure_holds_on_the_real_index) ... skipped 'not run, build mismatch: 
+written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_deleting_a_project_takes_its_stored_position_edits_along 
+(test_phase7.TableLogic.test_deleting_a_project_takes_its_stored_position_edits_along) ... ok
+test_ops_on_a_view_and_the_independent_expectation_agree 
+(test_phase7.TableLogic.test_ops_on_a_view_and_the_independent_expectation_agree) ... ok
+test_patch_files_round_trip_and_the_plan (test_phase7.TableLogic.test_patch_files_round_trip_and_the_plan) ... ok
+test_refusals (test_phase7.TableLogic.test_refusals) ... ok
+test_validation_and_merge (test_phase7.TableLogic.test_validation_and_merge) ... ok
+test_guards_refuse_a_cell_that_is_not_what_the_edit_was_made_for 
+(test_phase7.TileLogic.test_guards_refuse_a_cell_that_is_not_what_the_edit_was_made_for) ... ok
+test_leaf_diffs_names_exactly_what_changed (test_phase7.TileLogic.test_leaf_diffs_names_exactly_what_changed) ... ok
+test_ops_from_stored_placement_edits (test_phase7.TileLogic.test_ops_from_stored_placement_edits) ... ok
+test_validation (test_phase7.TileLogic.test_validation) ... ok
+test_an_unmeasured_composition_is_a_flagged_estimate_never_silent 
+(test_pitch.Pitch.test_an_unmeasured_composition_is_a_flagged_estimate_never_silent) ... ok
+test_measured_pitch_reproduces_the_captured_fixed_cells 
+(test_pitch.Pitch.test_measured_pitch_reproduces_the_captured_fixed_cells) ... ok
+test_stacked_cells_start_a_stride_apart (test_pitch.Pitch.test_stacked_cells_start_a_stride_apart) ... ok
+test_section_states_stored_not_written_and_files_do_not_change 
+(test_placement.BuildReport.test_section_states_stored_not_written_and_files_do_not_change) ... ok
+test_bounds_not_checkable_is_a_warning (test_placement.Matrix.test_bounds_not_checkable_is_a_warning) ... ok
+test_collision_is_a_warning_that_needs_confirm (test_placement.Matrix.test_collision_is_a_warning_that_needs_confirm) 
+... ok
+test_collision_uses_other_edits_new_geometry (test_placement.Matrix.test_collision_uses_other_edits_new_geometry) ... 
+ok
+test_config_choice (test_placement.Matrix.test_config_choice) ... ok
+test_config_whose_size_differs_from_the_cell_is_blocked 
+(test_placement.Matrix.test_config_whose_size_differs_from_the_cell_is_blocked) ... ok
+test_fixture_is_valid_under_the_contract (test_placement.Matrix.test_fixture_is_valid_under_the_contract) ... ok
+test_hard_blocks (test_placement.Matrix.test_hard_blocks) ... ok
+test_locked_allows_a_config_choice (test_placement.Matrix.test_locked_allows_a_config_choice) ... ok
+test_size_change_is_blocked_position_change_is_not 
+(test_placement.Matrix.test_size_change_is_blocked_position_change_is_not) ... ok
+test_valid_edit (test_placement.Matrix.test_valid_edit) ... ok
+test_confirmed_collision_persists_but_a_new_collider_does_not 
+(test_placement.Revalidate.test_confirmed_collision_persists_but_a_new_collider_does_not) ... ok
+test_new_fingerprint_without_relevant_change_stays_valid_and_is_rechecked 
+(test_placement.Revalidate.test_new_fingerprint_without_relevant_change_stays_valid_and_is_rechecked) ... ok
+test_no_dump_marks_edits_stale (test_placement.Revalidate.test_no_dump_marks_edits_stale) ... ok
+test_now_collides (test_placement.Revalidate.test_now_collides) ... ok
+test_now_locked_and_now_out_of_bounds (test_placement.Revalidate.test_now_locked_and_now_out_of_bounds) ... ok
+test_stale_is_reported_not_applied_and_stays_stale 
+(test_placement.Revalidate.test_stale_is_reported_not_applied_and_stays_stale) ... ok
+test_target_moved (test_placement.Revalidate.test_target_moved) ... ok
+test_target_vanished (test_placement.Revalidate.test_target_vanished) ... ok
+test_unchanged_dump_stays_valid (test_placement.Revalidate.test_unchanged_dump_stays_valid) ... ok
+test_http (test_placement.Routes.test_http) ... 
+%USERPROFILE%\AppData\Local\Programs\Python\Python314\Lib\tempfile.py:538: ResourceWarning: Implicitly cleaning up 
+<HTTPError 409: 'Conflict'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_route_surface_and_frontend_scan (test_placement.Routes.test_route_surface_and_frontend_scan) ... ok
+test_add_list_replace_remove_and_vanilla_values_kept 
+(test_placement.Store.test_add_list_replace_remove_and_vanilla_values_kept) ... ok
+test_collision_needs_explicit_confirm (test_placement.Store.test_collision_needs_explicit_confirm) ... ok
+test_nothing_is_written_to_the_dump (test_placement.Store.test_nothing_is_written_to_the_dump) ... ok
+test_only_while_the_dump_is_fresh (test_placement.Store.test_only_while_the_dump_is_fresh) ... ok
+test_project_file_is_separate_and_legacy_entries_are_flagged_not_rejected 
+(test_placement.Store.test_project_file_is_separate_and_legacy_entries_are_flagged_not_rejected) ... ok
+test_refused_edits_store_nothing (test_placement.Store.test_refused_edits_store_nothing) ... ok
+test_unsupported_list_schema_is_refused_not_loaded 
+(test_placement.Store.test_unsupported_list_schema_is_refused_not_loaded) ... ok
+test_an_unmatched_message_gets_the_generic_sentence_with_its_own_text_as_details 
+(test_plain.PlainWords.test_an_unmatched_message_gets_the_generic_sentence_with_its_own_text_as_details) ... ok
+test_every_raise_in_the_user_facing_modules_has_a_specific_sentence 
+(test_plain.PlainWords.test_every_raise_in_the_user_facing_modules_has_a_specific_sentence) ... ok
+test_every_rpc_error_carries_a_plain_sentence (test_plain.PlainWords.test_every_rpc_error_carries_a_plain_sentence) 
+... ok
+test_the_sentences_are_plain_and_none_is_empty_or_a_duplicate_of_its_pattern 
+(test_plain.PlainWords.test_the_sentences_are_plain_and_none_is_empty_or_a_duplicate_of_its_pattern) ... ok
+test_a_bad_operation_is_refused_and_never_stored 
+(test_playground_session.EngineOnTempWorkspace.test_a_bad_operation_is_refused_and_never_stored) ... ok
+test_a_legacy_single_file_project_is_refused_by_name 
+(test_playground_session.EngineOnTempWorkspace.test_a_legacy_single_file_project_is_refused_by_name) ... ok
+test_build_operation_refuses_a_bad_geometry_and_a_duplicate_id_and_never_yields_an_operation (test_playground_session.E
+ngineOnTempWorkspace.test_build_operation_refuses_a_bad_geometry_and_a_duplicate_id_and_never_yields_an_operation)
+The browser cannot get past the gate: build_operation runs the gate itself, builds NO operation on a ... ok
+test_the_add_gate_checks_uniqueness_overlap_and_the_description 
+(test_playground_session.EngineOnTempWorkspace.test_the_add_gate_checks_uniqueness_overlap_and_the_description) ... ok
+test_the_move_gate_blocks_overlaps_and_locked_cells_and_passes_a_free_move (test_playground_session.EngineOnTempWorkspa
+ce.test_the_move_gate_blocks_overlaps_and_locked_cells_and_passes_a_free_move) ... ok
+test_the_resize_gate_runs_the_overlap_and_limits_without_the_move_only_size_block (test_playground_session.EngineOnTemp
+Workspace.test_the_resize_gate_runs_the_overlap_and_limits_without_the_move_only_size_block) ... ok
+test_the_session_starts_empty_and_records_an_operation_with_supersession (test_playground_session.EngineOnTempWorkspace
+.test_the_session_starts_empty_and_records_an_operation_with_supersession) ... ok
+test_undo_redo_revert_use_the_5b_history 
+(test_playground_session.EngineOnTempWorkspace.test_undo_redo_revert_use_the_5b_history) ... ok
+test_a_colour_change_records_its_route_and_reason 
+(test_playops.TestOperations.test_a_colour_change_records_its_route_and_reason) ... ok
+test_a_measured_reach_above_one_is_a_scope_change_the_user_must_see 
+(test_playops.TestOperations.test_a_measured_reach_above_one_is_a_scope_change_the_user_must_see) ... ok
+test_a_scoped_rule_without_a_measured_reach_is_refused 
+(test_playops.TestOperations.test_a_scoped_rule_without_a_measured_reach_is_refused) ... ok
+test_a_target_without_a_guard_is_refused (test_playops.TestOperations.test_a_target_without_a_guard_is_refused) ... ok
+test_bad_shapes_are_refused_never_repaired (test_playops.TestOperations.test_bad_shapes_are_refused_never_repaired) 
+... ok
+test_every_kind_serialises_and_round_trips (test_playops.TestOperations.test_every_kind_serialises_and_round_trips) 
+... ok
+test_move_node_translates_only_for_a_guarded_composition_cell 
+(test_playops.TestOperations.test_move_node_translates_only_for_a_guarded_composition_cell) ... ok
+test_sheets_are_keyed_by_bundle_and_rules_by_selector_occurrence 
+(test_playops.TestOperations.test_sheets_are_keyed_by_bundle_and_rules_by_selector_occurrence) ... ok
+test_the_candidate_kinds_validate_with_their_checks_and_the_refused_ones_stay_refused 
+(test_playops.TestOperations.test_the_candidate_kinds_validate_with_their_checks_and_the_refused_ones_stay_refused) 
+... ok
+test_the_translatable_kinds_translate_onto_existing_writers 
+(test_playops.TestOperations.test_the_translatable_kinds_translate_onto_existing_writers) ... ok
+test_visibility_is_runtime_dependent_never_a_guaranteed_outcome 
+(test_playops.TestOperations.test_visibility_is_runtime_dependent_never_a_guaranteed_outcome) ... ok
+test_add_validates_and_records_supersession_not_silent_conflict 
+(test_playops.TestSession.test_add_validates_and_records_supersession_not_silent_conflict) ... ok
+test_export_carries_provenance_validation_and_scope 
+(test_playops.TestSession.test_export_carries_provenance_validation_and_scope) ... ok
+test_mark_stale_is_the_deprecated_blanket_a_rebase_replaces 
+(test_playops.TestSession.test_mark_stale_is_the_deprecated_blanket_a_rebase_replaces) ... ok
+test_rebase_resolves_in_tiers_and_reports_matched_ambiguous_unresolved_separately 
+(test_playops.TestSession.test_rebase_resolves_in_tiers_and_reports_matched_ambiguous_unresolved_separately) ... ok
+test_the_loader_never_reaches_the_deprecated_mark_stale_blanket 
+(test_playops.TestSession.test_the_loader_never_reaches_the_deprecated_mark_stale_blanket)
+Review point (2026-11-18): the session loader re-validates and never marks stale by build. Staleness is ... ok
+test_the_projection_builds_the_existing_project_fragments 
+(test_playops.TestSession.test_the_projection_builds_the_existing_project_fragments) ... ok
+test_the_session_round_trips_and_revalidates_on_load 
+(test_playops.TestSession.test_the_session_round_trips_and_revalidates_on_load) ... ok
+test_undo_redo_revert_all_keep_the_history (test_playops.TestSession.test_undo_redo_revert_all_keep_the_history) ... ok
+test_rebase_marks_unresolved_and_ambiguous_stale_and_records_the_rebased_entry (test_playops_rebase.Tier2RebaseReproduc
+tion.test_rebase_marks_unresolved_and_ambiguous_stale_and_records_the_rebased_entry) ... ok
+test_shape_changed_and_all_common_reproduce_the_measured_rows 
+(test_playops_rebase.Tier2RebaseReproduction.test_shape_changed_and_all_common_reproduce_the_measured_rows) ... ok
+test_team_instructions_reproduces_the_measured_row 
+(test_playops_rebase.Tier2RebaseReproduction.test_team_instructions_reproduces_the_measured_row) ... ok
+test_bindings (test_preview.Builder.test_bindings) ... ok
+test_option_adds_the_proven_rules_first_and_only_when_off 
+(test_preview.ClubColours.test_option_adds_the_proven_rules_first_and_only_when_off) ... ok
+test_preview_marks_only_club_painted_regions (test_preview.ClubColours.test_preview_marks_only_club_painted_regions) 
+... %USERPROFILE%\Documents\FMSKINSTUDIO\skin-editor\skin_editor\preview.py:178: DeprecationWarning: 'maxsplit' is 
+passed as positional argument
+  typ = re.split(r"[#.]", label, 1)[0]
+ok
+test_screenshot_compare_landed_and_not_landed (test_preview.Compare.test_screenshot_compare_landed_and_not_landed) ... 
+ok
+test_literal_swaps_hit_literals_and_literal_token_definitions 
+(test_preview.Evaluate.test_literal_swaps_hit_literals_and_literal_token_definitions) ... ok
+test_override_to_another_token_and_reverts (test_preview.Evaluate.test_override_to_another_token_and_reverts) ... ok
+test_scoped_rule_is_matched_on_the_subject_and_marked_approx 
+(test_preview.Evaluate.test_scoped_rule_is_matched_on_the_subject_and_marked_approx) ... ok
+test_suggest_and_verify_regions (test_preview.Evaluate.test_suggest_and_verify_regions) ... ok
+test_token_override_follows_the_alias_chain (test_preview.Evaluate.test_token_override_follows_the_alias_chain) ... ok
+test_vanilla_changes_nothing (test_preview.Evaluate.test_vanilla_changes_nothing) ... ok
+test_stylesheet_gradient_is_evaluated_only_when_the_matched_rule_explains_vanilla 
+(test_preview.Gradients.test_stylesheet_gradient_is_evaluated_only_when_the_matched_rule_explains_vanilla) ... ok
+test_frontend_has_the_preview_page (test_preview.Routes.test_frontend_has_the_preview_page) ... ok
+test_http (test_preview.Routes.test_http) ... ok
+test_builder_self_check_keeps_only_regions_whose_centre_shows_their_colour 
+(test_preview.Sampleable.test_builder_self_check_keeps_only_regions_whose_centre_shows_their_colour) ... ok
+test_the_comparison_names_the_compositions_and_the_cell_changes 
+(test_preview_engine.Comparison.test_the_comparison_names_the_compositions_and_the_cell_changes) ... ok
+test_the_serialized_condition_dicts_are_read_as_their_paths 
+(test_preview_engine.Conditions.test_the_serialized_condition_dicts_are_read_as_their_paths) ... ok
+test_the_summary_counts_both_fields (test_preview_engine.Conditions.test_the_summary_counts_both_fields) ... ok
+test_different_seeds_differ_for_the_same_path 
+(test_preview_engine.Determinism.test_different_seeds_differ_for_the_same_path) ... ok
+test_same_seed_same_content (test_preview_engine.Determinism.test_same_seed_same_content) ... ok
+test_every_node_in_a_decorated_tree_has_exactly_one_flag 
+(test_preview_engine.EvidenceFlags.test_every_node_in_a_decorated_tree_has_exactly_one_flag) ... ok
+test_exactly_one_flag_per_shape (test_preview_engine.EvidenceFlags.test_exactly_one_flag_per_shape) ... ok
+test_the_simulated_toggle_hides_placeholders 
+(test_preview_engine.EvidenceFlags.test_the_simulated_toggle_hides_placeholders) ... ok
+test_an_untested_combination_says_so (test_preview_engine.InformationDisplayLock.test_an_untested_combination_says_so) 
+... ok
+test_the_locked_combination_is_shown_locked 
+(test_preview_engine.InformationDisplayLock.test_the_locked_combination_is_shown_locked) ... ok
+test_the_measured_combinations_are_available 
+(test_preview_engine.InformationDisplayLock.test_the_measured_combinations_are_available) ... ok
+test_the_live_workspace_files_are_unchanged_by_the_test_run 
+(test_preview_engine.LiveWorkspaceGuard.test_the_live_workspace_files_are_unchanged_by_the_test_run) ... ok
+test_operations_are_unchanged_across_preview_switches_and_pending_elsewhere 
+(test_preview_engine.Operations.test_operations_are_unchanged_across_preview_switches_and_pending_elsewhere) ... ok
+test_a_different_ui_setting_is_an_estimate_even_at_a_measured_width 
+(test_preview_engine.ResolutionSwitch.test_a_different_ui_setting_is_an_estimate_even_at_a_measured_width) ... ok
+test_a_measured_point_with_an_unrecorded_window_mode_says_so 
+(test_preview_engine.ResolutionSwitch.test_a_measured_point_with_an_unrecorded_window_mode_says_so) ... ok
+test_between_the_points_is_an_estimate_naming_them 
+(test_preview_engine.ResolutionSwitch.test_between_the_points_is_an_estimate_naming_them) ... ok
+test_breakpoint_keys_come_from_the_serialized_set 
+(test_preview_engine.ResolutionSwitch.test_breakpoint_keys_come_from_the_serialized_set) ... ok
+test_the_dump_agreeing_is_recorded (test_preview_engine.ResolutionSwitch.test_the_dump_agreeing_is_recorded) ... ok
+test_the_measured_points_and_their_recorded_settings 
+(test_preview_engine.ResolutionSwitch.test_the_measured_points_and_their_recorded_settings) ... ok
+test_the_measured_points_carry_window_mode_and_setting 
+(test_preview_engine.ResolutionSwitch.test_the_measured_points_carry_window_mode_and_setting) ... ok
+test_without_the_serialized_set_the_keys_are_an_estimate_and_a_named_gap 
+(test_preview_engine.ResolutionSwitch.test_without_the_serialized_set_the_keys_are_an_estimate_and_a_named_gap) ... ok
+test_in_a_match_the_conditional_slot_is_visible 
+(test_preview_engine.Slots.test_in_a_match_the_conditional_slot_is_visible) ... ok
+test_the_bundesliga_competition_context_is_preview_data_off_by_default 
+(test_preview_engine.Slots.test_the_bundesliga_competition_context_is_preview_data_off_by_default) ... ok
+test_the_default_scenario_is_an_ordinary_career_game 
+(test_preview_engine.Slots.test_the_default_scenario_is_an_ordinary_career_game) ... ok
+test_the_game_state_drives_the_host_and_the_slots_are_preview_data 
+(test_preview_engine.Slots.test_the_game_state_drives_the_host_and_the_slots_are_preview_data) ... ok
+test_a_runtime_state_is_offered_only_when_the_tree_holds_its_type 
+(test_preview_engine.StateOptions.test_a_runtime_state_is_offered_only_when_the_tree_holds_its_type) ... ok
+test_declared_states_are_offered_only_where_a_rule_exists 
+(test_preview_engine.StateOptions.test_declared_states_are_offered_only_where_a_rule_exists) ... ok
+test_a_code_set_state_not_in_the_runtime_classes_is_not_offered 
+(test_preview_engine.States.test_a_code_set_state_not_in_the_runtime_classes_is_not_offered) ... ok
+test_each_state_reaches_the_cascade_with_enabled_carried 
+(test_preview_engine.States.test_each_state_reaches_the_cascade_with_enabled_carried) ... ok
+test_offered_declared_and_runtime_states (test_preview_engine.States.test_offered_declared_and_runtime_states) ... ok
+test_the_default_computed_values_are_not_touched_by_the_state_pass 
+(test_preview_engine.States.test_the_default_computed_values_are_not_touched_by_the_state_pass) ... ok
+test_ordinary_career_visible_fantasy_draft_hidden 
+(test_preview_engine.TeamInstructionsSlots.test_ordinary_career_visible_fantasy_draft_hidden) ... ok
+test_inheritance_and_runtime_classes_and_status 
+(test_render_m0.CascadeRules.test_inheritance_and_runtime_classes_and_status) ... ok
+test_inline_wins_and_combinators (test_render_m0.CascadeRules.test_inline_wins_and_combinators) ... ok
+test_non_visual_components_are_not_elements (test_render_m0.CascadeRules.test_non_visual_components_are_not_elements) 
+... ok
+test_specificity_beats_order_and_later_sheet_wins_at_equal_specificity 
+(test_render_m0.CascadeRules.test_specificity_beats_order_and_later_sheet_wins_at_equal_specificity) ... ok
+test_state_selectors_are_skipped_and_counted_and_root_variables_feed_var 
+(test_render_m0.CascadeRules.test_state_selectors_are_skipped_and_counted_and_root_variables_feed_var) ... ok
+test_gaps_and_notice_are_always_reported (test_render_m0.RealTile.test_gaps_and_notice_are_always_reported) ... 
+skipped 'not run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_includes_resolve_by_guid_and_the_tree_matches_the_c2_inspector_order 
+(test_render_m0.RealTile.test_includes_resolve_by_guid_and_the_tree_matches_the_c2_inspector_order) ... skipped 'not 
+run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_known_cascade_results (test_render_m0.RealTile.test_known_cascade_results) ... skipped 'not run, build mismatch: 
+written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_the_render_call_is_inside_the_budget_when_cached 
+(test_render_m0.RealTile.test_the_render_call_is_inside_the_budget_when_cached) ... skipped 'not run, build mismatch: 
+written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_no_property_is_dropped_silently (test_render_m0.Values.test_no_property_is_dropped_silently) ... ok
+test_shorthands (test_render_m0.Values.test_shorthands) ... ok
+test_tokens_and_functions (test_render_m0.Values.test_tokens_and_functions) ... ok
+test_var_resolution_chain_fallback_and_unresolved 
+(test_render_m0.Values.test_var_resolution_chain_fallback_and_unresolved) ... ok
+test_a_later_longhand_overrides_an_earlier_shorthand_and_comma_selectors_use_the_best_match (test_render_m1.CascadeMore
+.test_a_later_longhand_overrides_an_earlier_shorthand_and_comma_selectors_use_the_best_match) ... ok
+test_custom_properties_inherit_down_the_tree (test_render_m1.CascadeMore.test_custom_properties_inherit_down_the_tree) 
+... ok
+test_inferred_property_names_are_flagged_in_the_result 
+(test_render_m1.CascadeMore.test_inferred_property_names_are_flagged_in_the_result) ... ok
+test_census_covers_every_stylesheet_and_has_no_new_unknown_property 
+(test_render_m1.Census.test_census_covers_every_stylesheet_and_has_no_new_unknown_property) ... ok
+test_corner_radius_ids_now_map (test_render_m1.Census.test_corner_radius_ids_now_map) ... ok
+test_every_census_name_still_classifies_as_recorded 
+(test_render_m1.Census.test_every_census_name_still_classifies_as_recorded) ... ok
+test_shorthand_longhand_and_inferred_names (test_render_m1.Census.test_shorthand_longhand_and_inferred_names) ... ok
+test_cascade_reproduces_the_inspector_values 
+(test_render_m1.MeasuredVanilla.test_cascade_reproduces_the_inspector_values) ... skipped 'not run, build mismatch: 
+written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_plan_and_build_report_the_same_route_for_a_bundle_project 
+(test_route_preference.PlanAndBuildAgree.test_plan_and_build_report_the_same_route_for_a_bundle_project) ... ok
+test_plan_and_build_report_the_same_route_for_a_skin_folder_project 
+(test_route_preference.PlanAndBuildAgree.test_plan_and_build_report_the_same_route_for_a_skin_folder_project) ... ok
+test_automatic_values_written_by_the_first_two_5i_commits_migrate_to_unset 
+(test_route_preference.ProjectSetting.test_automatic_values_written_by_the_first_two_5i_commits_migrate_to_unset) ... 
+ok
+test_default_is_bundle_and_only_an_explicit_choice_is_stored 
+(test_route_preference.ProjectSetting.test_default_is_bundle_and_only_an_explicit_choice_is_stored) ... ok
+test_a_bundle_token_write_changes_only_the_token_definitions 
+(test_route_preference.ProjectionAndPackage.test_a_bundle_token_write_changes_only_the_token_definitions) ... ok
+test_both_style_bundles_are_built_and_every_definition_changes 
+(test_route_preference.ProjectionAndPackage.test_both_style_bundles_are_built_and_every_definition_changes) ... ok
+test_projection_agrees_with_the_routing_table 
+(test_route_preference.ProjectionAndPackage.test_projection_agrees_with_the_routing_table) ... ok
+test_bundle_mode_routes_each_kind_and_carries_the_reach 
+(test_route_preference.RouteTable.test_bundle_mode_routes_each_kind_and_carries_the_reach) ... ok
+test_skin_folder_mode_is_unchanged_even_with_winning_provenance 
+(test_route_preference.RouteTable.test_skin_folder_mode_is_unchanged_even_with_winning_provenance) ... ok
+test_a_bundle_preference_project_still_writes_a_skin_folder_and_no_game_bundle (test_route_preference.SimpleModeIgnores
+Routing.test_a_bundle_preference_project_still_writes_a_skin_folder_and_no_game_bundle) ... ok
+test_a_new_engine_migrates_existing_projects_on_start 
+(test_s1_engine.S1Engine.test_a_new_engine_migrates_existing_projects_on_start) ... ok
+test_a_preset_is_a_folder_project_with_native_output_from_the_start 
+(test_s1_engine.S1Engine.test_a_preset_is_a_folder_project_with_native_output_from_the_start) ... ok
+test_an_unknown_preset_is_refused_with_a_plain_sentence 
+(test_s1_engine.S1Engine.test_an_unknown_preset_is_refused_with_a_plain_sentence) ... ok
+test_browse_returns_the_used_colour_tokens_and_all_of_them_on_request 
+(test_s1_engine.S1Engine.test_browse_returns_the_used_colour_tokens_and_all_of_them_on_request) ... ok
+test_explain_returns_the_sentence_and_the_details 
+(test_s1_engine.S1Engine.test_explain_returns_the_sentence_and_the_details) ... ok
+test_the_club_colour_answer_reaches_the_project 
+(test_s1_engine.S1Engine.test_the_club_colour_answer_reaches_the_project) ... ok
+test_the_old_create_still_writes_the_single_file_form 
+(test_s1_engine.S1Engine.test_the_old_create_still_writes_the_single_file_form) ... ok
+test_the_stored_mode_expert_is_migrated_to_advanced_and_only_that_changes 
+(test_s1_engine.S1Engine.test_the_stored_mode_expert_is_migrated_to_advanced_and_only_that_changes) ... ok
+test_an_empty_project_changes_nothing_and_each_kind_is_counted 
+(test_s2_engine.Changes.test_an_empty_project_changes_nothing_and_each_kind_is_counted) ... ok
+test_the_steps_left_carry_the_skin_name_the_first_time_and_only_the_reload_after 
+(test_s2_engine.Changes.test_the_steps_left_carry_the_skin_name_the_first_time_and_only_the_reload_after) ... ok
+test_the_dark_bar_rules_do_not_depend_on_the_replacement 
+(test_s2_engine.FlatLookReplacement.test_the_dark_bar_rules_do_not_depend_on_the_replacement) ... ok
+test_the_replacement_colour_goes_into_exactly_the_surface_rules_and_nothing_else_changes (test_s2_engine.FlatLookReplac
+ement.test_the_replacement_colour_goes_into_exactly_the_surface_rules_and_nothing_else_changes) ... ok
+test_a_folder_this_editor_did_not_write_is_never_overwritten_and_the_refusal_is_plain 
+(test_s2_engine.Put.test_a_folder_this_editor_did_not_write_is_never_overwritten_and_the_refusal_is_plain) ... ok
+test_an_empty_project_is_refused_in_plain_words_and_nothing_is_written 
+(test_s2_engine.Put.test_an_empty_project_is_refused_in_plain_words_and_nothing_is_written) ... ok
+test_removal_needs_confirmation_and_only_removes_a_folder_this_editor_wrote 
+(test_s2_engine.Put.test_removal_needs_confirmation_and_only_removes_a_folder_this_editor_wrote) ... ok
+test_the_first_put_writes_the_skin_and_says_two_steps_the_second_says_one 
+(test_s2_engine.Put.test_the_first_put_writes_the_skin_and_says_two_steps_the_second_says_one) ... ok
+test_the_game_folder_is_never_written (test_s2_engine.Put.test_the_game_folder_is_never_written) ... ok
+test_the_job_reports_its_steps_in_words (test_s2_engine.Put.test_the_job_reports_its_steps_in_words) ... ok
+test_the_scratch_override_redirects_the_skins_folder_and_is_off_otherwise 
+(test_s2_engine.SkinsRootOverride.test_the_scratch_override_redirects_the_skins_folder_and_is_off_otherwise) ... ok
+test_a_colour_shown_with_a_rounded_alpha_byte_finds_the_rules_and_returns_their_exact_alpha (test_s3_engine.LiteralAlph
+a.test_a_colour_shown_with_a_rounded_alpha_byte_finds_the_rules_and_returns_their_exact_alpha) ... ok
+test_the_render_overlay_applies_an_exact_swap_of_an_OPAQUE_colour_and_of_a_transparent_one (test_s3_engine.LiteralAlpha
+.test_the_render_overlay_applies_an_exact_swap_of_an_OPAQUE_colour_and_of_a_transparent_one) ... ok
+test_offered_only_between_one_and_fifty_copied_rules_and_token_definitions_do_not_count 
+(test_s3_engine.LiteralInfo.test_offered_only_between_one_and_fifty_copied_rules_and_token_definitions_do_not_count) 
+... ok
+test_an_unknown_token_is_refused_in_plain_words 
+(test_s3_engine.TokenScreens.test_an_unknown_token_is_refused_in_plain_words) ... ok
+test_the_count_is_out_of_the_shipped_models_and_is_cached_and_returns_no_picture 
+(test_s3_engine.TokenScreens.test_the_count_is_out_of_the_shipped_models_and_is_cached_and_returns_no_picture) ... ok
+test_a_failure_blocks_and_is_never_adjusted_and_the_games_own_pair_is_reported_apart 
+(test_s4_theme.Contrast.test_a_failure_blocks_and_is_never_adjusted_and_the_games_own_pair_is_reported_apart) ... ok
+test_a_text_colour_too_dark_is_refused_and_the_games_own_low_values_are_reported_as_corrected 
+(test_s4_theme.Contrast.test_a_text_colour_too_dark_is_refused_and_the_games_own_low_values_are_reported_as_corrected) 
+... ok
+test_crimsons_own_colours_pass_every_pair_they_touch 
+(test_s4_theme.Contrast.test_crimsons_own_colours_pass_every_pair_they_touch) ... ok
+test_a_light_theme_is_refused_in_plain_words (test_s4_theme.Engine.test_a_light_theme_is_refused_in_plain_words) ... ok
+test_create_refuses_a_failing_theme_in_plain_words_and_writes_nothing 
+(test_s4_theme.Engine.test_create_refuses_a_failing_theme_in_plain_words_and_writes_nothing) ... ok
+test_create_writes_a_passing_theme_as_a_native_folder_project_marked_unverified 
+(test_s4_theme.Engine.test_create_writes_a_passing_theme_as_a_native_folder_project_marked_unverified) ... ok
+test_every_mapped_token_must_exist_in_this_builds_index_or_nothing_is_written 
+(test_s4_theme.Engine.test_every_mapped_token_must_exist_in_this_builds_index_or_nothing_is_written) ... ok
+test_generate_writes_nothing_and_says_it_is_unchecked 
+(test_s4_theme.Engine.test_generate_writes_nothing_and_says_it_is_unchecked) ... ok
+test_the_export_of_a_generated_theme_writes_its_tokens 
+(test_s4_theme.Engine.test_the_export_of_a_generated_theme_writes_its_tokens) ... ok
+test_the_gallery_comes_from_the_same_generator_with_its_results 
+(test_s4_theme.Engine.test_the_gallery_comes_from_the_same_generator_with_its_results) ... ok
+test_every_gallery_theme_is_inputs_only_passes_and_is_not_yet_checked_in_the_game 
+(test_s4_theme.Gallery.test_every_gallery_theme_is_inputs_only_passes_and_is_not_yet_checked_in_the_game) ... ok
+test_every_removal_and_every_fix_reproduces (test_s4_theme.Gallery.test_every_removal_and_every_fix_reproduces) ... ok
+test_bad_inputs_and_light_are_refused (test_s4_theme.Generator.test_bad_inputs_and_light_are_refused) ... ok
+test_crimsons_own_colours_reproduce_crimsons_values 
+(test_s4_theme.Generator.test_crimsons_own_colours_reproduce_crimsons_values) ... ok
+test_the_three_inputs_drive_their_ramps (test_s4_theme.Generator.test_the_three_inputs_drive_their_ramps) ... ok
+test_every_entry_is_sourced_used_and_unverified 
+(test_s4_theme.RoleMap.test_every_entry_is_sourced_used_and_unverified) ... ok
+test_light_is_out_and_says_why (test_s4_theme.RoleMap.test_light_is_out_and_says_why) ... ok
+test_the_contrast_pairs_are_crimsons_own_and_the_minimum_is_four_and_a_half 
+(test_s4_theme.RoleMap.test_the_contrast_pairs_are_crimsons_own_and_the_minimum_is_four_and_a_half) ... ok
+test_the_defender_badge_is_not_in_the_map_or_the_checks_and_the_record_says_why 
+(test_s4_theme.RoleMap.test_the_defender_badge_is_not_in_the_map_or_the_checks_and_the_record_says_why) ... ok
+test_simple_offers_wallpapers_and_class_drawn_icons_and_counts_the_rest 
+(test_s6_pictures.Catalogue.test_simple_offers_wallpapers_and_class_drawn_icons_and_counts_the_rest) ... ok
+test_a_url_the_project_holds_is_drawn_from_the_users_file_and_others_are_left_alone 
+(test_s6_pictures.Drawing.test_a_url_the_project_holds_is_drawn_from_the_users_file_and_others_are_left_alone) ... ok
+test_only_a_native_project_gets_them_in_the_render_and_the_not_applied_list_says_so 
+(test_s6_pictures.Rules.test_only_a_native_project_gets_them_in_the_render_and_the_not_applied_list_says_so) ... ok
+test_the_overlay_rules_equal_the_images_uss_the_export_writes 
+(test_s6_pictures.Rules.test_the_overlay_rules_equal_the_images_uss_the_export_writes) ... ok
+test_the_rules_are_the_native_exports_own (test_s6_pictures.Rules.test_the_rules_are_the_native_exports_own) ... ok
+test_a_downloaded_file_is_checked_before_anything_is_made 
+(test_s7_share.Share.test_a_downloaded_file_is_checked_before_anything_is_made) ... ok
+test_a_saved_file_round_trips_inspect_then_open_as_a_new_project_that_exports_the_same 
+(test_s7_share.Share.test_a_saved_file_round_trips_inspect_then_open_as_a_new_project_that_exports_the_same) ... ok
+test_every_share_refusal_has_its_own_sentence (test_s7_share.Share.test_every_share_refusal_has_its_own_sentence) ... 
+ok
+test_save_refusals_are_in_plain_words (test_s7_share.Share.test_save_refusals_are_in_plain_words) ... ok
+test_save_writes_one_zip_with_the_versions_and_hashes_inside_and_no_export_marker 
+(test_s7_share.Share.test_save_writes_one_zip_with_the_versions_and_hashes_inside_and_no_export_marker) ... ok
+test_start_over_says_what_is_lost_first_needs_confirmation_and_keeps_the_old_state_in_the_trash 
+(test_s7_share.Share.test_start_over_says_what_is_lost_first_needs_confirmation_and_keeps_the_old_state_in_the_trash) 
+... ok
+test_host_px_follow_the_stride_of_82_and_the_16_gap 
+(test_screen.Grid.test_host_px_follow_the_stride_of_82_and_the_16_gap) ... ok
+test_measured_grid_areas_give_the_columns_and_rows_the_hosts_use 
+(test_screen.Grid.test_measured_grid_areas_give_the_columns_and_rows_the_hosts_use) ... ok
+test_a_bigger_grid_moves_right_edge_cells_and_stretches_flexible_ones 
+(test_screen.Placement.test_a_bigger_grid_moves_right_edge_cells_and_stretches_flexible_ones) ... ok
+test_an_unmeasured_composition_carries_the_estimate_flag_through_assembly 
+(test_screen.Placement.test_an_unmeasured_composition_carries_the_estimate_flag_through_assembly) ... ok
+test_reserved_columns_are_held_back_for_slots_the_composition_lacks 
+(test_screen.Placement.test_reserved_columns_are_held_back_for_slots_the_composition_lacks) ... ok
+test_the_design_size_grid_changes_nothing (test_screen.Placement.test_the_design_size_grid_changes_nothing) ... ok
+test_stock_design_bottom_10_shows_all_three 
+(test_screen_packing.OptionalSlices.test_stock_design_bottom_10_shows_all_three) ... ok
+test_test_c_bottom_12_shows_hierarchy_and_medical_and_clips_loans 
+(test_screen_packing.OptionalSlices.test_test_c_bottom_12_shows_hierarchy_and_medical_and_clips_loans) ... ok
+test_test_d_and_cd_bottom_16_clip_all_three_so_rows_14_15_stay_empty 
+(test_screen_packing.OptionalSlices.test_test_d_and_cd_bottom_16_clip_all_three_so_rows_14_15_stay_empty) ... ok
+test_stock_columns_are_unchanged_by_packing (test_screen_packing.PackRows.test_stock_columns_are_unchanged_by_packing) 
+... ok
+test_test_c_plus_d_packs_happiness_at_row_twelve 
+(test_screen_packing.PackRows.test_test_c_plus_d_packs_happiness_at_row_twelve) ... ok
+test_test_d_alone_packs_under_the_stock_two_row_atmosphere 
+(test_screen_packing.PackRows.test_test_d_alone_packs_under_the_stock_two_row_atmosphere) ... ok
+test_the_input_is_not_modified (test_screen_packing.PackRows.test_the_input_is_not_modified) ... ok
+test_adds_only_pack_and_adds_with_a_resize_pack_below_it 
+(test_screen_packing.PlaceWithSessionCells.test_adds_only_pack_and_adds_with_a_resize_pack_below_it) ... ok
+test_every_showcase_layout_is_a_layout_the_calibration_measured 
+(test_showcase.Showcase.test_every_showcase_layout_is_a_layout_the_calibration_measured) ... ok
+test_the_labels_are_plain_words (test_showcase.Showcase.test_the_labels_are_plain_words) ... ok
+test_crimson_roles_cover_every_colour_override_once_and_say_where_each_came_from 
+(test_simple_inventory.Inventory.test_crimson_roles_cover_every_colour_override_once_and_say_where_each_came_from) ... 
+ok
+test_every_row_is_a_colour (test_simple_inventory.Inventory.test_every_row_is_a_colour) ... ok
+test_families_add_up_and_rows_are_unique_and_sorted 
+(test_simple_inventory.Inventory.test_families_add_up_and_rows_are_unique_and_sorted) ... ok
+test_literal_inventory_is_consistent (test_simple_inventory.Inventory.test_literal_inventory_is_consistent) ... ok
+test_summary_is_the_rows_counted (test_simple_inventory.Inventory.test_summary_is_the_rows_counted) ... ok
+test_a_failed_backup_is_said_not_raised (test_skin_backup.Backup.test_a_failed_backup_is_said_not_raised) ... ok
+test_each_save_gets_its_own_folder_and_nothing_is_overwritten 
+(test_skin_backup.Backup.test_each_save_gets_its_own_folder_and_nothing_is_overwritten) ... ok
+test_engine_backs_up_only_when_configured_and_only_the_game_skins_folder 
+(test_skin_backup.Backup.test_engine_backs_up_only_when_configured_and_only_the_game_skins_folder) ... ok
+test_a_bundles_build_is_copied_whole_and_the_build_is_not_touched 
+(test_skin_backup.OffByDefaultAndBuilds.test_a_bundles_build_is_copied_whole_and_the_build_is_not_touched) ... ok
+test_the_backup_location_is_off_by_default_for_every_other_user 
+(test_skin_backup.OffByDefaultAndBuilds.test_the_backup_location_is_off_by_default_for_every_other_user) ... ok
+test_band_region_is_clipped_exactly (test_skins.Export.test_band_region_is_clipped_exactly) ... ok
+test_export_real_items_at_true_size (test_skins.Export.test_export_real_items_at_true_size) ... skipped 'not run, 
+build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_vector_to_svg (test_skins.Export.test_vector_to_svg) ... ok
+test_classes_from_the_games_image_stylesheets (test_skins.IconClasses.test_classes_from_the_games_image_stylesheets) 
+... skipped 'not run, build mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is 
+ccf4d25f'
+test_export_writes_a_loadable_folder (test_skins.NativeExport.test_export_writes_a_loadable_folder) ... ok
+test_literal_rules_copy_each_rule_using_the_colour 
+(test_skins.NativeExport.test_literal_rules_copy_each_rule_using_the_colour) ... ok
+test_validate_catches_missing_and_escaping_urls 
+(test_skins.NativeExport.test_validate_catches_missing_and_escaping_urls) ... ok
+test_light_bar_rules_take_their_dark_bar_values 
+(test_skins.NavOnLight.test_light_bar_rules_take_their_dark_bar_values) ... ok
+test_compare_preview_import (test_skins.Routes.test_compare_preview_import) ... ok
+test_frontend_has_compare_and_export (test_skins.Routes.test_frontend_has_compare_and_export) ... ok
+test_bundles_style_tokens_and_changed_images (test_skins.Uss.test_bundles_style_tokens_and_changed_images) ... ok
+test_load_classifies_tokens_assets_and_techniques (test_skins.Uss.test_load_classifies_tokens_assets_and_techniques) 
+... ok
+test_parse (test_skins.Uss.test_parse) ... ok
+test_refuses_empty (test_skins.Uss.test_refuses_empty) ... ok
+test_design_fits_20x10_without_overlap (test_squad_test_c.TestCSquadResize.test_design_fits_20x10_without_overlap) ... 
+ok
+test_mapping_reproduces_every_measured_host 
+(test_squad_test_c.TestCSquadResize.test_mapping_reproduces_every_measured_host) ... ok
+test_prediction_matches_the_verified_mapping 
+(test_squad_test_c.TestCSquadResize.test_prediction_matches_the_verified_mapping) ... ok
+test_stretch_arithmetic (test_squad_test_c.TestCSquadResize.test_stretch_arithmetic) ... ok
+test_switch_threshold_is_declared (test_squad_test_c.TestCSquadResize.test_switch_threshold_is_declared) ... skipped 
+'large_min_width needs the live measurement (Test C narrow-width pass)'
+test_a_view_no_layout_names_says_so (test_table_usage.Build.test_a_view_no_layout_names_says_so) ... ok
+test_layout_tile_and_screens_are_linked (test_table_usage.Build.test_layout_tile_and_screens_are_linked) ... ok
+test_no_arguments_no_guids_and_junk_bytes_are_ignored 
+(test_table_usage.Decode.test_no_arguments_no_guids_and_junk_bytes_are_ignored) ... ok
+test_reads_the_guid_out_of_the_bytes_anywhere_in_the_tree 
+(test_table_usage.Decode.test_reads_the_guid_out_of_the_bytes_anywhere_in_the_tree) ... ok
+test_a_stored_move_reaches_the_screen_assembly_and_the_toggle_and_remove_undo_it 
+(test_tile_move_e2e.TileMoveEndToEnd.test_a_stored_move_reaches_the_screen_assembly_and_the_toggle_and_remove_undo_it) 
+... ok
+test_a_new_cell_goes_at_the_end_of_the_grid 
+(test_tiles_add_cell.AddCellWriter.test_a_new_cell_goes_at_the_end_of_the_grid) ... ok
+test_a_taken_element_id_is_refused (test_tiles_add_cell.AddCellWriter.test_a_taken_element_id_is_refused) ... ok
+test_launch_2_bundle_leaf_diff_is_only_the_swapped_slices 
+(test_tiles_add_cell.AddCellWriter.test_launch_2_bundle_leaf_diff_is_only_the_swapped_slices) ... ok
+test_one_cell_is_added_with_its_configuration_and_a_placement_binding_and_nothing_else_changes (test_tiles_add_cell.Add
+CellWriter.test_one_cell_is_added_with_its_configuration_and_a_placement_binding_and_nothing_else_changes) ... ok
+test_reorder_reassigns_cumulative_offsets_for_mixed_heights 
+(test_tiles_add_cell.AddCellWriter.test_reorder_reassigns_cumulative_offsets_for_mixed_heights) ... ok
+test_reorder_rewrites_each_slices_location_y 
+(test_tiles_add_cell.AddCellWriter.test_reorder_rewrites_each_slices_location_y) ... ok
+test_the_geometry_must_be_the_configurations_own_size 
+(test_tiles_add_cell.AddCellWriter.test_the_geometry_must_be_the_configurations_own_size) ... ok
+test_layout_guid_and_asset_indexes_change_for_same_size_same_mtime_content 
+(test_uidoc.ContentAddressedCaches.test_layout_guid_and_asset_indexes_change_for_same_size_same_mtime_content) ... ok
+test_structural_keys_between_b_and_c_are_accounted_for_apart 
+(test_uidoc.CrossBuild.test_structural_keys_between_b_and_c_are_accounted_for_apart) ... ok
+test_an_include_cycle_and_an_unresolved_guid_become_gaps_not_errors 
+(test_uidoc.Identity.test_an_include_cycle_and_an_unresolved_guid_become_gaps_not_errors) ... ok
+test_built_twice_and_in_another_order_gives_the_same_ids_and_the_same_tree 
+(test_uidoc.Identity.test_built_twice_and_in_another_order_gives_the_same_ids_and_the_same_tree) ... ok
+test_compare_documents_counts_matched_unmatched_and_ambiguous_apart 
+(test_uidoc.Identity.test_compare_documents_counts_matched_unmatched_and_ambiguous_apart) ... ok
+test_identical_siblings_get_an_occurrence_mark_in_the_id_and_none_in_the_structural_key 
+(test_uidoc.Identity.test_identical_siblings_get_an_occurrence_mark_in_the_id_and_none_in_the_structural_key) ... ok
+test_m_id_is_only_a_locator_the_logical_id_does_not_change_when_it_does 
+(test_uidoc.Identity.test_m_id_is_only_a_locator_the_logical_id_does_not_change_when_it_does) ... ok
+test_one_identity_per_template_instance_and_slot_content_keeps_its_authored_path 
+(test_uidoc.Identity.test_one_identity_per_template_instance_and_slot_content_keeps_its_authored_path) ... ok
+test_roots_and_non_visual_nodes_are_kept_and_flagged_and_every_node_has_the_empty_fields 
+(test_uidoc.Identity.test_roots_and_non_visual_nodes_are_kept_and_flagged_and_every_node_has_the_empty_fields) ... ok
+test_structural_template_expansion_has_no_renderer_depth_limit 
+(test_uidoc.Identity.test_structural_template_expansion_has_no_renderer_depth_limit) ... ok
+test_built_twice_and_in_a_different_order_gives_the_same_ids 
+(test_uidoc.TeamInstructionsOnB.test_built_twice_and_in_a_different_order_gives_the_same_ids) ... ok
+test_every_drawn_node_holds_the_existing_cascade_result 
+(test_uidoc.TeamInstructionsOnB.test_every_drawn_node_holds_the_existing_cascade_result) ... ok
+test_physical_identity_composition_fields_and_independent_inventory_are_complete_for_target (test_uidoc.TeamInstruction
+sOnB.test_physical_identity_composition_fields_and_independent_inventory_are_complete_for_target) ... ok
+test_reachability_both_ways_against_the_dump_collected_independently 
+(test_uidoc.TeamInstructionsOnB.test_reachability_both_ways_against_the_dump_collected_independently) ... ok
+test_reachability_of_sheets_rules_tokens_fonts_images_colours_compositions_and_bundles 
+(test_uidoc.TeamInstructionsOnB.test_reachability_of_sheets_rules_tokens_fonts_images_colours_compositions_and_bundles)
+Each kind of object against a collection made straight from the render results and the dump, aggregated apart from the 
+model (the cascade itself is shared). ... ok
+test_rules_are_named_by_sheet_selector_and_occurrence_not_by_index 
+(test_uidoc.TeamInstructionsOnB.test_rules_are_named_by_sheet_selector_and_occurrence_not_by_index) ... ok
+test_the_graph_answers_both_directions_and_every_edge_names_its_source 
+(test_uidoc.TeamInstructionsOnB.test_the_graph_answers_both_directions_and_every_edge_names_its_source) ... ok
+test_the_json_is_plain_data (test_uidoc.TeamInstructionsOnB.test_the_json_is_plain_data) ... ok
+test_identical_siblings_with_identical_subtrees_are_indistinguishable_and_stay_stable 
+(test_uidoc.TieRule.test_identical_siblings_with_identical_subtrees_are_indistinguishable_and_stay_stable) ... ok
+test_moving_non_identical_siblings_changes_no_id (test_uidoc.TieRule.test_moving_non_identical_siblings_changes_no_id) 
+... ok
+test_swapping_identical_siblings_with_different_subtrees_swaps_the_ids 
+(test_uidoc.TieRule.test_swapping_identical_siblings_with_different_subtrees_swaps_the_ids) ... ok
+test_a_classified_colour_edit_records_its_route_and_scope 
+(test_uidoc_inspect.InspectorBackend.test_a_classified_colour_edit_records_its_route_and_scope) ... ok
+test_a_colour_shows_both_routes_and_the_visibility_caveat_where_it_applies 
+(test_uidoc_inspect.InspectorBackend.test_a_colour_shows_both_routes_and_the_visibility_caveat_where_it_applies) ... ok
+test_the_backend_refuses_a_colour_edit_without_its_route 
+(test_uidoc_inspect.InspectorBackend.test_the_backend_refuses_a_colour_edit_without_its_route) ... ok
+test_the_inspector_shows_evidence_classes_routes_and_reach 
+(test_uidoc_inspect.InspectorBackend.test_the_inspector_shows_evidence_classes_routes_and_reach) ... ok
+test_unjoined_nodes_are_refused_for_the_inspector 
+(test_uidoc_inspect.InspectorBackend.test_unjoined_nodes_are_refused_for_the_inspector) ... ok
+test_a_top_layout_is_joinable_and_an_included_layout_is_not 
+(test_uidoc_join_rpc.UidocJoinRpc.test_a_top_layout_is_joinable_and_an_included_layout_is_not) ... ok
+test_an_unknown_composition_is_refused_by_name 
+(test_uidoc_join_rpc.UidocJoinRpc.test_an_unknown_composition_is_refused_by_name) ... ok
+test_the_join_answers_for_the_squad_composition 
+(test_uidoc_join_rpc.UidocJoinRpc.test_the_join_answers_for_the_squad_composition) ... ok
+test_breakpoint_status_is_estimate_on_c_alone 
+(test_uidoc_squad.SquadStandardAcceptance.test_breakpoint_status_is_estimate_on_c_alone) ... ok
+test_c_is_the_only_build_used (test_uidoc_squad.SquadStandardAcceptance.test_c_is_the_only_build_used) ... ok
+test_cells_are_read_generically_from_the_serialized_composition 
+(test_uidoc_squad.SquadStandardAcceptance.test_cells_are_read_generically_from_the_serialized_composition) ... ok
+test_identity_uniqueness_is_counted (test_uidoc_squad.SquadStandardAcceptance.test_identity_uniqueness_is_counted) ... 
+ok
+test_no_duplicate_cell_element_ids_here_and_g19_stays_pinned_by_the_team_instructions_suite (test_uidoc_squad.SquadStan
+dardAcceptance.test_no_duplicate_cell_element_ids_here_and_g19_stays_pinned_by_the_team_instructions_suite) ... ok
+test_not_drawn_states_are_explicit_and_uncomputed 
+(test_uidoc_squad.SquadStandardAcceptance.test_not_drawn_states_are_explicit_and_uncomputed) ... ok
+test_the_join_counts_joined_not_drawn_and_unmatched_separately 
+(test_uidoc_squad.SquadStandardAcceptance.test_the_join_counts_joined_not_drawn_and_unmatched_separately) ... ok
+test_the_participating_set_and_the_graph_agree_in_both_directions 
+(test_uidoc_squad.SquadStandardAcceptance.test_the_participating_set_and_the_graph_agree_in_both_directions) ... ok
+test_icons_and_layouts_when_both_profiles_have_them 
+(test_update.Diff.test_icons_and_layouts_when_both_profiles_have_them) ... ok
+test_tokens_rules_sheets (test_update.Diff.test_tokens_rules_sheets) ... ok
+test_autofix_applies_only_the_moved_items (test_update.ItemStates.test_autofix_applies_only_the_moved_items) ... ok
+test_every_state (test_update.ItemStates.test_every_state) ... ok
+test_only_real_profiles_are_listed (test_update.Listing.test_only_real_profiles_are_listed) ... ok
+test_states (test_update.Status.test_states) ... ok
+test_linux_library_roots_cover_xdg_steam_and_libraryfolders 
+(test_userdirs.LibraryRoots.test_linux_library_roots_cover_xdg_steam_and_libraryfolders) ... ok
+test_macos_application_support (test_userdirs.MacAndWindows.test_macos_application_support) ... ok
+test_this_machine_resolves_the_real_windows_documents_folder 
+(test_userdirs.MacAndWindows.test_this_machine_resolves_the_real_windows_documents_folder) ... ok
+test_windows_known_folder_wins_over_guessed_home_documents 
+(test_userdirs.MacAndWindows.test_windows_known_folder_wins_over_guessed_home_documents) ... ok
+test_windows_onedrive_is_still_found_when_the_known_folder_is_unknown 
+(test_userdirs.MacAndWindows.test_windows_onedrive_is_still_found_when_the_known_folder_is_unknown) ... ok
+test_appid_is_read_from_the_manifest (test_userdirs.Proton.test_appid_is_read_from_the_manifest) ... ok
+test_flatpak_and_snap_steam_roots_are_searched (test_userdirs.Proton.test_flatpak_and_snap_steam_roots_are_searched) 
+... ok
+test_native_skins_root_follows_it (test_userdirs.Proton.test_native_skins_root_follows_it) ... ok
+test_no_prefix_falls_back_to_home_documents_then_none 
+(test_userdirs.Proton.test_no_prefix_falls_back_to_home_documents_then_none) ... ok
+test_user_folder_is_inside_the_proton_prefix_not_home_documents 
+(test_userdirs.Proton.test_user_folder_is_inside_the_proton_prefix_not_home_documents) ... ok
+test_report (test_uss.AssetConflicts.test_report) ... ok
+test_own_root_tokens_count_as_defined_and_typos_get_suggestions 
+(test_uss.Diagnostics.test_own_root_tokens_count_as_defined_and_typos_get_suggestions) ... ok
+test_syntax_without_an_index (test_uss.Diagnostics.test_syntax_without_an_index) ... ok
+test_unknown_property_token_colour_unit_and_class 
+(test_uss.Diagnostics.test_unknown_property_token_colour_unit_and_class) ... ok
+test_commit_changes_fit_and_where_in_one_write_and_delegates_a_file 
+(test_uss.ImagesCommit.test_commit_changes_fit_and_where_in_one_write_and_delegates_a_file) ... ok
+test_preview_of_a_local_file (test_uss.ImagesCommit.test_preview_of_a_local_file) ... ok
+test_import_lays_out_a_project_and_export_works_and_the_source_is_never_written 
+(test_uss.NativeImport.test_import_lays_out_a_project_and_export_works_and_the_source_is_never_written) ... ok
+test_jonukas_wood_imports_into_the_project_layout_and_exports_with_the_same_content 
+(test_uss.NativeImport.test_jonukas_wood_imports_into_the_project_layout_and_exports_with_the_same_content) ... ok
+test_old_native_folder_layout_is_reported_and_delete_moves_to_trash 
+(test_uss.NativeImport.test_old_native_folder_layout_is_reported_and_delete_moves_to_trash) ... ok
+test_fuzz_random_rules_round_trip (test_uss.Parser.test_fuzz_random_rules_round_trip) ... ok
+test_print_then_parse_is_identity_on_tricky_values 
+(test_uss.Parser.test_print_then_parse_is_identity_on_tricky_values) ... ok
+test_problems_carry_lines (test_uss.Parser.test_problems_carry_lines) ... ok
+test_structure_comments_strings_and_meta (test_uss.Parser.test_structure_comments_strings_and_meta) ... ok
+test_diagnostics_and_vanilla_sheet_methods (test_uss.PlanAndEngine.test_diagnostics_and_vanilla_sheet_methods) ... ok
+test_plan_for_both_targets_lists_operations_and_what_is_dropped 
+(test_uss.PlanAndEngine.test_plan_for_both_targets_lists_operations_and_what_is_dropped) ... ok
+test_comment_syntax_parses_and_round_trips (test_uss.ReplaceRemove.test_comment_syntax_parses_and_round_trips) ... ok
+test_diagnostics_flag_an_edit_that_matches_no_game_rule 
+(test_uss.ReplaceRemove.test_diagnostics_flag_an_edit_that_matches_no_game_rule) ... ok
+test_new_sheet_is_listed_and_survives_a_model_save 
+(test_uss.ReplaceRemove.test_new_sheet_is_listed_and_survives_a_model_save) ... ok
+test_patch_replace_remove_and_gate (test_uss.ReplaceRemove.test_patch_replace_remove_and_gate) ... ok
+test_plan_and_native_target (test_uss.ReplaceRemove.test_plan_and_native_target) ... ok
+test_every_vanilla_sheet_prints_and_parses_back_equal 
+(test_uss.VanillaSheets.test_every_vanilla_sheet_prints_and_parses_back_equal) ... ok
+test_a_nested_var_fallback_keeps_its_arguments_inside 
+(test_uss_nested.Nested.test_a_nested_var_fallback_keeps_its_arguments_inside) ... ok
+test_a_simple_var_is_unchanged (test_uss_nested.Nested.test_a_simple_var_is_unchanged) ... ok
+test_a_var_with_a_literal_fallback_is_unchanged 
+(test_uss_nested.Nested.test_a_var_with_a_literal_fallback_is_unchanged) ... ok
+test_two_levels_of_nesting (test_uss_nested.Nested.test_two_levels_of_nesting) ... ok
+test_values_after_a_nested_function_stay_after_it 
+(test_uss_nested.Nested.test_values_after_a_nested_function_stay_after_it) ... ok
+test_the_training_rule_that_exposed_it_now_decodes_as_one_var 
+(test_uss_nested.RealData.test_the_training_rule_that_exposed_it_now_decodes_as_one_var) ... skipped 'not run, build 
+mismatch: written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_font_swap_validation (test_uxml.Fonts.test_font_swap_validation) ... ok
+test_native_export_writes_the_font_the_url_rule_and_the_gate_passes 
+(test_uxml.Fonts.test_native_export_writes_the_font_the_url_rule_and_the_gate_passes) ... ok
+test_apply_to_a_layout (test_uxml.Ops.test_apply_to_a_layout) ... ok
+test_guards_and_vanilla_only_attributes (test_uxml.Ops.test_guards_and_vanilla_only_attributes) ... ok
+test_merge_ops (test_uxml.Ops.test_merge_ops) ... ok
+test_validation (test_uxml.Ops.test_validation) ... ok
+test_unchanged_round_trip_is_exact_then_apply_and_gate 
+(test_uxml.RealLayouts.test_unchanged_round_trip_is_exact_then_apply_and_gate) ... skipped 'not run, build mismatch: 
+written against 27.0.1.2503222 (catalog dfa1892e), the configured game is ccf4d25f'
+test_patch_files_round_trip_in_the_project_folder_and_the_plan 
+(test_uxml.Storage.test_patch_files_round_trip_in_the_project_folder_and_the_plan) ... ok
+
+----------------------------------------------------------------------
+Ran 903 tests in 372.130s
+
+OK (skipped=43)
+
+CROSS-BUILD B->C (set C verified against MANIFEST.json): {'a_nodes': 91, 'b_nodes': 91, 'matched': 87, 'ambiguous_nodes_a': 4, 'ambiguous_nodes_b': 4, 'unmatched_a': 0, 'unmatched_b': 0, 'matched_share_of_a': 0.956, 'matched_share_of_b': 0.956, 'unmatched_a_by_top_layout_guid': {}, 'unmatched_b_by_top_layout_guid': {}}
+
+REACHABILITY: {'rules': 67, 'tokens': 71, 'fonts_and_images': 6, 'hard_coded_colours': 10, 'sheets': 7, 'template_instances': 5, 'cells': 4, 'tiles': 2, 'bundles': 10}

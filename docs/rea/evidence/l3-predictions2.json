@@ -1,0 +1,135 @@
+[
+ {
+  "panel": "PortalScreen",
+  "status": "found",
+  "composition": "Portal-Large",
+  "rect": [
+   15.6,
+   85.9,
+   2468.8,
+   1319.3
+  ],
+  "hosts": 10,
+  "visits": [
+   "v01"
+  ],
+  "prediction": {
+   "grid": [
+    30,
+    16
+   ],
+   "hosts": {
+    "Messages": [
+     27.6,
+     97.9,
+     476,
+     1296
+    ],
+    "PortalAdaptiveContent": [
+     519.6,
+     97.9,
+     1624,
+     1296
+    ],
+    "ClubTeamReport": [
+     2159.6,
+     97.9,
+     312,
+     148
+    ],
+    "DataHub": [
+     2159.6,
+     261.9,
+     312,
+     148
+    ],
+    "TransferBudget": [
+     2159.6,
+     425.9,
+     312,
+     148
+    ],
+    "WageBudget": [
+     2159.6,
+     589.9,
+     312,
+     148
+    ],
+    "Training": [
+     2159.6,
+     753.9,
+     312,
+     148
+    ]
+   }
+  }
+ },
+ {
+  "panel": "SquadScreen",
+  "status": "found",
+  "composition": "SquadComposition-Large",
+  "rect": [
+   15.6,
+   85.9,
+   2468.8,
+   1319.3
+  ],
+  "hosts": 8,
+  "visits": [
+   "v08"
+  ],
+  "prediction": {
+   "grid": [
+    30,
+    16
+   ],
+   "hosts": {
+    "HumanActionsControlPanelBlock": [
+     27.6,
+     97.9,
+     2116,
+     66
+    ],
+    "FirstTeamOverview": [
+     27.6,
+     179.9,
+     2116,
+     1214
+    ],
+    "Tactics": [
+     2159.6,
+     97.9,
+     312,
+     312
+    ],
+    "Training": [
+     2159.6,
+     425.9,
+     312,
+     312
+    ],
+    "Atmosphere": [
+     2159.6,
+     753.9,
+     312,
+     148
+    ]
+   }
+  }
+ },
+ {
+  "panel": "TacticalPlannerTool",
+  "status": "not in the dump",
+  "composition": null,
+  "rect": [
+   15.6,
+   85.9,
+   2468.8,
+   1319.3
+  ],
+  "hosts": 1,
+  "visits": [
+   "v16"
+  ]
+ }
+]

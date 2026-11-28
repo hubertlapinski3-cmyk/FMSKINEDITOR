@@ -149,6 +149,21 @@ class Rpc(unittest.TestCase):
         self.assertEqual(len(ms), len(methods())); one = next(m for m in ms if m["name"] == "images.swap")
         self.assertEqual(one["params"]["path_id"], {"type": "id", "required": True}); self.assertEqual(one["params"]["fit"]["required"], False)
 
+    def test_api_md_matches_methods_markdown(self):
+        from pathlib import Path
+        root = Path(__file__).resolve().parent.parent
+        api_lines = (root / "docs" / "API.md").read_text(encoding="utf-8").splitlines()
+        start = next(i for i, l in enumerate(api_lines) if l.startswith("| Method | Kind |"))
+        end = start
+        while end < len(api_lines) and api_lines[end].startswith("|"):
+            end += 1
+        table_in_doc = api_lines[start:end]
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            cli.main(["methods", "--markdown"])
+        expected = [l for l in buf.getvalue().splitlines() if l.startswith("|")]
+        self.assertEqual(table_in_doc, expected)
+
 
 class Transport(unittest.TestCase):
     def test_http_rpc_and_event_stream(self):

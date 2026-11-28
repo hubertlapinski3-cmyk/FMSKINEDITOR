@@ -1,0 +1,314 @@
+{
+ "plugin": "0.2.35-scan-nav",
+ "client": {
+  "client_w": 2560,
+  "client_h": 1440,
+  "resized": true
+ },
+ "jack_wicked": true,
+ "list_call": {
+  "params": {
+   "id": "PlayerReport/Personal"
+  },
+  "reply": {
+   "steps": [
+    "f35286 +0ms request: tab 'PlayerReport/Personal' handler SIDropdown, text (none: list only)",
+    "f35286 +7ms tab element found: type SIDropdown path P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1/0",
+    "f35286 +8ms opener: SelectionField inside the tab",
+    "f35286 +8ms open panels before: GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark",
+    "f35286 +14ms open the list: handler=NavigatableVisualElement.Submit on 'SecondaryTabDropdownButton' result=True",
+    "f35287 +24ms wait for the list, frame 1: floating-element-root exists=true visibleChildren=1 texts=[Overview | Eligibility | Interaction]",
+    "f35287 +34ms NavEntry scan: count=2 texts=[Overview | Eligibility]",
+    "f35287 +41ms list-only: closed the list again (handler=NavigatableVisualElement.Submit on 'SecondaryTabDropdownButton'); 3 rows read as plain data"
+   ],
+   "id": "PlayerReport/Personal",
+   "items": [
+    {
+     "text": "Overview",
+     "path": "0/19/0/0/1/0/0/0/0/0/0/0/0/1/0/0/0/0",
+     "hasNavEntry": true,
+     "hitboxPath": "0/19/0/0/1/0/0/0/0/0/0/0/0/1/0"
+    },
+    {
+     "text": "Eligibility",
+     "path": "0/19/0/0/1/0/0/0/0/0/0/0/1/1/0/0/0/0",
+     "hasNavEntry": true,
+     "hitboxPath": "0/19/0/0/1/0/0/0/0/0/0/0/1/1/0"
+    },
+    {
+     "text": "Interaction",
+     "path": "0/19/0/0/1/0/0/0/0/0/0/0/2/1/0/0/0/0/0",
+     "hasNavEntry": false,
+     "hitboxPath": "0/19/0/0/1/0/0/0/0/0/0/0/2/1/0"
+    }
+   ],
+   "picked": null,
+   "panelsBefore": [
+    "GameVersion",
+    "GameWorldBackground",
+    "OverviewTitleBar",
+    "PlayerReport",
+    "SquadScreen",
+    "Watermark"
+   ],
+   "panelsAfter": [
+    "GameVersion",
+    "GameWorldBackground",
+    "OverviewTitleBar",
+    "PlayerReport",
+    "SquadScreen",
+    "Watermark"
+   ],
+   "ms": 43.2
+  },
+  "seconds": 0.0,
+  "steps": [
+   "f35286 +0ms request: tab 'PlayerReport/Personal' handler SIDropdown, text (none: list only)",
+   "f35286 +7ms tab element found: type SIDropdown path P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1/0",
+   "f35286 +8ms opener: SelectionField inside the tab",
+   "f35286 +8ms open panels before: GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark",
+   "f35286 +14ms open the list: handler=NavigatableVisualElement.Submit on 'SecondaryTabDropdownButton' result=True",
+   "f35287 +24ms wait for the list, frame 1: floating-element-root exists=true visibleChildren=1 texts=[Overview | Eligibility | Interaction]",
+   "f35287 +34ms NavEntry scan: count=2 texts=[Overview | Eligibility]",
+   "f35287 +41ms list-only: closed the list again (handler=NavigatableVisualElement.Submit on 'SecondaryTabDropdownButton'); 3 rows read as plain data"
+  ]
+ },
+ "personal_list": [
+  "Overview",
+  "Eligibility",
+  "Interaction"
+ ],
+ "pick": "Eligibility",
+ "pick_call": {
+  "params": {
+   "id": "PlayerReport/Personal",
+   "text": "Eligibility"
+  },
+  "reply": {
+   "id": "PlayerReport/Personal",
+   "items": [
+    {
+     "text": "Overview",
+     "path": "0/19/0/0/1/0/0/0/0/0/0/0/0/1/0/0/0/0",
+     "hasNavEntry": true,
+     "hitboxPath": "0/19/0/0/1/0/0/0/0/0/0/0/0/1/0"
+    },
+    {
+     "text": "Eligibility",
+     "path": "0/19/0/0/1/0/0/0/0/0/0/0/1/1/0/0/0/0",
+     "hasNavEntry": true,
+     "hitboxPath": "0/19/0/0/1/0/0/0/0/0/0/0/1/1/0"
+    },
+    {
+     "text": "Interaction",
+     "path": "0/19/0/0/1/0/0/0/0/0/0/0/2/1/0/0/0/0/0",
+     "hasNavEntry": false,
+     "hitboxPath": "0/19/0/0/1/0/0/0/0/0/0/0/2/1/0"
+    }
+   ],
+   "picked": "Eligibility",
+   "steps": [
+    "f35410 +0ms request: tab 'PlayerReport/Personal' handler SIDropdown, text Eligibility",
+    "f35410 +2ms tab element found: type SIDropdown path P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1/0",
+    "f35410 +3ms opener: SelectionField inside the tab",
+    "f35410 +3ms open panels before: GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark",
+    "f35410 +7ms open the list: handler=NavigatableVisualElement.Submit on 'SecondaryTabDropdownButton' result=True",
+    "f35411 +16ms wait for the list, frame 1: floating-element-root exists=true visibleChildren=1 texts=[Overview | Eligibility | Interaction]",
+    "f35411 +25ms NavEntry scan: count=2 texts=[Overview | Eligibility]",
+    "f35411 +25ms list-only request or match: wanted text 'Eligibility'",
+    "f35411 +25ms match count: 1",
+    "f35411 +28ms dropdown while open: m_choices.Count=3 ChoicesCount=3 SelectedIndex=-1 IsOpen=True SelectedValue='SI.Core.ReferenceTypedValue, '",
+    "f35411 +29ms m_choices[0]: value='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference' GetChoiceSelectionValue='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference'",
+    "f35411 +30ms m_choices[1]: value='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference' GetChoiceSelectionValue='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference'",
+    "f35411 +30ms m_choices[2]: value='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference' GetChoiceSelectionValue='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference'",
+    "f35411 +30ms matched entry 'Eligibility' is row 1 of 3 list rows",
+    "f35411 +31ms selection attempt 1 TrySelectChoiceByValue with m_choices[1]: returned False",
+    "f35442 +534ms selection attempt 1 TrySelectChoiceByValue: no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex -1 -> -1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+    "f35442 +535ms selection attempt 2 SelectedIndex setter with m_choices[1]: set",
+    "f35473 +1047ms selection attempt 2 SelectedIndex setter: no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex -1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+    "f35473 +1048ms selection attempt 3 TrySetSelectedValue with m_choices[1]: called",
+    "f35503 +1551ms selection attempt 3 TrySetSelectedValue: no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex 1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+    "f35503 +1557ms selection attempt 4 TriggerSelectionEvent(index) with m_choices[1]: called on the main thread=True",
+    "f35534 +2068ms selection attempt 4 TriggerSelectionEvent(index): no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex 1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+    "f35565 +2586ms list closed by the pick itself (floating texts now: 0)",
+    "f35654 +4070ms open panels after: GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark",
+    "f35654 +4071ms pick result: none worked (tab text '' -> '')"
+   ],
+   "pickResult": "none worked",
+   "pickMethod": null,
+   "attempts": [
+    {
+     "method": "TrySelectChoiceByValue",
+     "result": "returned False",
+     "changed": false,
+     "what": "open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex -1 -> -1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> ''"
+    },
+    {
+     "method": "SelectedIndex setter",
+     "result": "set",
+     "changed": false,
+     "what": "open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex -1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> ''"
+    },
+    {
+     "method": "TrySetSelectedValue",
+     "result": "called",
+     "changed": false,
+     "what": "open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex 1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> ''"
+    },
+    {
+     "method": "TriggerSelectionEvent(index)",
+     "result": "called on the main thread=True",
+     "changed": false,
+     "what": "open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex 1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> ''"
+    }
+   ],
+   "panelsBefore": [
+    "GameVersion",
+    "GameWorldBackground",
+    "OverviewTitleBar",
+    "PlayerReport",
+    "SquadScreen",
+    "Watermark"
+   ],
+   "panelsAfter": [
+    "GameVersion",
+    "GameWorldBackground",
+    "OverviewTitleBar",
+    "PlayerReport",
+    "SquadScreen",
+    "Watermark"
+   ],
+   "panelsOpened": [],
+   "panelsClosed": [],
+   "ms": 4072.23
+  },
+  "seconds": 4.1,
+  "steps": [
+   "f35410 +0ms request: tab 'PlayerReport/Personal' handler SIDropdown, text Eligibility",
+   "f35410 +2ms tab element found: type SIDropdown path P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1/0",
+   "f35410 +3ms opener: SelectionField inside the tab",
+   "f35410 +3ms open panels before: GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark",
+   "f35410 +7ms open the list: handler=NavigatableVisualElement.Submit on 'SecondaryTabDropdownButton' result=True",
+   "f35411 +16ms wait for the list, frame 1: floating-element-root exists=true visibleChildren=1 texts=[Overview | Eligibility | Interaction]",
+   "f35411 +25ms NavEntry scan: count=2 texts=[Overview | Eligibility]",
+   "f35411 +25ms list-only request or match: wanted text 'Eligibility'",
+   "f35411 +25ms match count: 1",
+   "f35411 +28ms dropdown while open: m_choices.Count=3 ChoicesCount=3 SelectedIndex=-1 IsOpen=True SelectedValue='SI.Core.ReferenceTypedValue, '",
+   "f35411 +29ms m_choices[0]: value='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference' GetChoiceSelectionValue='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference'",
+   "f35411 +30ms m_choices[1]: value='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference' GetChoiceSelectionValue='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference'",
+   "f35411 +30ms m_choices[2]: value='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference' GetChoiceSelectionValue='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference'",
+   "f35411 +30ms matched entry 'Eligibility' is row 1 of 3 list rows",
+   "f35411 +31ms selection attempt 1 TrySelectChoiceByValue with m_choices[1]: returned False",
+   "f35442 +534ms selection attempt 1 TrySelectChoiceByValue: no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex -1 -> -1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+   "f35442 +535ms selection attempt 2 SelectedIndex setter with m_choices[1]: set",
+   "f35473 +1047ms selection attempt 2 SelectedIndex setter: no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex -1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+   "f35473 +1048ms selection attempt 3 TrySetSelectedValue with m_choices[1]: called",
+   "f35503 +1551ms selection attempt 3 TrySetSelectedValue: no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex 1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+   "f35503 +1557ms selection attempt 4 TriggerSelectionEvent(index) with m_choices[1]: called on the main thread=True",
+   "f35534 +2068ms selection attempt 4 TriggerSelectionEvent(index): no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex 1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+   "f35565 +2586ms list closed by the pick itself (floating texts now: 0)",
+   "f35654 +4070ms open panels after: GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark",
+   "f35654 +4071ms pick result: none worked (tab text '' -> '')"
+  ]
+ },
+ "panels_after_settle": [
+  "GameVersion",
+  "GameWorldBackground",
+  "OverviewTitleBar",
+  "PlayerReport",
+  "SquadScreen",
+  "Watermark"
+ ],
+ "capture": {
+  "label": "q6 pick Eligibility",
+  "screenshot": {
+   "file": "the Crimson workspace\\workspace\\notes\\ui-dumps\\screens\\l3-q6-pick-Eligibility.png",
+   "state": "pending (written at the end of this frame)",
+   "ms": 1.3
+  },
+  "trees": {
+   "SquadScreen": {
+    "nodes": 8213,
+    "partial": false,
+    "grid": true
+   },
+   "PlayerReport": {
+    "nodes": 3571,
+    "partial": false,
+    "grid": true
+   }
+  }
+ },
+ "quit": {
+  "clean": true,
+  "seconds": 5.9,
+  "leftover": [],
+  "stage": "main path: FM.UI.GlobalGameModule.ForceQuitGame(0)",
+  "restored_after": null,
+  "dialogs": [],
+  "raw_reply": {
+   "steps": [
+    "f35789 +0ms quit request accepted: main path ForceQuitGame(0), Application.Quit and the kill guard as fallbacks, fireFrame 35791"
+   ],
+   "scheduled": true,
+   "via": "force-quit",
+   "api": "main path: FM.UI.GlobalGameModule.ForceQuitGame(0)",
+   "stage": "force-quit",
+   "fallbacks": [
+    "Application.Quit()",
+    "kill+restore+hashes"
+   ],
+   "dialogs": [],
+   "frame": 35789,
+   "fireFrame": 35791,
+   "killPolicy": "ForceQuitGame(0) is the quit path. If fm.exe is still alive 15 s after it, the CALLER ends the process and then restores the Dortmund save from %USERPROFILE%\\Documents\\FMSKINSTUDIO\\scanner\\saves-clean. An Offline pipe reply never counts as a quit; only an exited process does.",
+   "note": "the reply is written before the quit runs; only an exited process counts as a quit",
+   "ms": 1.43
+  },
+  "steps": [
+   "f35789 +0ms quit request accepted: main path ForceQuitGame(0), Application.Quit and the kill guard as fallbacks, fireFrame 35791"
+  ]
+ },
+ "bepinex_step_lines": [
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35286 +0ms request: tab 'PlayerReport/Personal' handler SIDropdown, text (none: list only)",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35286 +7ms tab element found: type SIDropdown path P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1/0",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35286 +8ms opener: SelectionField inside the tab",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35286 +8ms open panels before: GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35286 +14ms open the list: handler=NavigatableVisualElement.Submit on 'SecondaryTabDropdownButton' result=True",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35287 +24ms wait for the list, frame 1: floating-element-root exists=true visibleChildren=1 texts=[Overview | Eligibility | Interaction]",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35287 +34ms NavEntry scan: count=2 texts=[Overview | Eligibility]",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35287 +41ms list-only: closed the list again (handler=NavigatableVisualElement.Submit on 'SecondaryTabDropdownButton'); 3 rows read as plain data",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35410 +0ms request: tab 'PlayerReport/Personal' handler SIDropdown, text Eligibility",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35410 +2ms tab element found: type SIDropdown path P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1/0",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35410 +3ms opener: SelectionField inside the tab",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35410 +3ms open panels before: GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35410 +7ms open the list: handler=NavigatableVisualElement.Submit on 'SecondaryTabDropdownButton' result=True",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35411 +16ms wait for the list, frame 1: floating-element-root exists=true visibleChildren=1 texts=[Overview | Eligibility | Interaction]",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35411 +25ms NavEntry scan: count=2 texts=[Overview | Eligibility]",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35411 +25ms list-only request or match: wanted text 'Eligibility'",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35411 +25ms match count: 1",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35411 +28ms dropdown while open: m_choices.Count=3 ChoicesCount=3 SelectedIndex=-1 IsOpen=True SelectedValue='SI.Core.ReferenceTypedValue, '",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35411 +29ms m_choices[0]: value='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference' GetChoiceSelectionValue='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference'",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35411 +30ms m_choices[1]: value='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference' GetChoiceSelectionValue='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference'",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35411 +30ms m_choices[2]: value='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference' GetChoiceSelectionValue='SI.Core.ReferenceTypedValue, SI.Bindable.DynamicReference'",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35411 +30ms matched entry 'Eligibility' is row 1 of 3 list rows",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35411 +31ms selection attempt 1 TrySelectChoiceByValue with m_choices[1]: returned False",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35442 +534ms selection attempt 1 TrySelectChoiceByValue: no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex -1 -> -1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35442 +535ms selection attempt 2 SelectedIndex setter with m_choices[1]: set",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35473 +1047ms selection attempt 2 SelectedIndex setter: no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex -1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35473 +1048ms selection attempt 3 TrySetSelectedValue with m_choices[1]: called",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35503 +1551ms selection attempt 3 TrySetSelectedValue: no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex 1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35503 +1557ms selection attempt 4 TriggerSelectionEvent(index) with m_choices[1]: called on the main thread=True",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35534 +2068ms selection attempt 4 TriggerSelectionEvent(index): no change (open panels [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark] -> [GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark]; SelectedIndex 1 -> 1 (not counted); SelectedValue 'SI.Core.ReferenceTypedValue, ' -> 'SI.Core.ReferenceTypedValue, '; tab text '' -> '')",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35565 +2586ms list closed by the pick itself (floating texts now: 0)",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35654 +4070ms open panels after: GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f35654 +4071ms pick result: none worked (tab text '' -> '')",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step quit f35789 +0ms quit request accepted: main path ForceQuitGame(0), Application.Quit and the kill guard as fallbacks, fireFrame 35791",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step quit f35791 +33ms main path: ForceQuitGame(0), GlobalGameModule reachable=True",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step quit f35791 +33ms calling ForceQuitGame(0)"
+ ],
+ "actions_log_tail_quit": [
+  "2026-11-21T12:23:41.021+01:00 | quit | path=- | expect=- | quit guard family-kill after ForceQuitGame/Application.Quit did not exit",
+  "2026-11-21T12:23:41.029+01:00 | quit | path=- | expect=- | quit guard kill pid 38456"
+ ]
+}

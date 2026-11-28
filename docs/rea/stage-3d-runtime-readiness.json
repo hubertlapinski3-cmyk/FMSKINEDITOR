@@ -1,0 +1,95 @@
+{
+  "stage": "3D",
+  "date": "2026-11-18",
+  "readiness_status": "READY FOR OWNER DECISION (conditional)",
+  "condition": "owner must accept the unresolved BuildVerifier/manifest.dat risk, or authorise a targeted decompiler look first",
+  "confirmation": {"installed_game_files_modified": false, "archived_files_modified": false, "cache_files_modified": false, "catalog_hash_modified": false,
+                   "game_launched": false, "anything_installed": false, "studio_code_tests_formats_modified": false},
+  "inspected_paths": {
+    "cache_dir": "%USERPROFILE%\\AppData\\LocalLow\\Sports Interactive\\Football Manager 27\\com.unity.addressables",
+    "caching_dir": "%USERPROFILE%\\AppData\\LocalLow\\Sports Interactive\\Football Manager 27\\Caching\\SILiveCatalogCache (empty)",
+    "player_logs": ["Player.log (2026-11-18 08:50)", "Player-prev.log", "Player-blackscreen-20261116.log"],
+    "game_aa": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\fm_Data\\StreamingAssets\\aa",
+    "manifest": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\fm_Data\\manifest.dat",
+    "addressables_source": "Documents\\FMSKINSTUDIO\\reference-tools\\addressables-2.7.0-dl\\x\\package (stock 2.7.0, read only)",
+    "metadata_export": "docs/rea/evidence/fm27-set-c-il2cpp-20261117.json"
+  },
+  "file_identities": {
+    "cache_bin": {"name": "-1323679235.bin", "size": 5630722, "modified": "2026-11-17 19:58", "sha256": "e2c32fc2bc6772d3cbffd0a0faa26bb205f924d6daf64ba3354aa27b9d8e83ed"},
+    "cache_hash": {"name": "-1323679235.hash", "size": 32, "content": "fdeba3c2d744e741c63ff5abe087d259", "modified": "2026-11-17 19:58", "sha256": "e94edee02d559fd1e385910109a9dab0f36ea97608a06bd7ec292d0f8634a026"},
+    "manifest_dat": {"size": 31200, "modified": "2026-11-17 19:46", "sha256": "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab"},
+    "live_catalog_bin": {"size": 3315302, "sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d", "equals_archived_set_c": true},
+    "live_ui_tileslayouts": {"size": 933527, "sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6", "equals_archived_set_c": true},
+    "game_assembly_dll": {"sha256": "3f4a26c4869d6429d2e73c276adc64bdfaf6f3c86ce44fe0de93d14683a5d7e9"}
+  },
+  "cache_findings": {
+    "cached_catalog_exists": true,
+    "is_set_c_catalog": false,
+    "format": "Addressables binary catalog, magic 42 89 e3 0d, version 2",
+    "decoded_bundle_records": 227,
+    "internal_id_prefixes": {"{E3C4B39D6D5013477C98CD58236FED45}": 226, "{ResourcesSubsystem.CatalogURL}": 1},
+    "records_with_crc_zero": 0,
+    "bundle_files_shared_with_local_catalog": 0,
+    "ui_or_tileslayouts_strings": 0,
+    "interpretation": "cache of FM's SI Live (remote) content catalog; written 12 minutes after the 27.1 update; unrelated to ui-tileslayouts_assets_all by file names",
+    "not_established": "key-level overlap with the local catalog was not checked; activity of the cache was not demonstrated",
+    "fm_code": ["SI.Live.RemoteCatalogHandler (CheckRemoteCatalog, OnRemoteCatalogHashDownloaded, DoesCurrentCatalogVersionExistAndMatch, TryGetCurrentCatalogHash, ProcessRemoteHash, PromoteStagedCatalog, ClearCatalogCache)", "SI.Live.DownloadRequest"]
+  },
+  "embedded_implementation_findings": {
+    "package_path_in_logs": "apps/game/FM Unity/Packages/com.unity.addressables",
+    "version_recorded": "2.7.0 (settings.json m_AddressablesVersion)",
+    "stack_frames_compared": 13,
+    "frames_matching_stock_call_sites": 12,
+    "differing_file": "AddressablesImpl.cs (frame at line 591 for LoadAssetAsync(IResourceLocation); stock has it at 561-566)",
+    "asset_bundle_provider_line_compared": false,
+    "native_code_inspected": false,
+    "limitation": "no native decompilation provider/symbol resolution; decompiler last-resort policy requires approval",
+    "crc_passed_to_loader_in_fm": "not confirmed (stock: yes, AssetBundleProvider.cs 647/651)",
+    "catalog_hash_read_by_fm": "unresolved; FM has custom catalog management; empty catalog-location dependencies are not proof of non-use"
+  },
+  "crc_and_size_findings": {
+    "test_bundle": {"original": {"sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6", "size": 933527, "crc32": "3949995c"},
+                    "modified": {"sha256": "ec4876b29de9f1a6b33ef19f5901c3d07a6552687233e557c286b80559478b31", "size": 941549, "crc32": "71f3eb63"},
+                    "patched_catalog_copy_sha256": "5648d8f965c2501ac9c90e5924bd794abc237cc9f597b9525644ba0e51adcd83"},
+    "stock_size_use": "BundleSize used only by ComputeSize for download size and web download; returns 0 for non-remote paths; not used on the local load path",
+    "fm_size_use": "FM only size comparison found: SI.Live.DownloadRequest.Download (sizeMismatch) for remote live content; use for aa bundles not established",
+    "size_field_unchanged_in_patched_catalog": true
+  },
+  "catalog_validation_findings": {
+    "build_verifier": {
+      "types": ["SI.UnityBuildVerification.BuildVerifier", "BuildVerifierPaths", "BuildVerifierUtilities", "BuildIntegrity"],
+      "string_literals": ["manifest.dat", "--verify_build", "build.integrity.state", "modified", "verified", "Modified:\\n", "https://clyde.sgaas.net/reverify"],
+      "manifest_dat_matches": {"files_under_aa_recursive": 590, "whole_file_crc32_present_in_manifest": 589, "missing": ["build-report.json (Studio leftover, not a game file)"],
+                               "includes": ["catalog.bin", "catalog.hash", "settings.json", "all bundles", "GameAssembly.dll"], "encoding": "zlib crc32, little-endian, 25-byte entries (layout not decoded)",
+                               "random_false_positive_test": "0 hits in 200000 random 4-byte values"},
+      "consequence_of_mismatch": "unknown",
+      "mild_hypothesis": "telemetry/crash attribute build.integrity.state",
+      "strict_hypothesis": "OnFailure / s_blockingPaths / --verify_build could block or flag features"
+    },
+    "catalog_hash": "derivation unknown; not claimed unused; BuildVerifier manifest covers its CRC",
+    "catalog_wide_checksum_or_signature_found": false,
+    "steam": "verification/update would restore stock files; not run"
+  },
+  "proposed_test": {
+    "executed": false,
+    "scope": "ui-tileslayouts_assets_all.bundle + catalog.bin only",
+    "files_replaced": [
+      {"file": "aa\\StandaloneWindows64\\ui-tileslayouts_assets_all.bundle", "original_sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6", "replacement_sha256": "ec4876b29de9f1a6b33ef19f5901c3d07a6552687233e557c286b80559478b31"},
+      {"file": "aa\\catalog.bin", "original_sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d", "replacement_sha256": "5648d8f965c2501ac9c90e5924bd794abc237cc9f597b9525644ba0e51adcd83"}],
+    "not_touched": ["catalog.hash", "settings.json", "manifest.dat", "LocalLow cache", "all other bundles"],
+    "success_evidence": "Training tile top moves y 4 -> 5 at the Standard breakpoint (overlaps Atmosphere at y 6) versus a pre-install baseline of screenshot and inspector rectangles; no new load errors",
+    "inconclusive_case": "no geometry change and no errors (active composition may not be SquadComposition-Standard)",
+    "outcome_discriminators": ["CRC rejection", "catalog rejection", "other bundle-loading failure", "integrity effect", "success", "inconclusive"],
+    "abort_conditions": ["any hash mismatch", "start failure or hang", "catalog rejection", "CRC or load errors", "integrity dialog or disabled feature", "cache or manifest.dat changed", "unlisted behaviour", "owner request"],
+    "confounders": ["BepInEx and plugins active in game folder", "Steam updates/verification"]
+  },
+  "unresolved_blockers": [
+    "BuildVerifier consequence for modified aa files",
+    "FM AssetBundleProvider/catalog loader not compared to stock; AddressablesImpl.cs known to differ",
+    "FM use of the local catalog.hash",
+    "key-level overlap between live catalog cache and the test record",
+    "active composition breakpoint on the owner's screen"
+  ],
+  "evidence_references": ["docs/rea/evidence/stage-3d/cache.py", "docs/rea/evidence/stage-3d/frames.py", "docs/rea/evidence/stage-3d/meta.py", "docs/rea/evidence/stage-3d/manifest.py",
+                          "docs/rea/STAGE-3B-CATALOG-ANALYSIS.md", "docs/rea/STAGE-3C-OFFLINE-CATALOG-PATCH.md"]
+}

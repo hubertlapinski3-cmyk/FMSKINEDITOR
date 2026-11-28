@@ -1,0 +1,186 @@
+[
+ {
+  "panel": "ClubProfileCard",
+  "status": "found",
+  "composition": "ClubProfileCardGridComposition-Large",
+  "rect": [
+   15.6,
+   85.9,
+   2468.8,
+   1319.3
+  ],
+  "hosts": 1,
+  "visits": [
+   "v03"
+  ],
+  "prediction": {
+   "grid": [
+    30,
+    16
+   ],
+   "hosts": {
+    "ClubProfileBlock": [
+     27.6,
+     97.9,
+     2444,
+     1296
+    ]
+   }
+  }
+ },
+ {
+  "panel": "PlayerSearchReport",
+  "status": "not in the dump",
+  "composition": "PlayerSearchReportGridCompositionBottomBarLarge",
+  "rect": [
+   15.6,
+   85.9,
+   2468.8,
+   1319.3
+  ],
+  "hosts": 9,
+  "visits": [
+   "v01"
+  ],
+  "prediction": {
+   "grid": [
+    30,
+    16
+   ],
+   "hosts": {
+    "RecruitmentBudgets": [
+     1011.6,
+     97.9,
+     312,
+     148
+    ],
+    "TransferWindow": [
+     27.6,
+     97.9,
+     148,
+     148
+    ],
+    "ScoutingRange": [
+     191.6,
+     97.9,
+     148,
+     148
+    ],
+    "PlayerRecommendations": [
+     355.6,
+     97.9,
+     312,
+     148
+    ],
+    "Shortlist": [
+     683.6,
+     97.9,
+     312,
+     148
+    ],
+    "RecruitmentFocuses": [
+     1339.6,
+     97.9,
+     312,
+     148
+    ]
+   }
+  }
+ },
+ {
+  "panel": "PortalScreen",
+  "status": "found",
+  "composition": "Portal-Large",
+  "rect": [
+   15.6,
+   85.9,
+   2468.8,
+   1319.3
+  ],
+  "hosts": 10,
+  "visits": [
+   "v01",
+   "v02",
+   "v03"
+  ],
+  "prediction": {
+   "grid": [
+    30,
+    16
+   ],
+   "hosts": {
+    "Messages": [
+     27.6,
+     97.9,
+     476,
+     1296
+    ],
+    "PortalAdaptiveContent": [
+     519.6,
+     97.9,
+     1624,
+     1296
+    ],
+    "ClubTeamReport": [
+     2159.6,
+     97.9,
+     312,
+     148
+    ],
+    "DataHub": [
+     2159.6,
+     261.9,
+     312,
+     148
+    ],
+    "TransferBudget": [
+     2159.6,
+     425.9,
+     312,
+     148
+    ],
+    "WageBudget": [
+     2159.6,
+     589.9,
+     312,
+     148
+    ],
+    "Training": [
+     2159.6,
+     753.9,
+     312,
+     148
+    ]
+   }
+  }
+ },
+ {
+  "panel": "TacticalEffectivenessCard",
+  "status": "found",
+  "composition": "TacticalEffectivenessGridComposition-Large",
+  "rect": [
+   15.6,
+   85.9,
+   2468.8,
+   1319.3
+  ],
+  "hosts": 1,
+  "visits": [
+   "v02"
+  ],
+  "prediction": {
+   "grid": [
+    30,
+    16
+   ],
+   "hosts": {
+    "TacticalEffectiveness": [
+     27.6,
+     97.9,
+     2444,
+     1296
+    ]
+   }
+  }
+ }
+]

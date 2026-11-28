@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "FM Skin Studio",
-  "version": "1.5.1",
+  "version": "1.6.0-rc.3",
   "identifier": "app.fmskinstudio.desktop",
   "build": {
     "beforeDevCommand": "npm run dev",
@@ -15,7 +15,12 @@
       "csp": "default-src 'self'; connect-src 'self' http://127.0.0.1:* ipc: http://ipc.localhost; img-src 'self' data: blob: http://127.0.0.1:*; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'self' 'unsafe-eval' blob:; worker-src 'self' blob:"
     }
   },
-  "bundle": { "active": false, "targets": "all", "icon": ["icons/icon.ico", "icons/icon.png"] },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "resources": { "../../build-sidecar/fm-skin-engine/": "fm-skin-engine/" },
+    "icon": ["icons/icon.ico", "icons/icon.png"]
+  },
   "plugins": {
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDk1NTNEODhEOTk4NTlEMEQKUldRTm5ZV1pqZGhUbGVSSTBEdFhkZ0NTbGc1bHh2aER1c2hVY1dHOTFTL012Q2NOSGNIemRaNEsK",

@@ -8,7 +8,7 @@ from unittest import mock
 from skin_editor import bundles, layout_dump, layout_export, placement, plan, project, projfmt, tables, tiles, config
 
 GAME = gamebuild.aa()                                         # the configured game folder (tests/gamebuild.py), not a typed path
-INDEX = Path(r"__absent_fixture_path__")
+INDEX = Path(r"%USERPROFILE%\Downloads\FM27_LayoutMCP\index\layout-vanilla.sqlite")
 needs_game = lambda o: gamebuild.requires_build(unittest.skipUnless((GAME / tiles.TILE_BUNDLES[1]).is_file() and (GAME / tables.VIEWS_BUNDLE).is_file(), "needs the game's bundles")(o))
 needs_index = lambda o: gamebuild.requires_build(unittest.skipUnless(INDEX.is_file() and (GAME / layout_export.PANEL_BUNDLE).is_file(), "needs the FM27_LayoutMCP index and the game")(o))
 TB = tiles.TILE_BUNDLES[1]

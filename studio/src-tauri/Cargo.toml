@@ -1,6 +1,6 @@
 [package]
 name = "fm-skin-studio"
-version = "1.5.1"
+version = "1.6.0-rc.3"
 description = "FM Skin Studio: desktop shell for the FM27 skin engine"
 edition = "2021"
 

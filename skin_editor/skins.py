@@ -62,13 +62,14 @@ def load_uss_skin(folder, index):
     folder = Path(folder)
     manifest = json.loads((folder / "skin.json").read_text(encoding="utf-8-sig"))
     sheets = manifest.get("Sheets") or sorted(p.name for p in folder.glob("*.uss"))
+    from . import ussdiag
+    ordered, missing_imports = ussdiag.resolve_skin(folder, manifest_sheets=sheets)
     tokens, rules, per_sheet, urls, props, techniques = {}, [], [], {}, {}, {}
-    for name in sheets:
+    for m in missing_imports:
+        per_sheet.append({"sheet": m["path"], "missing": True})
+    for name, text in ordered:
         f = folder / name
-        if not f.is_file():
-            per_sheet.append({"sheet": name, "missing": True})
-            continue
-        parsed = parse_uss(f.read_text(encoding="utf-8-sig", errors="replace"))
+        parsed = parse_uss(text)
         nroot = nrules = 0
         for sel, decls in parsed:
             if sel == ":root":

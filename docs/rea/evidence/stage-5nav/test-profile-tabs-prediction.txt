@@ -1,0 +1,16 @@
+L2 predictions (committed BEFORE any launch, 2026-11-20). No launch was performed for this file.
+
+Profile tabs, 2560x1440 Small, after opening Waldemar Anton's PlayerReport:
+
+| tab | panel | composition | grid / hosts |
+|---|---|---|---|
+| Overview | PlayerReport | PlayerReportOverviewComposition-Large | 30x13; hosts: PlayerAttributesBlock 28.3,286.1,2443.4,803.7 (0,0); col0 row10 28.3,1105.5,311.5,230.5; FItness 356.4,1105.5 (4,10); PlayerForm 683.6,1105.5 (8,10); PlayerTrainingOverview 1011.7,1105.5 (12,10); PlayerSeasonStats 1339.8,1105.5 (16,10); CareerStats 1996.1,1105.5 (24,10) |
+| Personal | PlayerReportPersonal | PlayerReportPersonalCompositionSet / PlayerReportPersonal-Large | unknown (no measured content rect for this panel) |
+| Contract | unknown | unknown | unknown |
+| Transfer | unknown | unknown | unknown |
+| Development | PlayerReportDevelopmentProgressReportCard | PlayerReportDevelopmentProgressReportCardGridCompositionSet / -Large | unknown |
+| Performance | PlayerReportPerformance | PlayerReportPerformanceCompositionSet / PlayerReportPerformance-Large | unknown |
+| Career | unknown | unknown | unknown |
+| Comparison | unknown | unknown | unknown |
+
+The dropdown option lists were not captured (L1b); the runtime values will be read before selecting.

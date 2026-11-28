@@ -1,6 +1,15 @@
-# FM Skin Studio 1.5 User Guide
+# FM Skin Studio 1.5.1 User Guide
 
 FM Skin Studio lets you customise colours, pictures, injected stylesheets, and screen layouts for Football Manager 27 without hand-editing raw game files.
+
+---
+
+## Sizes and breakpoints
+
+- **Information Display size** (`Small`, `Medium`, `Large`) is the game setting in FM27.
+- **Layout breakpoint** (`Small`, `Standard`, `Large`) is the composition file suffix (`-Small`, `-Standard`, `-Large`) that Football Manager selects for a screen.
+- At **2560x1440 fullscreen**, all three Information Display sizes select the **Large** layout breakpoint, with grids of **30x16** (Small), **25x13** (Medium), and **20x11** (Large).
+- Other resolutions use the windowed and estimated points, and Studio labels them as estimates.
 
 ---
 
@@ -22,15 +31,15 @@ Open **Game Layouts** from the left rail (`GL`) in Advanced mode to browse the g
 
 Every Game Layout tab offers two views of a screen:
 
-- **EDIT (file space)**: shows the design grid and optional slot strips (`m_right`, `m_bottom`) as stored in the composition layout file. Drag tiles to move them, resize tiles within their allowed limits, add/remove/reorder slot tiles, or swap a tile with another allowed tile.
+- **EDIT (file space)**: shows the design grid and optional slot strips (`m_right`, `m_bottom`) as stored in the composition layout file. Drag tiles to move them, resize tiles within their allowed limits, swap a tile with another allowed tile, or (when `experimental: slot edits` is enabled — off by default) add/remove/reorder slot tiles.
 - **RUNTIME (game result)**: computes how Football Manager's grid reflow lays out the tiles at the active viewport resolution and displays slot offsets and resolved tile rectangles before you apply anything.
 
 ### Screen Index, Favourites, and Breakpoints
 
 - **Screen Index & Search**: browse screens grouped by area or filter by composition name.
 - **Favourites**: star compositions you work on often so they stay pinned at the top of the Game Layouts list.
-- **Viewport Profiles**: switch between the **Fullscreen** profile (for example `2560x1440 fullscreen, Small, Larger`) and **Windowed** profiles to preview how Football Manager chooses the `Small`, `Standard`, or `Large` breakpoint and lays out optional slots.
-- **Also apply to Standard & Small**: when editing a `-Large` composition, tick **Apply to Standard & Small** if you want compatible moves/resizes mirrored to the `-Standard` and `-Small` compositions when you click **Apply**. Tiles that cannot fit safely in a smaller breakpoint are skipped and reported.
+- **Viewport Profiles**: switch between the **Fullscreen** profile (for example `2560x1440 fullscreen, Small, Larger`) and **Windowed** profiles to preview how Football Manager chooses the `Small`, `Standard`, or `Large` layout breakpoint and lays out optional slots.
+- **Also apply to Standard & Small**: when editing a `-Large` layout breakpoint composition, tick **Apply to Standard & Small** if you want compatible moves/resizes mirrored to the `-Standard` and `-Small` compositions when you click **Apply**. Tiles that cannot fit safely in a smaller layout breakpoint are skipped and reported.
 
 ### Confidence Labels
 
@@ -92,9 +101,9 @@ Features that are optional or not yet fully confirmed in-game ship **off by defa
 
 - `experimental: layout edits via bundles` — routes composition layout edits into `ui-tileslayouts_assets_all.bundle` instead of custom layout files (note: bundle layout edits move every composition in that bundle and are ignored on screens customised inside the game).
 - `experimental: tile sizes` — allows staging new `TileDescription` size entries for bundle builds.
-- `experimental: slot edits` — enables adding, removing, and reordering optional `m_bottom` slot tiles in Game Layouts (rolled back before an in-game check in v1.5).
+- `experimental: slot edits` — off by default; slot edits are still being confirmed in the game.
 
-To enable either setting: open your project in Advanced mode, open the **BUILD** tab in the bottom panel, and tick the checkbox next to the experimental option. Clear the warning carefully and test after building and installing.
+To enable any of these settings: open your project in Advanced mode, open the **BUILD** tab in the bottom panel, and tick the checkbox next to the experimental option. Clear the warning carefully and test after building and installing.
 
 ---
 
@@ -104,3 +113,15 @@ When using **Inspect skin** or importing classes, variables, images, or themes f
 
 - Imported or inspected third-party skin content is for your **personal use only** unless the original author explicitly allows sharing or redistribution.
 - When you share your own skin created in Studio (**Share and undo > Save as .zip**), only share assets and styles you created or have permission to distribute.
+
+---
+
+## Game view
+
+**Game view** (**GV** in the sidebar) lets you browse FM27 screens like the game itself, using the game's top navigation bar, dropdowns, subtabs, and **Match** section:
+
+- **Captures folder (optional):** empty by default. If you point **Captures** at a folder of your own game screenshots — flat (`all1-M1-…-<Panel>.png`) or in per-entry subfolders (`M1\<Panel>.png`), both are indexed recursively — Game view cuts each tile out at its measured (or computed fallback) rectangle and tells you how many captures it found; otherwise - and for any user without captures - it shows a **Schematic** view of each tile's stock structure in stock colours (*"Schematic. The game fills in the content."*), while the grid and edit mode still work. A single toggle switches all tiles between cut-outs and Schematic. Unlinked screens show a **Not captured yet** page with the reason.
+- **More screens & Match gaps:** **More screens** groups captured card/sub-screens by area so every captured screen is reachable, and **Match** marks which in-match screens are captured vs not captured. Your last screen and Information Display size are remembered between sessions.
+- **Information Display sizes & resolutions:** switch between **Small** (`30x16`), **Medium** (`25x13`), and **Large** (`20x11`) at **2560x1440 fullscreen** (all selecting the `Large` layout breakpoint), and pick sample contexts (`Player 1/2/3`, `Staff 1/2`, `Bundesliga`, `DFB-Pokal`, `Germany`) on context screens. At resolutions other than `2560x1440` fullscreen, Game view profiles are not measured; use **Game Layouts** or **Playground**, which show windowed and estimated points labelled as estimates.
+- **Edit mode:** clicking **Edit** opens the **Game Layouts** runtime canvas for that composition with the exact same legality checks, overlap block, **Apply**, and **Rollback** (recording the same `layouttx` journal entries) in both cut-out and Schematic modes. Resized cut-outs note that *content reflows in the game*, and bottom/right slot zones follow the experimental slot toggle.
+- **Colours:** click any tile to inspect colour tokens (`approximate preview` tint overlay with **Open in styles editor** handoff).

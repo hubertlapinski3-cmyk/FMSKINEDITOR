@@ -1,0 +1,254 @@
+{
+ "package": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\stage5h-packages\\B-tactics-base-container",
+ "bundle_sha256": {
+  "build1": "0b3be719e2641171ad254479d31ae9fcd016b23797a4501620cacf9d7fdf8de0",
+  "build2": "0b3be719e2641171ad254479d31ae9fcd016b23797a4501620cacf9d7fdf8de0"
+ },
+ "deterministic_bundles": true,
+ "diff": {
+  "object_set_equal": true,
+  "changed_objects": [
+   {
+    "path_id": "-1868520061851585845",
+    "label": "AlwaysAppliedStyleSheet (path id -1868520061851585845)",
+    "kind": "tt",
+    "first_difference": "/m_Rules[2775]/m_Properties[2]/m_Values[len 3 vs 1]"
+   }
+  ]
+ },
+ "rule_count": {
+  "stock": 5620,
+  "built": 5620,
+  "unchanged": true
+ },
+ "declaration_diffs": [
+  {
+   "rule": 2775,
+   "selector": [
+    ".layout-tile-tactics .layout-tile-base-container"
+   ],
+   "stock": [
+    [
+     "border-width",
+     "var(--numbers-border-radius-null)",
+     []
+    ],
+    [
+     "border-color",
+     "var(--tiles-border-default)",
+     []
+    ],
+    [
+     "background-color",
+     "var(--pitch-tile-default-background)",
+     []
+    ]
+   ],
+   "built": [
+    [
+     "border-width",
+     "var(--numbers-border-radius-null)",
+     []
+    ],
+    [
+     "border-color",
+     "var(--tiles-border-default)",
+     []
+    ],
+    [
+     "background-color",
+     "#FF00FF",
+     [
+      [
+       "#FF00FF",
+       1.0
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "render_diff": {
+  "squad_standard_tactics": [
+   {
+    "path": "/0/0/0/0/0/0",
+    "type": "VisualElement",
+    "name": "layout-tile-base-container",
+    "stock": "#03614F",
+    "built": "#FF00FF",
+    "selector": ".layout-tile-tactics .layout-tile-base-container"
+   }
+  ],
+  "per_layout": {
+   "TacticsTile_8x4": 1,
+   "TacticsTeamShapeTile_Phone": 1,
+   "TacticsInPossessionTile_Phone_4x4": 1,
+   "TacticsPhasePitchTile": 0,
+   "TacticsInstructionsOutOfPossessionTile_Phone_4x4": 1,
+   "TacticsTile_4x4": 1,
+   "TacticsInstructionsInPossessionTile_Phone_4x4": 1,
+   "TacticsTile_2x2": 1,
+   "TacticsOutOfPossessionTile_Phone_4x4": 1,
+   "TacticsTile_4x2": 1
+  },
+  "elements": {
+   "TacticsTile_8x4": [
+    {
+     "path": "/0/0/0/0/0",
+     "type": "VisualElement",
+     "name": "layout-tile-base-container",
+     "stock": "#03614F",
+     "built": "#FF00FF",
+     "selector": ".layout-tile-tactics .layout-tile-base-container"
+    }
+   ],
+   "TacticsTeamShapeTile_Phone": [
+    {
+     "path": "/0/0/0",
+     "type": "VisualElement",
+     "name": "layout-tile-base-container",
+     "stock": "#03614F",
+     "built": "#FF00FF",
+     "selector": ".layout-tile-tactics .layout-tile-base-container"
+    }
+   ],
+   "TacticsInPossessionTile_Phone_4x4": [
+    {
+     "path": "/0/0/0",
+     "type": "VisualElement",
+     "name": "layout-tile-base-container",
+     "stock": "#03614F",
+     "built": "#FF00FF",
+     "selector": ".layout-tile-tactics .layout-tile-base-container"
+    }
+   ],
+   "TacticsInstructionsOutOfPossessionTile_Phone_4x4": [
+    {
+     "path": "/0/0/0",
+     "type": "VisualElement",
+     "name": "layout-tile-base-container",
+     "stock": "#03614F",
+     "built": "#FF00FF",
+     "selector": ".layout-tile-tactics .layout-tile-base-container"
+    }
+   ],
+   "TacticsTile_4x4": [
+    {
+     "path": "/0/0/0/0/0/0",
+     "type": "VisualElement",
+     "name": "layout-tile-base-container",
+     "stock": "#03614F",
+     "built": "#FF00FF",
+     "selector": ".layout-tile-tactics .layout-tile-base-container"
+    }
+   ],
+   "TacticsInstructionsInPossessionTile_Phone_4x4": [
+    {
+     "path": "/0/0/0",
+     "type": "VisualElement",
+     "name": "layout-tile-base-container",
+     "stock": "#03614F",
+     "built": "#FF00FF",
+     "selector": ".layout-tile-tactics .layout-tile-base-container"
+    }
+   ],
+   "TacticsTile_2x2": [
+    {
+     "path": "/0/0/0/0/0",
+     "type": "VisualElement",
+     "name": "layout-tile-base-container",
+     "stock": "#03614F",
+     "built": "#FF00FF",
+     "selector": ".layout-tile-tactics .layout-tile-base-container"
+    }
+   ],
+   "TacticsOutOfPossessionTile_Phone_4x4": [
+    {
+     "path": "/0/0/0",
+     "type": "VisualElement",
+     "name": "layout-tile-base-container",
+     "stock": "#03614F",
+     "built": "#FF00FF",
+     "selector": ".layout-tile-tactics .layout-tile-base-container"
+    }
+   ],
+   "TacticsTile_4x2": [
+    {
+     "path": "/0/0/0/0/0",
+     "type": "VisualElement",
+     "name": "layout-tile-base-container",
+     "stock": "#03614F",
+     "built": "#FF00FF",
+     "selector": ".layout-tile-tactics .layout-tile-base-container"
+    }
+   ]
+  }
+ },
+ "scratch_preflight": {
+  "ready": true,
+  "blocked": [],
+  "required_confirmations": [
+   "catalog_crc_mismatch",
+   "manifest_mismatch"
+  ],
+  "warnings": [
+   "catalog_crc_mismatch",
+   "manifest_mismatch"
+  ]
+ },
+ "scratch_apply": {
+  "tx": "20261119T193706Z-36e9177e",
+  "state": "completed",
+  "installed_matches": true
+ },
+ "scratch_rollback": {
+  "state": "rolled_back",
+  "byte_identical": true,
+  "recovery": {
+   "install_id": "85a6d7c93c8a46b4",
+   "transactions": []
+  }
+ },
+ "live_preflight": {
+  "ready": true,
+  "blocked": [],
+  "required_confirmations": [
+   "catalog_crc_mismatch",
+   "manifest_mismatch"
+  ],
+  "warnings": [
+   "catalog_crc_mismatch",
+   "manifest_mismatch"
+  ]
+ },
+ "inventory": {
+  "aa_files": 590,
+  "controls": {
+   "manifest.dat": "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab",
+   "GameAssembly.dll": "3f4a26c4869d6429d2e73c276adc64bdfaf6f3c86ce44fe0de93d14683a5d7e9",
+   "fm.exe": "a8247abcb57f409b4b45daf28234f09aca335a34e93b753004f1d438efb02349"
+  }
+ },
+ "prediction": {
+  "element": "Tactics tile base container on Squad Standard at 1440x900 Large UI",
+  "change": "var(--pitch-tile-default-background) -> #FF00FF",
+  "decisive": "the inspector's resolved background-color of the Tactics base container",
+  "squad_screen": "only that element changes; nothing else on Squad Standard",
+  "other_layouts": {
+   "TacticsTile_8x4": "same element turns #FF00FF",
+   "TacticsTeamShapeTile_Phone": "same element turns #FF00FF",
+   "TacticsInPossessionTile_Phone_4x4": "same element turns #FF00FF",
+   "TacticsInstructionsOutOfPossessionTile_Phone_4x4": "same element turns #FF00FF",
+   "TacticsTile_4x4": "same element turns #FF00FF",
+   "TacticsInstructionsInPossessionTile_Phone_4x4": "same element turns #FF00FF",
+   "TacticsTile_2x2": "same element turns #FF00FF",
+   "TacticsOutOfPossessionTile_Phone_4x4": "same element turns #FF00FF",
+   "TacticsTile_4x2": "same element turns #FF00FF"
+  },
+  "expected_log": "CRC Mismatch for ui-styles_assets_default.bundle",
+  "preflight": [
+   "catalog_crc_mismatch",
+   "manifest_mismatch"
+  ]
+ }
+}

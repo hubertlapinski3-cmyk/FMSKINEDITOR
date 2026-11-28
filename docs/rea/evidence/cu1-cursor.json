@@ -1,0 +1,162 @@
+{
+ "sessions": {
+  "runner_pid": 30252,
+  "runner_session": 1,
+  "explorer_sessions": [
+   "1"
+  ],
+  "console_session": 1
+ },
+ "desktops": {
+  "input_desktop": "Default",
+  "thread_desktop": "Default"
+ },
+ "process_dpi_awareness": 0,
+ "virtual_screen": [
+  0,
+  -476,
+  3640,
+  1920
+ ],
+ "monitors": [
+  {
+   "rect": [
+    0,
+    0,
+    2560,
+    1440
+   ],
+   "primary": true,
+   "dpi": 96,
+   "centre": [
+    1280,
+    720
+   ],
+   "number": 1
+  },
+  {
+   "rect": [
+    2560,
+    -476,
+    3640,
+    1444
+   ],
+   "primary": false,
+   "dpi": 96,
+   "centre": [
+    3100,
+    484
+   ],
+   "number": 2
+  }
+ ],
+ "q13_window": {
+  "note": "the Q13 run record keeps no window rectangle; its screen points are the client points plus the window origin",
+  "q13_screen_points": {
+   "tab label": [
+    266,
+    100
+   ],
+   "row centre": [
+    298,
+    167
+   ],
+   "client of the row centre": [
+    297,
+    136
+   ]
+  },
+  "inferred_window_origin": [
+   1,
+   31
+  ],
+  "inferred_monitor": 1
+ },
+ "start_position": [
+  2778,
+  1348
+ ],
+ "passes": [
+  {
+   "pass": "first pass: SetCursorPos",
+   "moves": [
+    {
+     "monitor": 1,
+     "target": [
+      1280,
+      720
+     ],
+     "read_back_after_move": [
+      1280,
+      720
+     ],
+     "read_back_after_hold": [
+      1280,
+      720
+     ]
+    },
+    {
+     "monitor": 2,
+     "target": [
+      3100,
+      484
+     ],
+     "read_back_after_move": [
+      3100,
+      484
+     ],
+     "read_back_after_hold": [
+      3100,
+      484
+     ]
+    }
+   ]
+  },
+  {
+   "pass": "second pass: SendInput relative moves",
+   "moves": [
+    {
+     "monitor": 1,
+     "target": [
+      1280,
+      720
+     ],
+     "read_back_after_move": [
+      1279,
+      721
+     ],
+     "read_back_after_hold": [
+      1279,
+      721
+     ]
+    },
+    {
+     "monitor": 2,
+     "target": [
+      3100,
+      484
+     ],
+     "read_back_after_move": [
+      3101,
+      484
+     ],
+     "read_back_after_hold": [
+      3101,
+      484
+     ]
+    }
+   ]
+  }
+ ],
+ "restored": {
+  "target": [
+   2778,
+   1348
+  ],
+  "read_back": [
+   2778,
+   1348
+  ]
+ },
+ "owner_answer": "yes it moved on both screens (the answer did not say which pass; first pass SetCursorPos, second pass SendInput relative)"
+}

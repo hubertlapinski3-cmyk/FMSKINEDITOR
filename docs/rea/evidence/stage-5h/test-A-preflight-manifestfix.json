@@ -1,0 +1,14 @@
+{
+ "ready": true,
+ "required_confirmations": [
+  "catalog_crc_mismatch",
+  "manifest_mismatch"
+ ],
+ "warnings": [
+  "catalog_crc_mismatch",
+  "manifest_mismatch"
+ ],
+ "manifest": [
+  "manifest_mismatch"
+ ]
+}

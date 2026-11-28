@@ -1,0 +1,282 @@
+{
+ "plugin": "0.2.36-scan-nav",
+ "client": {
+  "client_w": 2560,
+  "client_h": 1440,
+  "resized": false
+ },
+ "jack_wicked": true,
+ "pick": {
+  "tab": "PlayerReport/Personal",
+  "text": "Eligibility",
+  "panels_before": [
+   "GameWorldBackground",
+   "OverviewTitleBar",
+   "SquadScreen",
+   "PlayerReport",
+   "Watermark",
+   "GameVersion"
+  ],
+  "rows": [
+   [
+    "Overview",
+    true
+   ],
+   [
+    "Eligibility",
+    true
+   ],
+   [
+    "Interaction",
+    false
+   ]
+  ],
+  "row": {
+   "hitboxRect": [
+    252,
+    117.2,
+    76.2,
+    32.2
+   ],
+   "hitboxCenter": [
+    290,
+    133.3
+   ],
+   "clientRect": [
+    258,
+    120,
+    78,
+    33
+   ],
+   "clientCenter": [
+    297,
+    136.5
+   ],
+   "hitboxPath": "0/19/0/0/1/0/0/0/0/0/0/0/1/1/0",
+   "scale": 1.0240000486373901
+  },
+  "click": {
+   "clicked": true,
+   "refused": null,
+   "log": [
+    {
+     "step": "client size and display scaling",
+     "ms": 0,
+     "size": [
+      2560,
+      1440
+     ],
+     "window_dpi": 96,
+     "process_dpi_awareness": 0
+    },
+    {
+     "step": "point",
+     "ms": 0,
+     "ui": [
+      290,
+      133.3
+     ],
+     "scale": 1.0240000486373901,
+     "client": [
+      297,
+      136
+     ]
+    },
+    {
+     "step": "pick-at",
+     "ms": 17,
+     "picked": "0/19/0/0/1/0/0/0/0/0/0/0/1/1/0/0/0/0",
+     "pickScale": 1.024,
+     "chain": [
+      "0/19/0/0/1/0/0/0/0/0/0/0/1/1/0/0/0/0",
+      "0/19/0/0/1/0/0/0/0/0/0/0/1/1/0/0/0",
+      "0/19/0/0/1/0/0/0/0/0/0/0/1/1/0/0",
+      "0/19/0/0/1/0/0/0/0/0/0/0/1/1/0",
+      "0/19/0/0/1/0/0/0/0/0/0/0/1/1",
+      "0/19/0/0/1/0/0/0/0/0/0/0/1",
+      "0/19/0/0/1/0/0/0/0/0/0/0",
+      "0/19/0/0/1/0/0/0/0/0/0",
+      "0/19/0/0/1/0/0/0/0/0",
+      "0/19/0/0/1/0/0/0/0",
+      "0/19/0/0/1/0/0/0",
+      "0/19/0/0/1/0/0"
+     ]
+    },
+    {
+     "step": "cursor moved",
+     "ms": 167,
+     "target": [
+      298,
+      167
+     ],
+     "read_back": [
+      298,
+      167
+     ],
+     "cursor_was": [
+      1813,
+      913
+     ]
+    },
+    {
+     "step": "left press and release sent",
+     "ms": 229
+    },
+    {
+     "step": "cursor restored",
+     "ms": 279,
+     "cursor": [
+      1813,
+      913
+     ]
+    }
+   ],
+   "client": [
+    297,
+    136
+   ],
+   "screen": [
+    298,
+    167
+   ]
+  },
+  "panels_after": [
+   "GameWorldBackground",
+   "OverviewTitleBar",
+   "SquadScreen",
+   "PlayerReport",
+   "Watermark",
+   "GameVersion"
+  ],
+  "result": "no change",
+  "refused": null,
+  "path_log": [
+   {
+    "step": "foreground method 1 SetForegroundWindow",
+    "ms": 100,
+    "ok": false,
+    "took_ms": 100
+   },
+   {
+    "step": "foreground method 2 AttachThreadInput",
+    "ms": 266,
+    "ok": true,
+    "took_ms": 166,
+    "attached_threads": [
+     18752,
+     18884
+    ]
+   },
+   {
+    "step": "client size and display scaling",
+    "ms": 267,
+    "size": [
+     2560,
+     1440
+    ],
+    "window_dpi": 96,
+    "process_dpi_awareness": 0
+   },
+   {
+    "step": "cursor on the tab label",
+    "ms": 310,
+    "ui": [
+     259.2,
+     67.4
+    ],
+    "screen": [
+     266,
+     100
+    ]
+   },
+   {
+    "step": "list check",
+    "ms": 969,
+    "floating_root_in_chain": true,
+    "row_hitbox_in_chain": true
+   }
+  ]
+ },
+ "panels_after_settle": [
+  "GameVersion",
+  "GameWorldBackground",
+  "OverviewTitleBar",
+  "PlayerReport",
+  "SquadScreen",
+  "Watermark"
+ ],
+ "capture": {
+  "label": "q13 Eligibility real click",
+  "screenshot": {
+   "file": "the Crimson workspace\\workspace\\notes\\ui-dumps\\screens\\l3-q13-Eligibility-real-click.png",
+   "state": "pending (written at the end of this frame)",
+   "ms": 0.27
+  },
+  "trees": {
+   "SquadScreen": {
+    "nodes": 8160,
+    "partial": false,
+    "grid": true
+   },
+   "PlayerReport": {
+    "nodes": 3571,
+    "partial": false,
+    "grid": true
+   }
+  }
+ },
+ "subpage_steps": [
+  "f29655 +0ms request: tab 'PlayerReport/Personal' handler SIDropdown, text (none: list only)",
+  "f29655 +6ms tab element found: type SIDropdown path P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1/0",
+  "f29655 +6ms opener: SelectionField inside the tab",
+  "f29655 +7ms open panels before: GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark",
+  "f29655 +12ms open the list: handler=NavigatableVisualElement.Submit on 'SecondaryTabDropdownButton' result=True",
+  "f29656 +23ms wait for the list, frame 1: floating-element-root exists=true visibleChildren=1 texts=[Overview | Eligibility | Interaction]",
+  "f29656 +33ms NavEntry scan: count=2 texts=[Overview | Eligibility]",
+  "f29656 +36ms list-only: 3 rows read as plain data; the list is left open (keepOpen)"
+ ],
+ "quit": {
+  "clean": true,
+  "seconds": 5.4,
+  "leftover": [],
+  "stage": "main path: FM.UI.GlobalGameModule.ForceQuitGame(0)",
+  "restored_after": null,
+  "dialogs": [],
+  "raw_reply": {
+   "steps": [
+    "f29942 +0ms quit request accepted: main path ForceQuitGame(0), Application.Quit and the kill guard as fallbacks, fireFrame 29944"
+   ],
+   "scheduled": true,
+   "via": "force-quit",
+   "api": "main path: FM.UI.GlobalGameModule.ForceQuitGame(0)",
+   "stage": "force-quit",
+   "fallbacks": [
+    "Application.Quit()",
+    "kill+restore+hashes"
+   ],
+   "dialogs": [],
+   "frame": 29942,
+   "fireFrame": 29944,
+   "killPolicy": "ForceQuitGame(0) is the quit path. If fm.exe is still alive 15 s after it, the CALLER ends the process and then restores the Dortmund save from %USERPROFILE%\\Documents\\FMSKINSTUDIO\\scanner\\saves-clean. An Offline pipe reply never counts as a quit; only an exited process does.",
+   "note": "the reply is written before the quit runs; only an exited process counts as a quit",
+   "ms": 0.96
+  },
+  "steps": [
+   "f29942 +0ms quit request accepted: main path ForceQuitGame(0), Application.Quit and the kill guard as fallbacks, fireFrame 29944"
+  ]
+ },
+ "bepinex_step_lines": [
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f29655 +0ms request: tab 'PlayerReport/Personal' handler SIDropdown, text (none: list only)",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f29655 +6ms tab element found: type SIDropdown path P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1/0",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f29655 +6ms opener: SelectionField inside the tab",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f29655 +7ms open panels before: GameVersion,GameWorldBackground,OverviewTitleBar,PlayerReport,SquadScreen,Watermark",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f29655 +12ms open the list: handler=NavigatableVisualElement.Submit on 'SecondaryTabDropdownButton' result=True",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f29656 +23ms wait for the list, frame 1: floating-element-root exists=true visibleChildren=1 texts=[Overview | Eligibility | Interaction]",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f29656 +33ms NavEntry scan: count=2 texts=[Overview | Eligibility]",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step subpage f29656 +36ms list-only: 3 rows read as plain data; the list is left open (keepOpen)"
+ ],
+ "actions_log_tail_quit": [
+  "2026-11-21T12:23:41.021+01:00 | quit | path=- | expect=- | quit guard family-kill after ForceQuitGame/Application.Quit did not exit",
+  "2026-11-21T12:23:41.029+01:00 | quit | path=- | expect=- | quit guard kill pid 38456"
+ ]
+}

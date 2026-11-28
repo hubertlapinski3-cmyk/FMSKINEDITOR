@@ -1,0 +1,1201 @@
+{
+ "elements": {
+  "tactics_base_container": {
+   "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0/0/0/0/0/0/0/0",
+   "levels": [
+    {
+     "path": "P3",
+     "level": null,
+     "label": "PanelRootElement#DefaultLayerSettings",
+     "sheets": []
+    },
+    {
+     "path": "P3/0",
+     "level": null,
+     "label": "UIDocumentRootElement#MainUIDocument-container.unity-ui-document__root",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4",
+     "level": null,
+     "label": "VisualElement#MenuBody.main-menu-layer-body",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0",
+     "level": null,
+     "label": "Panel#SquadScreen.panel.panel--visible",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0",
+     "level": null,
+     "label": "ComponentElement.flex-grow-class",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0",
+     "level": null,
+     "label": "SISafeAreaElement#Overview.flex-grow-class",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0",
+     "level": null,
+     "label": "VisualElement#Content.base-layer-content.flex-grow-class",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0",
+     "level": null,
+     "label": "ScalableBindableGridLayoutElement#ScalableBindableGridLayoutElement.flex-grow-class.dashboard-grid-layout",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0",
+     "level": null,
+     "label": "BindingRemapper.grid-content-wrapper",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0",
+     "level": null,
+     "label": "FixedAspectGridLayoutElement.si-tile-layout",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1",
+     "level": null,
+     "label": "SIScrollView.unity-scroll-view.unity-scroll-view--scroll.unity-scroll-view--vertical.siscrollview",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0",
+     "level": null,
+     "label": "VisualElement#unity-content-and-vertical-scroll-container.unity-scroll-view__content-and-vertical-scroll-container",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0",
+     "level": null,
+     "label": "VisualElement#unity-content-viewport.unity-scroll-view__content-viewport.unity-scroll-view__content-viewport--vertical",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0",
+     "level": null,
+     "label": "VisualElement#unity-content-container.unity-scroll-view__content-container.unity-scroll-view__content-container--vertical",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0",
+     "level": null,
+     "label": "VisualElement#GridLayoutElementContent",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/1",
+     "level": null,
+     "label": "BindableVariableSizedGridElement#Tactics.si-tile.grid-element-scope",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/1/0",
+     "level": null,
+     "label": "BindingRemapper",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0",
+     "level": null,
+     "label": "TemplateContainer.grid-element--Tile",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0/0",
+     "level": null,
+     "label": "BindingExpect#TileBindingExpect.height-100-percent",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0/0/0",
+     "level": null,
+     "label": "BindingVariables#tactic-variables.height-100-percent",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0/0/0/0",
+     "level": null,
+     "label": "ComponentElement.height-100-percent",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0/0/0/0/0",
+     "level": null,
+     "label": "TutorialAnchorElement.height-100-percent",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0/0/0/0/0/0",
+     "level": null,
+     "label": "TemplateContainer#tile-square-4x4.height-100-percent.layout-tile-tactics.tile-content",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0/0/0/0/0/0/0",
+     "level": null,
+     "label": "BindingExpect#TileTemplateBindingExpect.flex-grow-class",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0/0/0/0/0/0/0/0",
+     "level": null,
+     "label": "VisualElement#layout-tile-base-container.layout-tile-base-container",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    }
+   ]
+  },
+  "firstteam_row_kobel": {
+   "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0/1/0/0/0/0/0/1/0/0/0",
+   "levels": [
+    {
+     "path": "P3",
+     "level": null,
+     "label": "PanelRootElement#DefaultLayerSettings",
+     "sheets": []
+    },
+    {
+     "path": "P3/0",
+     "level": null,
+     "label": "UIDocumentRootElement#MainUIDocument-container.unity-ui-document__root",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4",
+     "level": null,
+     "label": "VisualElement#MenuBody.main-menu-layer-body",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0",
+     "level": null,
+     "label": "Panel#SquadScreen.panel.panel--visible",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0",
+     "level": null,
+     "label": "ComponentElement.flex-grow-class",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0",
+     "level": null,
+     "label": "SISafeAreaElement#Overview.flex-grow-class",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0",
+     "level": null,
+     "label": "VisualElement#Content.base-layer-content.flex-grow-class",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0",
+     "level": null,
+     "label": "ScalableBindableGridLayoutElement#ScalableBindableGridLayoutElement.flex-grow-class.dashboard-grid-layout",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0",
+     "level": null,
+     "label": "BindingRemapper.grid-content-wrapper",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0",
+     "level": null,
+     "label": "FixedAspectGridLayoutElement.si-tile-layout",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1",
+     "level": null,
+     "label": "SIScrollView.unity-scroll-view.unity-scroll-view--scroll.unity-scroll-view--vertical.siscrollview",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0",
+     "level": null,
+     "label": "VisualElement#unity-content-and-vertical-scroll-container.unity-scroll-view__content-and-vertical-scroll-container",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0",
+     "level": null,
+     "label": "VisualElement#unity-content-viewport.unity-scroll-view__content-viewport.unity-scroll-view__content-viewport--vertical",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0",
+     "level": null,
+     "label": "VisualElement#unity-content-container.unity-scroll-view__content-container.unity-scroll-view__content-container--vertical",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0",
+     "level": null,
+     "label": "VisualElement#GridLayoutElementContent",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4",
+     "level": null,
+     "label": "BindableVariableSizedGridElement#FirstTeamOverview.si-tile.grid-element-scope",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0",
+     "level": null,
+     "label": "BindingRemapper",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0",
+     "level": null,
+     "label": "BlockElement.grid-element--Block",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0",
+     "level": null,
+     "label": "TemplateContainer",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0",
+     "level": null,
+     "label": "ComponentElement#frame-1000002298.base-template-grow.padding-horizontal-global-padding-none.tool-states-tool-states-all-players",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0",
+     "level": null,
+     "label": "VisualElement#framebox.frame-panel-squad.border-color-layout-modules-block-border-colour",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4",
+     "level": null,
+     "label": "StreamedTable#playertable.streamed-list-view.streamed-table.margin-right-global-gap-large.align-items-start.navigatable-no-cursor",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2",
+     "level": null,
+     "label": "VirtualisedList",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0",
+     "level": null,
+     "label": "SIScrollView.unity-scroll-view.virtualised-list__scroll-view.unity-scroll-view--scroll.unity-scroll-view--vertical-horizontal.siscrollview",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0",
+     "level": null,
+     "label": "VisualElement#unity-content-and-vertical-scroll-container.unity-scroll-view__content-and-vertical-scroll-container",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0",
+     "level": null,
+     "label": "VisualElement#unity-content-viewport.unity-scroll-view__content-viewport.unity-scroll-view__content-viewport--vertical-horizontal",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0",
+     "level": null,
+     "label": "VisualElement#unity-content-container.unity-scroll-view__content-container.unity-scroll-view__content-container--vertical-horizontal",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0",
+     "level": null,
+     "label": "DropTarget#View.virtualised-list__view",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0",
+     "level": null,
+     "label": "BindingRoot.streamed-table__row.row-direction-normal.streamed-list-view__disable-controller-cell.streamed-list-view-item.streamed-list-view__row--interactable.virtualised-list__item.virtualised-list__item--first",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0",
+     "level": null,
+     "label": "ComponentElement.fmc-spacious-row",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1",
+     "level": null,
+     "label": "FMDraggableObject#DragObject.row-direction-normal",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3",
+     "level": null,
+     "label": "Cell.streamed-table__cell",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0",
+     "level": null,
+     "label": "BindingExpect",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0",
+     "level": null,
+     "label": "SIVisible#ShowPerson.justify-content-center",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0",
+     "level": null,
+     "label": "VisualElement.data_display-table-cell-default-default-type-2--thumbnail-primary-and-secondary-thumbnail-and-player-space-regular-accent-false-orientation-horizontal-selected-false",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0/1",
+     "level": null,
+     "label": "ComponentElement",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0/1/0",
+     "level": null,
+     "label": "TemplateContainer",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0/1/0/0",
+     "level": null,
+     "label": "BindingExpect#BindingExpect.base-template-grow.align-items-start",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0/1/0/0/0",
+     "level": null,
+     "label": "ComponentElement.row-direction-normal-full-width-no-grow",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0/1/0/0/0/0",
+     "level": null,
+     "label": "TemplateContainer#player-name-button-template",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0/1/0/0/0/0/0",
+     "level": null,
+     "label": "ComponentElement.row-direction-normal.align-items-center",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0/1/0/0/0/0/0/1",
+     "level": null,
+     "label": "TemplateContainer",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0/1/0/0/0/0/0/1/0",
+     "level": null,
+     "label": "BindingExpect",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0/1/0/0/0/0/0/1/0/0",
+     "level": null,
+     "label": "NavigableLink.HasSIClickable.cell-medium.margin-right-global-gap-none.margin-left-global-gap-none.align-self-start.max-width-100-percent.navigatable-no-cursor",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/4/0/0/0/0/0/4/2/0/0/0/0/0/0/0/1/3/0/0/0/1/0/0/0/0/0/1/0/0/0",
+     "level": null,
+     "label": "SIText#primary-text.sitext.content-no-wrap.content-ellipsis.cell-primary-text.body-md.ios-font-downscale-xxsmall",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    }
+   ]
+  },
+  "human_actions": {
+   "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/3",
+   "levels": [
+    {
+     "path": "P3",
+     "level": null,
+     "label": "PanelRootElement#DefaultLayerSettings",
+     "sheets": []
+    },
+    {
+     "path": "P3/0",
+     "level": null,
+     "label": "UIDocumentRootElement#MainUIDocument-container.unity-ui-document__root",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4",
+     "level": null,
+     "label": "VisualElement#MenuBody.main-menu-layer-body",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0",
+     "level": null,
+     "label": "Panel#SquadScreen.panel.panel--visible",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0",
+     "level": null,
+     "label": "ComponentElement.flex-grow-class",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0",
+     "level": null,
+     "label": "SISafeAreaElement#Overview.flex-grow-class",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0",
+     "level": null,
+     "label": "VisualElement#Content.base-layer-content.flex-grow-class",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0",
+     "level": null,
+     "label": "ScalableBindableGridLayoutElement#ScalableBindableGridLayoutElement.flex-grow-class.dashboard-grid-layout",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0",
+     "level": null,
+     "label": "BindingRemapper.grid-content-wrapper",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0",
+     "level": null,
+     "label": "FixedAspectGridLayoutElement.si-tile-layout",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1",
+     "level": null,
+     "label": "SIScrollView.unity-scroll-view.unity-scroll-view--scroll.unity-scroll-view--vertical.siscrollview",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0",
+     "level": null,
+     "label": "VisualElement#unity-content-and-vertical-scroll-container.unity-scroll-view__content-and-vertical-scroll-container",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0",
+     "level": null,
+     "label": "VisualElement#unity-content-viewport.unity-scroll-view__content-viewport.unity-scroll-view__content-viewport--vertical",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0",
+     "level": null,
+     "label": "VisualElement#unity-content-container.unity-scroll-view__content-container.unity-scroll-view__content-container--vertical",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0",
+     "level": null,
+     "label": "VisualElement#GridLayoutElementContent",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    },
+    {
+     "path": "P3/0/4/0/0/0/0/0/0/0/1/0/0/0/0/3",
+     "level": null,
+     "label": "BindableVariableSizedGridElement#HumanActionsControlPanelBlock.si-tile.grid-element-scope.si-tile--locked",
+     "sheets": [
+      "AlwaysAppliedStyleSheet",
+      "LanguageDirectionLTRCombined",
+      "LanguageNameOrderGivenFirst",
+      "AnimationStyles",
+      "FMImages_2x",
+      "FMControllerIconsPC_2x",
+      "Bundesliga"
+     ]
+    }
+   ]
+  }
+ },
+ "common_sheets_found": [],
+ "panel": "P3/0/4/0 Panel#SquadScreen"
+}

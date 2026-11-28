@@ -1,0 +1,54 @@
+{
+ "m_Name": "SquadComposition-Large",
+ "m_isCustom": true,
+ "m_layoutMode": 0,
+ "m_layoutPreset": null,
+ "m_gridComponents": [
+  {
+   "m_elementID": "HumanActionsControlPanelBlock",
+   "m_location": {
+    "x": 0,
+    "y": 0,
+    "width": 16,
+    "height": 1
+   }
+  },
+  {
+   "m_elementID": "FirstTeamOverview",
+   "m_location": {
+    "x": 0,
+    "y": 1,
+    "width": 16,
+    "height": 9
+   }
+  },
+  {
+   "m_elementID": "Tactics",
+   "m_location": {
+    "x": 16,
+    "y": 0,
+    "width": 4,
+    "height": 4
+   }
+  },
+  {
+   "m_elementID": "Atmosphere",
+   "m_location": {
+    "x": 16,
+    "y": 8,
+    "width": 4,
+    "height": 2
+   }
+  },
+  {
+   "m_elementID": "Training",
+   "m_location": {
+    "x": 16,
+    "y": 4,
+    "width": 4,
+    "height": 4
+   }
+  }
+ ],
+ "m_optionalSlices": {}
+}

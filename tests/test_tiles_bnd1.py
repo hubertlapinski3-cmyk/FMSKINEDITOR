@@ -10,7 +10,7 @@ from skin_editor import config as se_config, custom_layouts as cl, engine as eng
 
 class Bnd1PartBTests(unittest.TestCase):
     AA = Path((se_config.load().get("game_dir") or "")) / "fm_Data" / "StreamingAssets" / "aa" / "StandaloneWindows64"
-    DUMP = Path(r"__absent_fixture_path__")
+    DUMP = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\skin-editor\data\layout-dump.json")
 
     def test_b2_add_size_reuses_guid_and_builds_and_apply_guards(self):
         bundle = self.AA / "ui-tileslayouts_assets_all.bundle"

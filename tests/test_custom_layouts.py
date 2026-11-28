@@ -1,4 +1,4 @@
-"""CL3 part A: the custom-layout writer. Real files are the owner's copies in layout-model-spec (skipped when missing); the bundle is archived stock set C."""
+"""CL3 part A: the custom-layout writer. Real files are the owner's copies in rea-game-derived (skipped when missing); the bundle is archived stock set C."""
 import copy
 import glob
 import json
@@ -8,10 +8,10 @@ from pathlib import Path
 
 from skin_editor import custom_layouts as cl
 
-COPIES = Path(r"__absent_fixture_path__")
+COPIES = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\rea-game-derived\custom-layouts\2026-11-21")
 PROFILE = "PlayerReportOverviewComposition-Large"
 STAGES = "CompetitionStagesBottomTileComposition"
-SETC = next(iter(sorted(glob.glob(r"__absent_fixture_path__"))), None)
+SETC = next(iter(sorted(glob.glob(r"%USERPROFILE%\Documents\FMSKINSTUDIO\bundle-sets-20261117\set-C-*\StandaloneWindows64"))), None)
 TILES = "ui-tileslayouts_assets_all.bundle"
 
 
@@ -244,7 +244,7 @@ class PreWriteChecks(unittest.TestCase):
             cl.write(Path(tempfile.mkdtemp()) / PROFILE, obj)
 
 SQUAD_RESAVE = next(iter(sorted(glob.glob(
-    r"__absent_fixture_path__"))), None)
+    r"%USERPROFILE%\Documents\FMSKINSTUDIO\rea-game-derived\custom-layouts\backup-20261121T220136\extra-after-run\SquadComposition-Large"))), None)
 
 
 class Ui3(unittest.TestCase):
@@ -270,7 +270,6 @@ class Ui3(unittest.TestCase):
         self.assertTrue([p for p in cl.validate_before_write(obj, "SquadComposition-Large") if "overlaps" in p])
 
 
-@unittest.skipUnless(COPIES.is_dir(), "needs layout fixture copies")
 class Ui3RestoreBefore(unittest.TestCase):
     """UI3: a file the game re-saved since Apply can be put back to its pre-Apply state."""
 
@@ -319,7 +318,6 @@ class Ui3RestoreBefore(unittest.TestCase):
         self.assertEqual((folder / PROFILE).read_bytes(), target_original)
 
 
-@unittest.skipUnless(COPIES.is_dir(), "needs layout fixture copies")
 class CanvasEdits(unittest.TestCase):
     def test_edits_match_by_element_id_not_cell_index(self):
         obj = cl.read(COPIES / PROFILE)
@@ -352,7 +350,7 @@ class CanvasEdits(unittest.TestCase):
 
     def test_zero_id_file_passes_validation_and_applies(self):
         """UI3: zero ids are not a gate. A generated file (every reference instanceID 0) validates and
-        installs through layouttx. Evidence: ResolveDescriptionKeys layout-rule, CL3 B1, JX X1-X3, E2E1."""
+        installs through layouttx. Evidence: ResolveDescriptionKeys 0x198d4c0, CL3 B1, JX X1-X3, E2E1."""
         from skin_editor import layouttx
         obj = cl.read(COPIES / PROFILE)
         for k in ("m_gridElementSet", "m_validator", "m_editorValidator"):

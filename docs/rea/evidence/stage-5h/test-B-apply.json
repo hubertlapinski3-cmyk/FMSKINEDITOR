@@ -1,0 +1,32 @@
+{
+ "package": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\stage5h-packages\\B-tactics-base-container",
+ "package_sha256": "90c930901690904b439500650de75abecc78b61c0d93f44a4717ad4f281b7986",
+ "bundle_sha256": "0b3be719e2641171ad254479d31ae9fcd016b23797a4501620cacf9d7fdf8de0",
+ "preflight": {
+  "ready": true,
+  "blocked": [],
+  "required_confirmations": [
+   "catalog_crc_mismatch",
+   "manifest_mismatch"
+  ],
+  "warnings": [
+   "catalog_crc_mismatch",
+   "manifest_mismatch"
+  ]
+ },
+ "inventory": {
+  "aa_files": 590,
+  "controls": {
+   "manifest.dat": "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab",
+   "GameAssembly.dll": "3f4a26c4869d6429d2e73c276adc64bdfaf6f3c86ce44fe0de93d14683a5d7e9",
+   "fm.exe": "a8247abcb57f409b4b45daf28234f09aca335a34e93b753004f1d438efb02349"
+  }
+ },
+ "apply": {
+  "tx_id": "20261119T195025Z-6773c69d",
+  "state": "completed",
+  "installed_sha256": "0b3be719e2641171ad254479d31ae9fcd016b23797a4501620cacf9d7fdf8de0",
+  "installed_matches_package": true
+ },
+ "rollback_pending": true
+}

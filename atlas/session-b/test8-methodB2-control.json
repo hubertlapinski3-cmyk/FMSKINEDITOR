@@ -1,0 +1,72 @@
+{
+ "at_utc": "2026-11-16T21:44:26Z",
+ "files": {
+  "Hubert Lapinski - Unemployed.fm": {
+   "bytes": 442544215,
+   "mtime_utc": "2026-11-16T21:41:20Z",
+   "sha256": "228cb3265cc6a9321e086300f2b57387edf4da7268e0b637c490d3b95c718fa8"
+  },
+  "Manager - Borussia Dortmund (v02).fm": {
+   "bytes": 160119641,
+   "mtime_utc": "2026-11-10T22:16:48Z",
+   "sha256": "2c2e49ded47b9e292c9d8f40748e789f9dffa231dc11808df34619458de3b949"
+  },
+  "Manager - Borussia Dortmund (v03).fm": {
+   "bytes": 161555701,
+   "mtime_utc": "2026-11-10T22:14:41Z",
+   "sha256": "d3eee52d2f3539fa17220a72519e3686d0efd11a6e12392b8c0ccb64575c3513"
+  },
+  "Manager - Borussia Dortmund.fm": {
+   "bytes": 164290563,
+   "mtime_utc": "2026-11-16T21:44:11Z",
+   "sha256": "589ccf3d90518b3c40e26edd6a052cbc94616c99ee58841b78cb5618aa1998e6"
+  },
+  "Michal Markowski - Borussia Dortmund (v02).fm": {
+   "bytes": 141958611,
+   "mtime_utc": "2026-10-30T14:57:23Z",
+   "sha256": "0e0d4d73997b9df85811dd325686c90bc05931cf6d620568982d89f78c903b17"
+  },
+  "Michal Markowski - Borussia Dortmund (v03).fm": {
+   "bytes": 133550840,
+   "mtime_utc": "2026-10-30T14:35:59Z",
+   "sha256": "36f40e13eadb2a98038081c6e98c0b1c095f7ee59da3acf7e410c96c1763e875"
+  },
+  "Michal Markowski - Borussia Dortmund.fm": {
+   "bytes": 151331987,
+   "mtime_utc": "2026-11-04T18:56:29Z",
+   "sha256": "c0aabfb44ab2d2cc8ed832a98a978082079392732c782bad72696b649dcdcb16"
+  },
+  "auto save (v02).fm": {
+   "bytes": 290168349,
+   "mtime_utc": "2026-11-16T08:01:37Z",
+   "sha256": "197533ae07070a12078dcf7ffd9ab2d4665e722a7777ec330f7fbcbe07280f7a"
+  },
+  "auto save.fm": {
+   "bytes": 328078337,
+   "mtime_utc": "2026-11-16T08:56:32Z",
+   "sha256": "c52482babee481982371bd4258bb25489e892a2112825f25b69c5ce8685671cc"
+  },
+  "config.xml": {
+   "bytes": 215,
+   "mtime_utc": "2026-11-05T21:32:09Z",
+   "sha256": "354cc7f8909b49afdd7bb13816cc8c3e3fb5b035263ec031a4a9e3ac2854ab6e"
+  },
+  "jackwicked2.fm": {
+   "bytes": 93569416,
+   "mtime_utc": "2026-11-16T12:24:50Z",
+   "sha256": "982a0f33048ec9e8e2ec3c73c9b2c4654c9bda6fa3ebe1853519d34d9ea55752"
+  },
+  "last save overwrite backup.fm": {
+   "bytes": 164291694,
+   "mtime_utc": "2026-11-16T10:08:36Z",
+   "sha256": "6fc03c0a87edc432797d01e02f2903596938968d18f872f856fe993238614684"
+  }
+ },
+ "fm_file_count": 11,
+ "inspector_cfg_sha256": "absent (file not found)",
+ "inspector_dll_sha256": "absent (file not found)",
+ "label": "methodB2-control",
+ "other_file_count": 1,
+ "saves_folder": "%USERPROFILE%\\Documents\\Sports Interactive\\Football Manager 27\\games\\",
+ "verify_stock": "STOCK: 67 of 67 UI bundles equal the stock reference hash; update status: same"
+}

@@ -1,0 +1,213 @@
+{
+ "composition": {
+  "header_src": {
+   "signature": "UnityFS",
+   "format": 8,
+   "revision": "6000.3.18f1-custom",
+   "size": 933527,
+   "directory_comp": 172,
+   "directory_uncomp": 311,
+   "flags": 579
+  },
+  "header_out": {
+   "signature": "UnityFS",
+   "format": 8,
+   "revision": "6000.3.18f1-custom",
+   "size": 941549,
+   "directory_comp": 176,
+   "directory_uncomp": 311,
+   "flags": 579
+  },
+  "sizes": [
+   933527,
+   941549
+  ],
+  "sha256": [
+   "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+   "ec4876b29de9f1a6b33ef19f5901c3d07a6552687233e557c286b80559478b31"
+  ],
+  "byte_identical_overall": false,
+  "object_count": [
+   4198,
+   4198
+  ],
+  "path_id_sets_equal": true,
+  "types_equal": true,
+  "objects_with_differing_raw_bytes": [
+   "-8744014289983900540"
+  ],
+  "differing_objects_exactly_the_expected": true,
+  "cab": [
+   "CAB-ee9fb57ee732c9abd565f5c4171f2bad",
+   "CAB-ee9fb57ee732c9abd565f5c4171f2bad"
+  ],
+  "externals_equal": true,
+  "assetbundle_object_equal": true,
+  "container_entries": 4197,
+  "dependencies_equal": true,
+  "pptr_totals": [
+   41079,
+   41079
+  ],
+  "objects_with_pptr_mismatch": 0,
+  "deserialisation_errors_out": [],
+  "uncompressed_crc32": [
+   "3949995c",
+   "71f3eb63"
+  ],
+  "changed": true,
+  "notes": [
+   "1 cell position(s) in 1 composition(s)"
+  ],
+  "touched_path_ids": [
+   "-8744014289983900540"
+  ],
+  "first_difference": "/m_gridComponents[0]/m_location/y",
+  "only_that_leaf_changed": true,
+  "original_value": {
+   "x": 12,
+   "y": 4,
+   "width": 4,
+   "height": 2
+  },
+  "modified_value": {
+   "x": 12,
+   "y": 5,
+   "width": 4,
+   "height": 2
+  },
+  "tiles_check_ops": [],
+  "composition_set_path_id": "2783768945364804139",
+  "composition_set_raw_equal": true,
+  "source_bundle": {
+   "file": "ui-tileslayouts_assets_all.bundle",
+   "cab": "CAB-ee9fb57ee732c9abd565f5c4171f2bad",
+   "sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6"
+  },
+  "output_bundle": {
+   "path": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\stage3b-test-bundles\\composition\\ui-tileslayouts_assets_all.bundle",
+   "sha256": "ec4876b29de9f1a6b33ef19f5901c3d07a6552687233e557c286b80559478b31"
+  }
+ },
+ "texture": {
+  "header_src": {
+   "signature": "UnityFS",
+   "format": 8,
+   "revision": "6000.3.18f1-custom",
+   "size": 734436,
+   "directory_comp": 722,
+   "directory_uncomp": 2053,
+   "flags": 579
+  },
+  "header_out": {
+   "signature": "UnityFS",
+   "format": 8,
+   "revision": "6000.3.18f1-custom",
+   "size": 745987,
+   "directory_comp": 713,
+   "directory_uncomp": 2053,
+   "flags": 579
+  },
+  "sizes": [
+   734436,
+   745987
+  ],
+  "sha256": [
+   "9b4586d5e15309121257d10fc133cc12b4cfcdea395b27aa425c77938d7cbe2e",
+   "bdbd13f68a21aab79c5a66de02d8742fed77fc1233d325301d5240de894f12e0"
+  ],
+  "byte_identical_overall": false,
+  "object_count": [
+   29,
+   29
+  ],
+  "path_id_sets_equal": true,
+  "types_equal": true,
+  "objects_with_differing_raw_bytes": [
+   "7406977133025223356"
+  ],
+  "differing_objects_exactly_the_expected": true,
+  "cab": [
+   "CAB-1ad33c2c3c80a92cfe10bba56e4737b7",
+   "CAB-1ad33c2c3c80a92cfe10bba56e4737b7"
+  ],
+  "externals_equal": true,
+  "assetbundle_object_equal": true,
+  "container_entries": 28,
+  "dependencies_equal": true,
+  "pptr_totals": [
+   0,
+   0
+  ],
+  "objects_with_pptr_mismatch": 0,
+  "deserialisation_errors_out": [],
+  "uncompressed_crc32": [
+   "896dbd5d",
+   "7c1dcf20"
+  ],
+  "changed": true,
+  "notes": [],
+  "touched_path_ids": [
+   "7406977133025223356"
+  ],
+  "texture_before": {
+   "name": "playerbadge",
+   "w": 40,
+   "h": 52,
+   "format": 4,
+   "mips": 1,
+   "stream_path": "archive:/CAB-1ad33c2c3c80a92cfe10bba56e4737b7/CAB-1ad33c2c3c80a92cfe10bba56e4737b7.resS",
+   "stream_size": 8320
+  },
+  "texture_after": {
+   "w": 40,
+   "h": 52,
+   "format": 4,
+   "mips": 1,
+   "stream_path": "",
+   "stream_size": 0
+  },
+  "pixel_0_0_before": [
+   237,
+   32,
+   36,
+   0
+  ],
+  "pixel_0_0_after": [
+   255,
+   0,
+   255,
+   255
+  ],
+  "differing_pixels": [
+   [
+    0,
+    0
+   ]
+  ],
+  "only_pixel_0_0_changed": true,
+  "other_textures_decoded_identical": [
+   25,
+   25
+  ],
+  "referrers_of_texture": [
+   {
+    "path_id": "1",
+    "type": "AssetBundle"
+   },
+   {
+    "path_id": "360873419693613756",
+    "type": "Sprite"
+   }
+  ],
+  "source_bundle": {
+   "file": "ui-prematch-backgrounds_assets_common.bundle",
+   "cab": "CAB-1ad33c2c3c80a92cfe10bba56e4737b7",
+   "sha256": "9b4586d5e15309121257d10fc133cc12b4cfcdea395b27aa425c77938d7cbe2e"
+  },
+  "output_bundle": {
+   "path": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\stage3b-test-bundles\\texture\\ui-prematch-backgrounds_assets_common.bundle",
+   "sha256": "bdbd13f68a21aab79c5a66de02d8742fed77fc1233d325301d5240de894f12e0"
+  }
+ }
+}

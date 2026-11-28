@@ -1,0 +1,24 @@
+{
+ "ui-panelids_assets_all.bundle": {
+  "catalog_crc_field": "0xf04ea76d",
+  "candidates": {
+   "concat_nodes": "0xf04ea76d",
+   "node:ee07a04286": "0xf04ea76d"
+  }
+ },
+ "ui-styles_assets_default.bundle": {
+  "catalog_crc_field": "0x9d526d63",
+  "candidates": {
+   "concat_nodes": "0x9d526d63",
+   "node:f25099ef9a": "0xc3cd64c8",
+   "node:9ef9a.resS": "0x6886a6ac"
+  }
+ },
+ "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle": {
+  "catalog_crc_field": "0xf7b8fe4",
+  "candidates": {
+   "concat_nodes": "0xf7b8fe4",
+   "node:92bdf91ea2": "0xf7b8fe4"
+  }
+ }
+}

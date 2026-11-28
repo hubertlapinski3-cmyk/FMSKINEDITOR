@@ -1,0 +1,94 @@
+{
+  "stage": "3D-addendum",
+  "date": "2026-11-18",
+  "approval": "owner approved limited static inspection of BuildVerifier/BuildIntegrity paths; no runtime, install or file changes",
+  "confirmation": {
+    "game_launched": false,
+    "installed_files_modified": false,
+    "cache_modified": false,
+    "manifest_modified": false,
+    "studio_modified": false,
+    "tools_installed": false
+  },
+  "target": {
+    "file": "GameAssembly.dll",
+    "sha256": "3f4a26c4869d6429d2e73c276adc64bdfaf6f3c86ce44fe0de93d14683a5d7e9",
+    "build": "27.1.0.2505117",
+    "metadata_sha256": "d6d7158370979a67dbc94db87ccfd7d624bb6d9ea7fba87b929ebd250ab02069"
+  },
+  "method": "disassembly (pefile + capstone, already installed) with method identities and addresses from REA IL2CPP metadata views; no decompiler provider available (Ghidra/IDA/Kuna not configured)",
+  "address_validation": "image order gives SI.UnityBuildVerification first method index 142973 = expected; module has 77 methods = 77 methodPointers",
+  "addresses_file": "docs/rea/evidence/stage-3d/native/addresses.json",
+  "findings": {
+    "verification_gate": {
+      "site": "BootToInit.<Start>d__6.MoveNext 0x180a3e060",
+      "mechanism": "Environment.GetCommandLineArgs() passed with a string literal to helper 0x180bd5500; true -> 0x180a3e375 constructs BuildVerifier and yields BeginVerify; false -> Addressables.InitializeAsync",
+      "only_callers_of_ctor_and_BeginVerify": "BootToInit.<Start>d__6.MoveNext",
+      "literal_resolved": true,
+      "literal": "--verify_build",
+      "literal_decode": "index = (slot & 0x1FFFFFFE) >> 1; slot 0xa0000961 -> 1200 '--verify_build'; slot 0xa0000a11 -> 1288 '..' (Path.Combine arg, confirms decode); first attempt with & 0x1FFFFFFF discarded",
+      "helper_semantics": "array contains-check inferred from arguments; generic instantiation not read"
+    },
+    "boot_reads_result": false,
+    "boot_continues_after_verifier": "state 1 resumes at 0x180a3e0ca Addressables.InitializeAsync without examining any result",
+    "failure_event": "BuildVerifier.OnFailure (static event)",
+    "subscribers": [
+      {
+        "lambda": "BuildIntegrity+<>c.<Initialize>b__7_0",
+        "event": "SIAssetBundleProvider.OnRetry",
+        "effect": "state |= 2; record Path.GetFileName in list +0x18"
+      },
+      {
+        "lambda": "BuildIntegrity+<>c.<Initialize>b__7_1",
+        "event": "BuildVerifier.OnFailure",
+        "effect": "state |= 4; record file name in list +0x18"
+      },
+      {
+        "lambda": "BuildIntegrity+<>c.<Initialize>b__7_2",
+        "event": "SIAssetBundleProvider.OnLoadFailed",
+        "effect": "state |= 8; record file name in list +0x20"
+      }
+    ],
+    "onfailure_subscriber_count": 1,
+    "buildintegrity_initialize_direct_callers": 0,
+    "integrity_readers": [
+      "FMCrashReporter.Initialise -> BacktraceCrashReporter.SetAttribute",
+      "FMCrashReporter.BeforeSendReport -> report attribute"
+    ],
+    "integrity_use": "crash-report attribute (build.integrity.state); no other direct readers found",
+    "module_callee_scan": {
+      "methods": 77,
+      "distinct_named_callees": 41,
+      "quit_exit_kill_scene_dialog_calls": 0,
+      "unnamed_direct_targets": 92,
+      "methods_with_indirect_calls": 7
+    },
+    "blocks_startup_or_assets_or_features": "no evidence of blocking in this module; limits: indirect calls and unnamed helpers",
+    "SIAssetBundleProvider": {
+      "Provide": "wraps stock AssetBundleProvider.Provide; options CRC (+0x18) nonzero -> RetryingProviderOperation; zero/no options -> NoCrcProviderOperation",
+      "Retry": "fires OnRetry then re-provides via NoCrcProviderOperation",
+      "completion_logic_read": false,
+      "reason_not_read": "generic ProviderCompleted bodies have no linked method pointers",
+      "inference": "CRC failures are likely retried without CRC and recorded; not proven that retry triggers on CRC mismatch or succeeds"
+    },
+    "buildintegrity_initialize_runs": "every launch: listed in fm_Data\\RuntimeInitializeOnLoads.json (SI.UnityBuildVerification.BuildIntegrity.Initialize, loadTypes 0)",
+    "state_bits_without_flag": "2 (OnRetry) and 8 (OnLoadFailed) set on any launch; 4 (verification failure) only with --verify_build",
+    "second_verifier_entry_point": "none found: BuildVerifier ctor/BeginVerify single call site; RuntimeInitializeOnLoads lists only BuildIntegrity.Initialize for this module"
+  },
+  "manifest_dat_context": "see stage-3d-runtime-readiness.json: whole-file CRC-32 for 589/590 aa files; verifier hashes paths with XxHash128 and CRCs with Force.Crc32",
+  "implication_for_test": {
+    "manifest_mismatch_risk": "low by static evidence (telemetry attribute; verification opt-in via command line)",
+    "catalog_patch_possibly_unnecessary": "inference only: stock-CRC-mismatch would be retried without CRC",
+    "bundle_only_test_option": true,
+    "success_evidence_unchanged": "Training tile y 4 -> 5 at Standard breakpoint versus baseline",
+    "observation_change": "a moved Training tile no longer proves the patched-catalog CRC matched; a native CRC-mismatch error in Player.log with the tile moved means the no-CRC retry ran (message text unverified)"
+  },
+  "unresolved": [
+    "whether a launcher/Steam launch option passes --verify_build (not inspected) or the SI Live backend consumes the crash attribute",
+    "RetryingProviderOperation/NoCrcProviderOperation completion code",
+    "delegate and virtual call targets",
+    "runtime confirmation",
+    "exact Unity native CRC-mismatch log text for this build"
+  ],
+  "decision_gate": "owner decides; neither file may be replaced until then"
+}

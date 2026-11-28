@@ -1,0 +1,332 @@
+{
+ "project": "evidence-5g",
+ "game_build": "27.1.0.2505117",
+ "routes": [
+  {
+   "kind": "MoveNode",
+   "route": "bundle",
+   "reason": "the composition asset is rebuilt into the schema 2 package; install.preflight carries the Stage 3G CRC caveat (observed, not guaranteed)",
+   "target_bundle": "ui-tileslayouts_assets_all.bundle"
+  },
+  {
+   "kind": "MoveNode",
+   "route": "bundle",
+   "reason": "the composition asset is rebuilt into the schema 2 package; install.preflight carries the Stage 3G CRC caveat (observed, not guaranteed)",
+   "target_bundle": "ui-tactics_assets_all.bundle"
+  },
+  {
+   "kind": "ReplaceToken",
+   "route": "skin-folder",
+   "reason": "the default route writes the skin folder only and changes no game file",
+   "target_bundle": null
+  }
+ ],
+ "refusals": [],
+ "conflicts": [],
+ "refused_plan": [
+  {
+   "kind": "ResizeNode",
+   "route": "refused",
+   "reason": "candidate operation: ResizeNode stays preview-only until its own runtime test passes"
+  },
+  {
+   "kind": "ReplaceToken",
+   "route": "skin-folder",
+   "reason": "the default route writes the skin folder only and changes no game file"
+  }
+ ],
+ "targets": [
+  "ui-tactics_assets_all.bundle",
+  "ui-tileslayouts_assets_all.bundle"
+ ],
+ "referrers": {
+  "source": "not supplied (G23)",
+  "by_bundle": {
+   "ui-tactics_assets_all.bundle": [],
+   "ui-tileslayouts_assets_all.bundle": []
+  },
+  "affected": []
+ },
+ "cell_check": {
+  "ok": true,
+  "differences": [],
+  "by_bundle": {
+   "ui-tactics_assets_all.bundle": {
+    "built_cell_changes": {
+     "389868929744452623": {
+      "composition": "TacticalPlannerTeamInstructionsTabComposition-Large",
+      "cells_vanilla": 4,
+      "cells_goldenboy": 4,
+      "added_cells": [],
+      "removed_cells": [],
+      "changed_m_location": [
+       {
+        "element_id": "TeamInstructionsPitch",
+        "occurrence": 0,
+        "from": [
+         0,
+         0,
+         6,
+         9
+        ],
+        "to": [
+         0,
+         1,
+         6,
+         9
+        ]
+       }
+      ],
+      "changed_m_maxSize": [],
+      "changed_m_minSize": []
+     }
+    }
+   },
+   "ui-tileslayouts_assets_all.bundle": {
+    "built_cell_changes": {
+     "4181126630784745451": {
+      "composition": "SquadComposition-Large",
+      "cells_vanilla": 5,
+      "cells_goldenboy": 5,
+      "added_cells": [],
+      "removed_cells": [],
+      "changed_m_location": [
+       {
+        "element_id": "Atmosphere",
+        "occurrence": 0,
+        "from": [
+         16,
+         8,
+         4,
+         2
+        ],
+        "to": [
+         16,
+         10,
+         4,
+         2
+        ]
+       }
+      ],
+      "changed_m_maxSize": [],
+      "changed_m_minSize": []
+     }
+    }
+   }
+  }
+ },
+ "outputs": {
+  "built_dir": "%USERPROFILE%\\AppData\\Local\\Temp\\fm27se-5g-ev-lvmupz87\\build-1",
+  "skin_folder": "%USERPROFILE%\\AppData\\Local\\Temp\\fm27se-5g-ev-lvmupz87\\build-1\\skin\\session-evidence-5g",
+  "manifest": "%USERPROFILE%\\AppData\\Local\\Temp\\fm27se-5g-ev-lvmupz87\\build-1\\build-manifest.json",
+  "package": "%USERPROFILE%\\AppData\\Local\\Temp\\fm27se-5g-ev-lvmupz87\\build-1\\package.json",
+  "bundles": {
+   "ui-tactics_assets_all.bundle": "c3d18dc83f64c5cda90b9292a7d233ed61b9ed7a540d68aa3678c36ddcc43678",
+   "ui-tileslayouts_assets_all.bundle": "d6d616fc8b7ffbf60e8772b8b147fe7a92d53f689e13fe4d324c218cdabffe24"
+  },
+  "hashes": [
+   [
+    "build-manifest.json",
+    "9d0ff219ad4c286e2cc0b6da6ff6a06d26f8952291ed7f7a465b0816ff2b9b97"
+   ],
+   [
+    "build-report.json",
+    "8a1b31369bdf93588418193497973f0e6d0fb59f69b413919710276825b9509d"
+   ],
+   [
+    "package.json",
+    "8f65de9af277438536ad41fa8effdaa30568ab9b4d2426e4cb3bdf9839b76451"
+   ],
+   [
+    "skin\\session-evidence-5g\\.fm27se-export.json",
+    "98dd03b971547495473d8146cfdfd0272bf491597abc124e088c9682a5a2a1e3"
+   ],
+   [
+    "skin\\session-evidence-5g\\README.txt",
+    "58337ab7f6c4a27c7e0e796bf204b4591580c0d1fbb68cd6d41072f35bd8421c"
+   ],
+   [
+    "skin\\session-evidence-5g\\images.uss",
+    "446add248c5a1d273dde278724f187d76370b1e58a8404ae3de095b8058b611e"
+   ],
+   [
+    "skin\\session-evidence-5g\\rules.uss",
+    "a4649bf76e90d3d147fb7364ceddaaf5122b5fd55618d4ddf6e850ce55726888"
+   ],
+   [
+    "skin\\session-evidence-5g\\skin.json",
+    "fc2898e387d1bd56c484535b820eeb69ce9a6ac7fdc1e04fc95388feca2729e9"
+   ],
+   [
+    "skin\\session-evidence-5g\\tokens.uss",
+    "e1c979b0be71739dbb6baa0ab713516486ff034537d06a75b6a4bf4b1139f40d"
+   ],
+   [
+    "ui-tactics_assets_all.bundle",
+    "c3d18dc83f64c5cda90b9292a7d233ed61b9ed7a540d68aa3678c36ddcc43678"
+   ],
+   [
+    "ui-tileslayouts_assets_all.bundle",
+    "d6d616fc8b7ffbf60e8772b8b147fe7a92d53f689e13fe4d324c218cdabffe24"
+   ]
+  ]
+ },
+ "buildability": {
+  "buildable": true,
+  "reason": "every applied operation was routed and built"
+ },
+ "installation_ready": {
+  "ready": false,
+  "reason": "5G installs nothing; installation and the runtime tests are 5H"
+ },
+ "skin": {
+  "folder": "%USERPROFILE%\\AppData\\Local\\Temp\\fm27se-5g-ev-lvmupz87\\build-1\\skin\\session-evidence-5g",
+  "tokens_not_found": [],
+  "tokens_checked": false,
+  "literal_hits": [
+   "literal swaps skipped: build the style index first"
+  ],
+  "exact_fragments": true
+ },
+ "integrity": [
+  {
+   "bundle": "ui-tactics_assets_all.bundle",
+   "sha256": "c3d18dc83f64c5cda90b9292a7d233ed61b9ed7a540d68aa3678c36ddcc43678",
+   "catalog_crc": "not recomputed here",
+   "status": "install-time check (Stage 3G): CRC mismatch warns, it does not fail the build"
+  },
+  {
+   "bundle": "ui-tileslayouts_assets_all.bundle",
+   "sha256": "d6d616fc8b7ffbf60e8772b8b147fe7a92d53f689e13fe4d324c218cdabffe24",
+   "catalog_crc": "not recomputed here",
+   "status": "install-time check (Stage 3G): CRC mismatch warns, it does not fail the build"
+  }
+ ],
+ "determinism": {
+  "identical": true,
+  "differing_files": [],
+  "build_a": {
+   "bundles": {
+    "ui-tactics_assets_all.bundle": "c3d18dc83f64c5cda90b9292a7d233ed61b9ed7a540d68aa3678c36ddcc43678",
+    "ui-tileslayouts_assets_all.bundle": "d6d616fc8b7ffbf60e8772b8b147fe7a92d53f689e13fe4d324c218cdabffe24"
+   },
+   "hashes": [
+    [
+     "build-manifest.json",
+     "9d0ff219ad4c286e2cc0b6da6ff6a06d26f8952291ed7f7a465b0816ff2b9b97"
+    ],
+    [
+     "build-report.json",
+     "8a1b31369bdf93588418193497973f0e6d0fb59f69b413919710276825b9509d"
+    ],
+    [
+     "package.json",
+     "8f65de9af277438536ad41fa8effdaa30568ab9b4d2426e4cb3bdf9839b76451"
+    ],
+    [
+     "skin\\session-evidence-5g\\.fm27se-export.json",
+     "98dd03b971547495473d8146cfdfd0272bf491597abc124e088c9682a5a2a1e3"
+    ],
+    [
+     "skin\\session-evidence-5g\\README.txt",
+     "58337ab7f6c4a27c7e0e796bf204b4591580c0d1fbb68cd6d41072f35bd8421c"
+    ],
+    [
+     "skin\\session-evidence-5g\\images.uss",
+     "446add248c5a1d273dde278724f187d76370b1e58a8404ae3de095b8058b611e"
+    ],
+    [
+     "skin\\session-evidence-5g\\rules.uss",
+     "a4649bf76e90d3d147fb7364ceddaaf5122b5fd55618d4ddf6e850ce55726888"
+    ],
+    [
+     "skin\\session-evidence-5g\\skin.json",
+     "fc2898e387d1bd56c484535b820eeb69ce9a6ac7fdc1e04fc95388feca2729e9"
+    ],
+    [
+     "skin\\session-evidence-5g\\tokens.uss",
+     "e1c979b0be71739dbb6baa0ab713516486ff034537d06a75b6a4bf4b1139f40d"
+    ],
+    [
+     "ui-tactics_assets_all.bundle",
+     "c3d18dc83f64c5cda90b9292a7d233ed61b9ed7a540d68aa3678c36ddcc43678"
+    ],
+    [
+     "ui-tileslayouts_assets_all.bundle",
+     "d6d616fc8b7ffbf60e8772b8b147fe7a92d53f689e13fe4d324c218cdabffe24"
+    ]
+   ]
+  },
+  "build_b": {
+   "bundles": {
+    "ui-tactics_assets_all.bundle": "c3d18dc83f64c5cda90b9292a7d233ed61b9ed7a540d68aa3678c36ddcc43678",
+    "ui-tileslayouts_assets_all.bundle": "d6d616fc8b7ffbf60e8772b8b147fe7a92d53f689e13fe4d324c218cdabffe24"
+   },
+   "hashes": [
+    [
+     "build-manifest.json",
+     "9d0ff219ad4c286e2cc0b6da6ff6a06d26f8952291ed7f7a465b0816ff2b9b97"
+    ],
+    [
+     "build-report.json",
+     "8a1b31369bdf93588418193497973f0e6d0fb59f69b413919710276825b9509d"
+    ],
+    [
+     "package.json",
+     "8f65de9af277438536ad41fa8effdaa30568ab9b4d2426e4cb3bdf9839b76451"
+    ],
+    [
+     "skin\\session-evidence-5g\\.fm27se-export.json",
+     "98dd03b971547495473d8146cfdfd0272bf491597abc124e088c9682a5a2a1e3"
+    ],
+    [
+     "skin\\session-evidence-5g\\README.txt",
+     "58337ab7f6c4a27c7e0e796bf204b4591580c0d1fbb68cd6d41072f35bd8421c"
+    ],
+    [
+     "skin\\session-evidence-5g\\images.uss",
+     "446add248c5a1d273dde278724f187d76370b1e58a8404ae3de095b8058b611e"
+    ],
+    [
+     "skin\\session-evidence-5g\\rules.uss",
+     "a4649bf76e90d3d147fb7364ceddaaf5122b5fd55618d4ddf6e850ce55726888"
+    ],
+    [
+     "skin\\session-evidence-5g\\skin.json",
+     "fc2898e387d1bd56c484535b820eeb69ce9a6ac7fdc1e04fc95388feca2729e9"
+    ],
+    [
+     "skin\\session-evidence-5g\\tokens.uss",
+     "e1c979b0be71739dbb6baa0ab713516486ff034537d06a75b6a4bf4b1139f40d"
+    ],
+    [
+     "ui-tactics_assets_all.bundle",
+     "c3d18dc83f64c5cda90b9292a7d233ed61b9ed7a540d68aa3678c36ddcc43678"
+    ],
+    [
+     "ui-tileslayouts_assets_all.bundle",
+     "d6d616fc8b7ffbf60e8772b8b147fe7a92d53f689e13fe4d324c218cdabffe24"
+    ]
+   ]
+  }
+ },
+ "preflight": {
+  "ready": false,
+  "blocked": [
+   {
+    "code": "stale_installation_identity",
+    "message": "the game folder no longer matches its profile",
+    "drift": [
+     {
+      "code": "gone",
+      "message": "no StreamingAssets/aa/Standalone folder with the style bundles was found in %USERPROFILE%\\AppData\\Local\\Temp\\fm27se-5g-ev-lvmupz87\\install"
+     }
+    ]
+   }
+  ],
+  "warnings": []
+ },
+ "live_guard": {
+  "before_equals_after": true
+ }
+}

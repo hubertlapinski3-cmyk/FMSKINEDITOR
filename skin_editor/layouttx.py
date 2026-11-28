@@ -24,9 +24,10 @@ SAFE_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.\-]{0,127}")
 
 
 class LayoutTxRefused(Exception):
-    def __init__(self, message, blocked=None, confirmations=None):
+    def __init__(self, message, blocked=None, confirmations=None, recovery=None):
         super().__init__(message)
         self.blocked, self.confirmations = blocked or [], confirmations or []
+        self.recovery = recovery or []
 
 
 def _now():
@@ -145,7 +146,11 @@ def apply(journal, package_dir, folder=None, confirmations=(), running=None):
     journal = Path(journal)
     busy = [t for t in transactions(journal) if t.get("state") in BUSY_STATES and Path(t["folder"]) == folder]
     if busy:
-        raise LayoutTxRefused("an earlier custom-layout transaction (%s, state %s) is unfinished; recover or roll it back first" % (busy[0]["tx_id"], busy[0]["state"]))
+        scan = recovery_scan(journal, folder)
+        detail = "; ".join("%s (%s): %s" % (b["tx_id"], b["state"], b["safe_action"]) for b in scan) or busy[0]["tx_id"]
+        raise LayoutTxRefused(
+            "an earlier custom-layout transaction (%s, state %s) is unfinished; recover or roll it back first: %s"
+            % (busy[0]["tx_id"], busy[0]["state"], detail), recovery=scan)
     if running and running():
         raise LayoutTxRefused("the game is running; close it first")
     pf = preflight(package_dir, folder, journal)
@@ -315,7 +320,19 @@ def recovery_scan(journal, folder=None):
     return out
 
 
-def recover(journal, tx_id, action="rollback", folder=None):
-    if action != "rollback":
-        raise LayoutTxRefused("the only recovery action is rollback")
-    return rollback(journal, tx_id, folder)
+def recover(journal, tx_id, action="rollback", folder=None, confirm=False):
+    """Recovery actions for an unfinished transaction: rollback (byte-exact, refuses a changed file),
+    restore_before (the owner's files come back even when a file changed since; asks for confirmation),
+    or mark_resolved (a person has settled the state by hand: the journal stops blocking Apply)."""
+    if action == "rollback":
+        return rollback(journal, tx_id, folder)
+    if action == "restore_before":
+        return restore_to_before(journal, tx_id, folder, confirm)
+    if action == "mark_resolved":
+        journal = Path(journal)
+        tx = _load(journal, tx_id)
+        tx["state"] = "resolved_manual"
+        tx["resolved_manual"] = {"utc": _now(), "folder_now": _snapshot(Path(folder or tx["folder"]))}
+        _save(journal, tx)
+        return {"tx_id": tx_id, "state": tx["state"]}
+    raise LayoutTxRefused("the recovery actions are rollback, restore_before or mark_resolved")

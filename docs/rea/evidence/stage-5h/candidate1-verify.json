@@ -1,0 +1,99 @@
+{
+ "token": "--pitch-tile-default-background",
+ "a_references": {
+  "count": 6,
+  "exactly_one": false,
+  "declarations": [
+   {
+    "sheet": "AlwaysAppliedStyleSheet",
+    "bundle": "ui-styles_assets_default.bundle",
+    "rule": 322,
+    "selector": ".tactics-pitch-block",
+    "property": "background-color",
+    "value": "var(--pitch-tile-default-background)",
+    "is_definition": false
+   },
+   {
+    "sheet": "AlwaysAppliedStyleSheet",
+    "bundle": "ui-styles_assets_default.bundle",
+    "rule": 2775,
+    "selector": ".layout-tile-tactics .layout-tile-base-container",
+    "property": "background-color",
+    "value": "var(--pitch-tile-default-background)",
+    "is_definition": false
+   },
+   {
+    "sheet": "AlwaysAppliedStyleSheet",
+    "bundle": "ui-styles_assets_default.bundle",
+    "rule": 3609,
+    "selector": ".set-piece-pitch-tile-widget",
+    "property": "background-color",
+    "value": "var(--pitch-tile-default-background)",
+    "is_definition": false
+   },
+   {
+    "sheet": "AlwaysAppliedStyleSheet",
+    "bundle": "ui-styles_assets_default.bundle",
+    "rule": 3610,
+    "selector": ".set-piece-pitch-tile-widget-phone",
+    "property": "background-color",
+    "value": "var(--pitch-tile-default-background)",
+    "is_definition": false
+   },
+   {
+    "sheet": "AlwaysAppliedStyleSheet",
+    "bundle": "ui-styles_assets_default.bundle",
+    "rule": 3985,
+    "selector": ".tactics-collapsable-pitch-container-with-darker-header-borderless",
+    "property": "background-color",
+    "value": "var(--pitch-tile-default-background)",
+    "is_definition": false
+   },
+   {
+    "sheet": "AlwaysAppliedStyleSheet",
+    "bundle": "ui-styles_assets_default.bundle",
+    "rule": 4018,
+    "selector": ".tactics-pitch-tile-background-colour",
+    "property": "background-color",
+    "value": "var(--pitch-tile-default-background)",
+    "is_definition": false
+   }
+  ],
+  "definitions_count": 1,
+  "definitions": [
+   {
+    "sheet": "AlwaysAppliedStyleSheet",
+    "bundle": "ui-styles_assets_default.bundle",
+    "rule": 5,
+    "selector": ":root",
+    "value": "#03614F"
+   }
+  ]
+ },
+ "b_class_authoring": {
+  "authored_count": 10,
+  "tactics_tile_authoring": [
+   {
+    "layout_id": 7071,
+    "layout": "TacticsTile_4x4",
+    "element": "tile-square-4x4",
+    "type": "Template:tile-square-4x4",
+    "local_id": -2033767256,
+    "parent_local_id": 1727694880
+   }
+  ],
+  "learned_runtime_classes_contains_class": false,
+  "verdict": "AUTHORED"
+ },
+ "c_reach_second_way": {
+  "per_layout_asset": {},
+  "total_elements": 0,
+  "assets": 0,
+  "note": "counted directly from the layout trees by walking each element's ancestor chain to a layout-tile-tactics node; layout.reach's 0 for the compound selector means unresolved, not 'no other use'"
+ },
+ "passes": {
+  "a": false,
+  "b": true,
+  "c_total": 0
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "plugin": "0.2.36-scan-nav",
+ "client": {
+  "client_w": 2560,
+  "client_h": 1440,
+  "resized": false
+ },
+ "jack_wicked": true,
+ "pick": {
+  "tab": "PlayerReport/Personal",
+  "text": "Eligibility",
+  "panels_before": [
+   "GameWorldBackground",
+   "OverviewTitleBar",
+   "SquadScreen",
+   "PlayerReport",
+   "Watermark",
+   "GameVersion"
+  ],
+  "result": "refused",
+  "refused": "the game window is not in the foreground and could not be brought there",
+  "path_log": [
+   {
+    "step": "brought the window to the front",
+    "ms": 400
+   },
+   {
+    "step": "refused",
+    "ms": 400,
+    "reason": "the game window is not in the foreground and could not be brought there"
+   }
+  ]
+ },
+ "panels_after_settle": [
+  "GameVersion",
+  "GameWorldBackground",
+  "OverviewTitleBar",
+  "PlayerReport",
+  "SquadScreen",
+  "Watermark"
+ ],
+ "capture": {
+  "label": "q13 Eligibility real click",
+  "screenshot": {
+   "file": "the Crimson workspace\\workspace\\notes\\ui-dumps\\screens\\l3-q13-Eligibility-real-click.png",
+   "state": "pending (written at the end of this frame)",
+   "ms": 1.38
+  },
+  "trees": {
+   "SquadScreen": {
+    "nodes": 8156,
+    "partial": false,
+    "grid": true
+   },
+   "PlayerReport": {
+    "nodes": 3571,
+    "partial": false,
+    "grid": true
+   }
+  }
+ },
+ "subpage_steps": [],
+ "quit": {
+  "clean": true,
+  "seconds": 6.5,
+  "leftover": [],
+  "stage": "main path: FM.UI.GlobalGameModule.ForceQuitGame(0)",
+  "restored_after": null,
+  "dialogs": [],
+  "raw_reply": {
+   "steps": [
+    "f29380 +0ms quit request accepted: main path ForceQuitGame(0), Application.Quit and the kill guard as fallbacks, fireFrame 29382"
+   ],
+   "scheduled": true,
+   "via": "force-quit",
+   "api": "main path: FM.UI.GlobalGameModule.ForceQuitGame(0)",
+   "stage": "force-quit",
+   "fallbacks": [
+    "Application.Quit()",
+    "kill+restore+hashes"
+   ],
+   "dialogs": [],
+   "frame": 29380,
+   "fireFrame": 29382,
+   "killPolicy": "ForceQuitGame(0) is the quit path. If fm.exe is still alive 15 s after it, the CALLER ends the process and then restores the Dortmund save from %USERPROFILE%\\Documents\\FMSKINSTUDIO\\scanner\\saves-clean. An Offline pipe reply never counts as a quit; only an exited process does.",
+   "note": "the reply is written before the quit runs; only an exited process counts as a quit",
+   "ms": 1.33
+  },
+  "steps": [
+   "f29380 +0ms quit request accepted: main path ForceQuitGame(0), Application.Quit and the kill guard as fallbacks, fireFrame 29382"
+  ]
+ },
+ "bepinex_step_lines": [
+  "[Info   :FM27 Crimson Inspector] [Inspector] step quit f29380 +0ms quit request accepted: main path ForceQuitGame(0), Application.Quit and the kill guard as fallbacks, fireFrame 29382",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step quit f29382 +33ms main path: ForceQuitGame(0), GlobalGameModule reachable=True",
+  "[Info   :FM27 Crimson Inspector] [Inspector] step quit f29382 +34ms calling ForceQuitGame(0)"
+ ],
+ "actions_log_tail_quit": [
+  "2026-11-21T12:23:41.021+01:00 | quit | path=- | expect=- | quit guard family-kill after ForceQuitGame/Application.Quit did not exit",
+  "2026-11-21T12:23:41.029+01:00 | quit | path=- | expect=- | quit guard kill pid 38456"
+ ]
+}

@@ -46,7 +46,7 @@ const ZONE_LABEL: Record<string, string> = {
   m_bottomRight: 'BOTTOM-RIGHT ZONE',
 }
 
-interface RuntimeCell { element_id: string; x: number; y: number; w: number; h: number; reason?: string }
+interface RuntimeCell { element_id: string; order?: number; x: number; y: number; w: number; h: number; rect?: [number, number, number, number]; reason?: string }
 
 const spaceTile = (c: any): SpaceTile => ({
   key: `${c.space}:${c.order}`, space: c.space, order: c.order, element_id: c.element_id,
@@ -231,10 +231,12 @@ export default function LayoutCanvas({ project, composition, profile, tileRev, e
       if (!h) return null
       return {
         element_id: String(h.element_id ?? item?.element_id),
+        order: typeof item?.order === 'number' ? item.order : undefined,
         x: Number(h.geometry?.x ?? item?.x),
         y: Number(h.geometry?.y ?? item?.y),
         w: Number(h.geometry?.w ?? item?.w),
         h: Number(h.geometry?.h ?? item?.h),
+        rect: Array.isArray(item?.rect) && item.rect.length === 4 ? (item.rect as [number, number, number, number]) : undefined,
         reason: typeof item?.reason === 'string' ? item.reason : undefined,
       }
     }).filter(Boolean) as RuntimeCell[]
@@ -553,7 +555,7 @@ export default function LayoutCanvas({ project, composition, profile, tileRev, e
             value={activeProfile} onChange={(e) => setProfile(e.target.value)}>
             {PROFILES.map((p) => <option key={p} value={p}>{p}</option>)}
           </select>
-          {' · '}{activeProfile === WINDOWED_PROFILE ? '2560×1440 windowed' : '2560×1440 fullscreen'} · Small · Larger · breakpoint: <b>{effectiveBpLabel}</b>
+          {' · '}{activeProfile === WINDOWED_PROFILE ? '2560×1440 windowed' : '2560×1440 fullscreen'} · Small · Larger · layout breakpoint: <b>{effectiveBpLabel}</b>
         </span>
         <span className="small dim" data-testid="layout-engine">engine: rea · {baseSource === 'game_folder' ? 'custom file base' : 'bundle base'}</span>
         {baseSource === 'game_folder' && bundleCells.length > 0 && (
@@ -579,14 +581,15 @@ export default function LayoutCanvas({ project, composition, profile, tileRev, e
             {pane === 'runtime' ? (
               <div className="layout-canvas" data-testid="layout-runtime"
                 style={{ width: Math.round(rcols * step + 24), height: Math.round(rrows * step + 24) }}>
-                {runtimeCells.map((r: any) => {
-                  const t = cells.find((c) => c.element_id === r.element_id)
+                {runtimeCells.map((r: any, idx: number) => {
+                  const t = cells.find((c) => (r.order !== undefined ? c.order === r.order && c.space === MAIN : c.element_id === r.element_id))
                   const why = t ? reason(t) : ''
                   const rw = Math.max(24, r.w * step - 8)
                   const rh = Math.max(20, r.h * step - 8)
                   const compact = rh < 38
-                  return <div key={r.element_id} className={'layout-tile runtime' + (compact ? ' compact' : '') + (why ? ' moved' : '')}
+                  return <div key={`${r.order ?? idx}:${r.element_id}`} className={'layout-tile runtime' + (compact ? ' compact' : '') + (why ? ' moved' : '')}
                     data-testid="layout-runtime-tile" data-element={r.element_id}
+                    data-rect={r.rect ? r.rect.join(',') : undefined}
                     title={`${r.element_id} · runtime x${r.x} y${r.y} ${r.w}×${r.h}${why ? ' · ' + why : ''}`}
                     style={{ left: 12 + r.x * step, top: 12 + r.y * step, width: rw, height: rh }}>
                     <span className="tile-name mono small" title={r.element_id}>{r.element_id}</span>

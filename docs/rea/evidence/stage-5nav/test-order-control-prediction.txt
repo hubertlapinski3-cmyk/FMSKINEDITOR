@@ -1,0 +1,17 @@
+Prompt 2 prediction — decisive instantiation-order control. Committed BEFORE the launch (2026-11-20).
+
+Variant B (Happiness replaces Loans in SquadComposition-Large's m_bottom, offset y4, 4x2, config 3) built from
+stock set C, with one deliberate structural omission: the Happiness element index is NOT added to
+m_instantiationOrder. Offline check: the order covers every other element exactly once, and the leaf diff against
+the valid variant B package is only the missing order entry.
+
+Launch at exactly 2560x1440 windowed, Information Display Small, Dortmund save only. Discard unless the Advice
+header is near y 122 and the grid is 16 rows. Two predictions, written before launch:
+
+1. If order is NOT required: SquadHierachy row 10, MedicalCentre row 12, **Happiness at row 14 with its texts**
+   (HAPPINESS / 0 Unhappy players / 33 squad players), **8 visible hosts**.
+2. If order IS required: SquadHierachy row 10, MedicalCentre row 12, **no Happiness, row 14 empty**,
+   **7 visible hosts**.
+
+If the game errors or the screen fails to build, record "order required (a missing entry breaks the build)"
+with the Player.log lines, then use the quit fallbacks and restore the save.

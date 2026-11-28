@@ -1,0 +1,24 @@
+== SI.Bindable.GridLayoutManager [SI.Bindable.dll] : SI.Core.ManualSingleton`1[[SI.Bindable.GridLayoutManager, SI.Bindable, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
+  prop System.String CustomCompositionDirectoryPath {get;}
+  prop SI.Translation.TranslationID m_cancelResetLayoutsButton {get;set;}
+  prop SI.Translation.TranslationID m_confirmResetLayoutsButton {get;set;}
+  prop SI.Translation.TranslationID m_confirmResetLayoutsDescription {get;set;}
+  prop SI.Translation.TranslationID m_confirmResetLayoutsTitle {get;set;}
+  prop SI.Core.OwnedEventSource m_onResetCustomLayout {get;set;}
+  prop Il2CppSystem.Action`1[SI.Bindable.Events.ResetAllCustomLayoutsEvent] m_resetAllCustomLayoutsEventCallback {get;set;}
+  method System.Void _ShowResetCustomLayoutsDialog_b__45_0(System.String _, SI.Bindable.DialogManager+DialogButtonData& _, SI.Bindable.DialogManager+DialogResult& result)
+  method System.String GetCustomGridPath(System.String fileName)
+  method System.Int32 GetDefaultBreakpoint()
+  method System.Void RegisterOnResetCustomLayout(Il2CppSystem.Object owner, Il2CppSystem.Action handler)
+  method System.Void ResetCustomLayout(SI.UI.GridComposition composition)
+  method System.Void ResetCustomLayouts()
+  method System.Void SaveCustomComposition(SI.UI.GridComposition composition)
+  method System.Void ShowResetCustomLayoutsDialog()
+  method System.Void UnregisterOnResetCustomLayout(Il2CppSystem.Action handler)
+== SI.UI.GridComposition [SI.UI.dll] : UnityEngine.ScriptableObject
+  prop System.Boolean IsCustom {get;}
+  prop System.Boolean m_isCustom {get;set;}
+  method SI.UI.GridComposition CreateCustomCopy()
+  method System.Void Reset()
+== SI.UI.GridCompositionSet [SI.UI.dll] : UnityEngine.ScriptableObject
+  method System.Void Reset()

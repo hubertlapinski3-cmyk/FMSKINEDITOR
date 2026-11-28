@@ -1,0 +1,718 @@
+{
+ "PlayerReportOverviewComposition-Large": {
+  "in_dump": 1,
+  "bundle": "ui-tileslayouts_assets_all.bundle",
+  "path_id": "3901662990989568885",
+  "bundle_name": "PlayerReportOverviewComposition-Large",
+  "diff": {
+   "only_json": [],
+   "only_bundle": [
+    "/m_GameObject",
+    "/m_Enabled",
+    "/m_Script",
+    "/m_Name",
+    "/m_axisGrowModeHorizontal",
+    "/m_axisGrowModeVertical"
+   ],
+   "differs": [
+    {
+     "path": "/m_gridComponents[0]/m_configDescriptionKeys[len]",
+     "json": 1,
+     "bundle": 0
+    },
+    {
+     "path": "/m_gridComponents[1]/m_elementID",
+     "json": "TacticalEffectiveness",
+     "bundle": "Happiness"
+    },
+    {
+     "path": "/m_gridComponents[1]/m_configDescriptionKeys[len]",
+     "json": 1,
+     "bundle": 0
+    },
+    {
+     "path": "/m_gridComponents[2]/m_configDescriptionKeys[len]",
+     "json": 1,
+     "bundle": 0
+    },
+    {
+     "path": "/m_gridComponents[3]/m_configDescriptionKeys[len]",
+     "json": 1,
+     "bundle": 0
+    },
+    {
+     "path": "/m_gridComponents[4]/m_configDescriptionKeys[len]",
+     "json": 3,
+     "bundle": 0
+    },
+    {
+     "path": "/m_gridComponents[5]/m_configDescriptionKeys[len]",
+     "json": 1,
+     "bundle": 0
+    },
+    {
+     "path": "/m_gridComponents[6]/m_configDescriptionKeys[len]",
+     "json": 1,
+     "bundle": 0
+    },
+    {
+     "path": "/m_isCustom",
+     "json": true,
+     "bundle": 0
+    }
+   ],
+   "reference": [
+    "/m_gridComponents[0]/m_configDescriptions[0]",
+    "/m_gridComponents[0]/m_gridElementConfigs[0]/Description",
+    "/m_gridComponents[0]/m_gridElementConfigs[0]/Asset",
+    "/m_gridComponents[1]/m_configDescriptions[0]",
+    "/m_gridComponents[1]/m_gridElementConfigs[0]/Description",
+    "/m_gridComponents[1]/m_gridElementConfigs[0]/Asset",
+    "/m_gridComponents[2]/m_configDescriptions[0]",
+    "/m_gridComponents[2]/m_gridElementConfigs[0]/Description",
+    "/m_gridComponents[2]/m_gridElementConfigs[0]/Asset",
+    "/m_gridComponents[3]/m_configDescriptions[0]",
+    "/m_gridComponents[3]/m_gridElementConfigs[0]/Description",
+    "/m_gridComponents[3]/m_gridElementConfigs[0]/Asset",
+    "/m_gridComponents[4]/m_configDescriptions[0]",
+    "/m_gridComponents[4]/m_configDescriptions[1]",
+    "/m_gridComponents[4]/m_configDescriptions[2]",
+    "/m_gridComponents[4]/m_gridElementConfigs[0]/Description",
+    "/m_gridComponents[4]/m_gridElementConfigs[0]/Asset",
+    "/m_gridComponents[4]/m_gridElementConfigs[1]/Description",
+    "/m_gridComponents[4]/m_gridElementConfigs[1]/Asset",
+    "/m_gridComponents[4]/m_gridElementConfigs[2]/Description",
+    "/m_gridComponents[4]/m_gridElementConfigs[2]/Asset",
+    "/m_gridComponents[5]/m_configDescriptions[0]",
+    "/m_gridComponents[5]/m_gridElementConfigs[0]/Description",
+    "/m_gridComponents[5]/m_gridElementConfigs[0]/Asset",
+    "/m_gridComponents[6]/m_configDescriptions[0]",
+    "/m_gridComponents[6]/m_gridElementConfigs[0]/Description",
+    "/m_gridComponents[6]/m_gridElementConfigs[0]/Asset",
+    "/m_gridElementSet",
+    "/m_validator",
+    "/m_editorValidator"
+   ]
+  },
+  "json_cells": [
+   [
+    "PlayerAttributesBlock",
+    {
+     "x": 0,
+     "y": 0,
+     "width": 20,
+     "height": 6
+    },
+    {
+     "x": 20,
+     "y": 6
+    },
+    {
+     "x": 100,
+     "y": 100
+    }
+   ],
+   [
+    "TacticalEffectiveness",
+    {
+     "x": 0,
+     "y": 6,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 4,
+     "y": 4
+    }
+   ],
+   [
+    "FItness",
+    {
+     "x": 2,
+     "y": 6,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 4,
+     "y": 4
+    }
+   ],
+   [
+    "PlayerForm",
+    {
+     "x": 4,
+     "y": 6,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 4,
+     "y": 4
+    }
+   ],
+   [
+    "PlayerTrainingOverview",
+    {
+     "x": 6,
+     "y": 6,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 4,
+     "y": 4
+    }
+   ],
+   [
+    "PlayerSeasonStats",
+    {
+     "x": 8,
+     "y": 6,
+     "width": 8,
+     "height": 2
+    },
+    {
+     "x": 8,
+     "y": 2
+    },
+    {
+     "x": 8,
+     "y": 4
+    }
+   ],
+   [
+    "CareerStats",
+    {
+     "x": 16,
+     "y": 6,
+     "width": 4,
+     "height": 2
+    },
+    {
+     "x": 4,
+     "y": 2
+    },
+    {
+     "x": 4,
+     "y": 4
+    }
+   ]
+  ],
+  "bundle_cells": [
+   [
+    "PlayerAttributesBlock",
+    {
+     "x": 0,
+     "y": 0,
+     "width": 20,
+     "height": 6
+    },
+    {
+     "x": 20,
+     "y": 6
+    },
+    {
+     "x": 100,
+     "y": 100
+    }
+   ],
+   [
+    "Happiness",
+    {
+     "x": 0,
+     "y": 6,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 4,
+     "y": 4
+    }
+   ],
+   [
+    "FItness",
+    {
+     "x": 2,
+     "y": 6,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 4,
+     "y": 4
+    }
+   ],
+   [
+    "PlayerForm",
+    {
+     "x": 4,
+     "y": 6,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 4,
+     "y": 4
+    }
+   ],
+   [
+    "PlayerTrainingOverview",
+    {
+     "x": 6,
+     "y": 6,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 4,
+     "y": 4
+    }
+   ],
+   [
+    "PlayerSeasonStats",
+    {
+     "x": 8,
+     "y": 6,
+     "width": 8,
+     "height": 2
+    },
+    {
+     "x": 8,
+     "y": 2
+    },
+    {
+     "x": 8,
+     "y": 4
+    }
+   ],
+   [
+    "CareerStats",
+    {
+     "x": 16,
+     "y": 6,
+     "width": 4,
+     "height": 2
+    },
+    {
+     "x": 4,
+     "y": 2
+    },
+    {
+     "x": 4,
+     "y": 4
+    }
+   ]
+  ],
+  "json_slices": {
+   "m_contentModeX": 0,
+   "m_contentModeY": 0,
+   "m_overrideSlicesOrder": false,
+   "m_instantiationOrder": 8,
+   "m_topLeft": 0,
+   "m_top": 0,
+   "m_topRight": 0,
+   "m_left": 0,
+   "m_right": 0,
+   "m_bottomLeft": 0,
+   "m_bottom": 0,
+   "m_bottomRight": 0
+  },
+  "bundle_slices": {
+   "m_contentModeX": 0,
+   "m_contentModeY": 0,
+   "m_overrideSlicesOrder": 0,
+   "m_instantiationOrder": 8,
+   "m_topLeft": 0,
+   "m_top": 0,
+   "m_topRight": 0,
+   "m_left": 0,
+   "m_right": 0,
+   "m_bottomLeft": 0,
+   "m_bottom": 0,
+   "m_bottomRight": 0
+  },
+  "json_order": [
+   3,
+   4,
+   1,
+   6,
+   0,
+   2,
+   5,
+   7
+  ],
+  "bundle_order": [
+   3,
+   4,
+   1,
+   6,
+   0,
+   2,
+   5,
+   7
+  ],
+  "json_bindings": [
+   "CareerStats",
+   "Discipline",
+   "FItness",
+   "Happiness",
+   "PlayerAttributesBlock",
+   "PlayerForm",
+   "PlayerSeasonStats",
+   "PlayerTrainingOverview"
+  ],
+  "bundle_bindings": [
+   "CareerStats",
+   "Discipline",
+   "FItness",
+   "Happiness",
+   "PlayerAttributesBlock",
+   "PlayerForm",
+   "PlayerSeasonStats",
+   "PlayerTrainingOverview"
+  ],
+  "top": {
+   "m_gridBreakpoint": [
+    3,
+    3
+   ],
+   "m_reflowMode": [
+    0,
+    0
+   ],
+   "m_layoutMode": [
+    0,
+    0
+   ],
+   "m_isCustom": [
+    true,
+    0
+   ],
+   "m_compositionVersion": [
+    1,
+    1
+   ]
+  }
+ },
+ "CompetitionStagesBottomTileComposition": {
+  "in_dump": 1,
+  "bundle": "ui-tileslayouts_assets_all.bundle",
+  "path_id": "-7609517545071202070",
+  "bundle_name": "CompetitionStagesBottomTileComposition",
+  "diff": {
+   "only_json": [],
+   "only_bundle": [
+    "/m_GameObject",
+    "/m_Enabled",
+    "/m_Script",
+    "/m_Name",
+    "/m_axisGrowModeHorizontal",
+    "/m_axisGrowModeVertical"
+   ],
+   "differs": [
+    {
+     "path": "/m_gridComponents[0]/m_configDescriptionKeys[len]",
+     "json": 1,
+     "bundle": 0
+    },
+    {
+     "path": "/m_gridComponents[1]/m_configDescriptionKeys[len]",
+     "json": 1,
+     "bundle": 0
+    },
+    {
+     "path": "/m_gridComponents[2]/m_configDescriptionKeys[len]",
+     "json": 1,
+     "bundle": 0
+    },
+    {
+     "path": "/m_gridComponents[3]/m_elementID",
+     "json": "SeasonPreview",
+     "bundle": "CompetitionSiteAboutRules"
+    },
+    {
+     "path": "/m_gridComponents[3]/m_configDescriptionKeys[len]",
+     "json": 1,
+     "bundle": 0
+    },
+    {
+     "path": "/m_isCustom",
+     "json": true,
+     "bundle": 0
+    }
+   ],
+   "reference": [
+    "/m_gridComponents[0]/m_configDescriptions[0]",
+    "/m_gridComponents[0]/m_gridElementConfigs[0]/Description",
+    "/m_gridComponents[0]/m_gridElementConfigs[0]/Asset",
+    "/m_gridComponents[1]/m_configDescriptions[0]",
+    "/m_gridComponents[1]/m_gridElementConfigs[0]/Description",
+    "/m_gridComponents[1]/m_gridElementConfigs[0]/Asset",
+    "/m_gridComponents[2]/m_configDescriptions[0]",
+    "/m_gridComponents[2]/m_gridElementConfigs[0]/Description",
+    "/m_gridComponents[2]/m_gridElementConfigs[0]/Asset",
+    "/m_gridComponents[3]/m_configDescriptions[0]",
+    "/m_gridComponents[3]/m_gridElementConfigs[0]/Description",
+    "/m_gridComponents[3]/m_gridElementConfigs[0]/Asset",
+    "/m_gridElementSet",
+    "/m_validator",
+    "/m_editorValidator"
+   ]
+  },
+  "json_cells": [
+   [
+    "PlayerStats",
+    {
+     "x": 2,
+     "y": 0,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 0,
+     "y": 0
+    }
+   ],
+   [
+    "TeamStats",
+    {
+     "x": 0,
+     "y": 0,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 0,
+     "y": 0
+    }
+   ],
+   [
+    "CompetitionSiteInsAndOuts",
+    {
+     "x": 8,
+     "y": 0,
+     "width": 4,
+     "height": 2
+    },
+    {
+     "x": 4,
+     "y": 2
+    },
+    {
+     "x": 0,
+     "y": 0
+    }
+   ],
+   [
+    "SeasonPreview",
+    {
+     "x": 12,
+     "y": 0,
+     "width": 4,
+     "height": 2
+    },
+    {
+     "x": 4,
+     "y": 2
+    },
+    {
+     "x": 0,
+     "y": 0
+    }
+   ]
+  ],
+  "bundle_cells": [
+   [
+    "PlayerStats",
+    {
+     "x": 2,
+     "y": 0,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 0,
+     "y": 0
+    }
+   ],
+   [
+    "TeamStats",
+    {
+     "x": 0,
+     "y": 0,
+     "width": 2,
+     "height": 2
+    },
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 0,
+     "y": 0
+    }
+   ],
+   [
+    "CompetitionSiteInsAndOuts",
+    {
+     "x": 8,
+     "y": 0,
+     "width": 4,
+     "height": 2
+    },
+    {
+     "x": 4,
+     "y": 2
+    },
+    {
+     "x": 0,
+     "y": 0
+    }
+   ],
+   [
+    "CompetitionSiteAboutRules",
+    {
+     "x": 12,
+     "y": 0,
+     "width": 4,
+     "height": 2
+    },
+    {
+     "x": 4,
+     "y": 2
+    },
+    {
+     "x": 0,
+     "y": 0
+    }
+   ]
+  ],
+  "json_slices": {
+   "m_contentModeX": 0,
+   "m_contentModeY": 0,
+   "m_overrideSlicesOrder": false,
+   "m_instantiationOrder": 8,
+   "m_topLeft": 0,
+   "m_top": 0,
+   "m_topRight": 0,
+   "m_left": 0,
+   "m_right": 0,
+   "m_bottomLeft": 0,
+   "m_bottom": 0,
+   "m_bottomRight": 0
+  },
+  "bundle_slices": {
+   "m_contentModeX": 0,
+   "m_contentModeY": 0,
+   "m_overrideSlicesOrder": 0,
+   "m_instantiationOrder": 8,
+   "m_topLeft": 0,
+   "m_top": 0,
+   "m_topRight": 0,
+   "m_left": 0,
+   "m_right": 0,
+   "m_bottomLeft": 0,
+   "m_bottom": 0,
+   "m_bottomRight": 0
+  },
+  "json_order": [
+   3,
+   4,
+   1,
+   6,
+   0,
+   2,
+   5,
+   7
+  ],
+  "bundle_order": [
+   3,
+   4,
+   1,
+   6,
+   0,
+   2,
+   5,
+   7
+  ],
+  "json_bindings": [
+   "CompetitionSiteAboutRules",
+   "CompetitionSiteInsAndOuts",
+   "PlayerStats",
+   "TeamStats"
+  ],
+  "bundle_bindings": [
+   "CompetitionSiteAboutRules",
+   "CompetitionSiteInsAndOuts",
+   "PlayerStats",
+   "TeamStats"
+  ],
+  "top": {
+   "m_gridBreakpoint": [
+    3,
+    3
+   ],
+   "m_reflowMode": [
+    0,
+    0
+   ],
+   "m_layoutMode": [
+    0,
+    0
+   ],
+   "m_isCustom": [
+    true,
+    0
+   ],
+   "m_compositionVersion": [
+    1,
+    1
+   ]
+  }
+ }
+}

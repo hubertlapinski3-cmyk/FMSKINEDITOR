@@ -1,0 +1,101 @@
+{
+ "observed_on": "2026-11-16",
+ "method": "fm_find by element name through the inspector (plugin 0.2.2, game 27.0.1.2503222) on the owner's save; the owner opened each screen; no value was changed",
+ "present": [
+  {
+   "element": "average-positions-frame",
+   "screen": "AveragePositionsCard",
+   "live_classes": "tile-states-pass-maps.block"
+  },
+  {
+   "element": "average-position-visuals-frame",
+   "screen": "AveragePositionsCard",
+   "live_classes": "sibutton-background-colour"
+  },
+  {
+   "element": "thershold-edit-box",
+   "screen": "InterfaceColoursPreferencesCard",
+   "instances": 8,
+   "how": "cog > Preferences > Interface > Colours"
+  }
+ ],
+ "not_instantiated_on_the_screen_as_opened": [
+  {
+   "element": "base-details-tab-changed-icon",
+   "screen": "ContractNegotiationTool",
+   "seen": "contract terms step (Bonuses & Clauses present), negotiation in progress"
+  },
+  {
+   "element": "bonuses-tab-changed-icon",
+   "screen": "ContractNegotiationTool",
+   "seen": "same"
+  },
+  {
+   "element": "FrameCompensationWarning",
+   "screen": "ContractBreakdownTool",
+   "seen": "staff contract view; parent SIVisible compensation-warning-visible exists and is hidden"
+  },
+  {
+   "element": "AdditionalFundsValue",
+   "screen": "BudgetAdjustmentDialog",
+   "seen": "dialog titled Budget Adjustment opened from Club > Finances > Adjust Transfer Budget"
+  },
+  {
+   "element": "AvgWageValue",
+   "screen": "BudgetAdjustmentDialog",
+   "seen": "same"
+  },
+  {
+   "element": "textbox",
+   "screen": "Data Hub",
+   "seen": "Tactics > Data Hub default view"
+  },
+  {
+   "element": "oop-chance-circle",
+   "screen": "Data Hub",
+   "seen": "same"
+  },
+  {
+   "element": "oop-formationused-circle",
+   "screen": "Data Hub",
+   "seen": "same"
+  },
+  {
+   "element": "MessagesListSwitch",
+   "screen": "MessagesScreen",
+   "seen": "Portal default view"
+  },
+  {
+   "element": "SenderArea",
+   "screen": "MessagesScreen",
+   "seen": "Portal default view (checked twice)"
+  },
+  {
+   "element": "UnreadMessagesDot",
+   "screen": "PortalScreen",
+   "seen": "Portal default view"
+  }
+ ],
+ "excluded_without_testing": [
+  {
+   "element": "servers",
+   "screen": "OnlineLobbyBrowser",
+   "reason": "online state"
+  },
+  {
+   "element": "ContinentTabs",
+   "screen": "AddNationsModal",
+   "reason": "not opened; probably a new-game flow"
+  }
+ ],
+ "finding": "Of the elements checked so far, 3 were present (2 screens) and 12 were not instantiated in the default state of an ordinary screen. Offline eligibility (C1 to C6) predicts presence poorly; run-time presence needs its own criterion (C7).",
+ "present_but_unusable": [
+  {
+   "element": "data_display-chart-stacked-bar-chart-bar",
+   "screen": "ClubSupportersCard",
+   "seen": "Club > Supporters",
+   "why": "6 same-named instances in one layout, each with different run-time classes (chart-category-indicator-supporters-*); fixed by tightening C1 (name once inside its layout)"
+  }
+ ],
+ "eligible_pool_finding": "`atlas_select.py --eligible` on 13 ordinary screens (SquadScreen, TacticalPlannerTool, PortalScreen, CalendarTool, TrainingScreen, SquadDepthCard, SquadNumbersTool, TacticsFeedbackCard, TacticsEvaluationCard, MatchPreparationCard, SquadInformationCard, SquadHappinessTool, PortalMessagesTool) found 2 eligible elements in total (1 on PortalScreen, 1 on SquadDepthCard): ordinary screens reuse element names across layouts, so C1 leaves almost none."
+}

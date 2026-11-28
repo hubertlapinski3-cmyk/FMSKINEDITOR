@@ -58,6 +58,8 @@ class ProjectProblem(ValueError):
 def folder(ws, name):
     if not project_mod.NAME_RE.fullmatch(name):
         raise ValueError("bad project name")
+    if str(name).strip().lower() in ("true", "false", "null", "undefined", "none"):
+        raise ValueError("bad project name: %r looks like a boolean/null literal (a coercion bug upstream)" % name)
     return ws.projects / name
 
 
@@ -482,9 +484,11 @@ def import_native_skin(ws, src, name):
     for s in sheets:
         if not (src / s).is_file():
             raise FileNotFoundError("sheet listed in skin.json is missing: %s" % s)
+    from . import ussdiag
+    ordered, missing_imports = ussdiag.resolve_skin(src, manifest_sheets=sheets)   # @import chains resolved, load order
     taken = {"tokens.uss", "rules.uss", "images.uss"}       # the names the native export writes itself: an imported sheet of that name (a skin this Studio saved) is renamed, or its export collides (found by S7's round trip)
     sheet_dest = {}                                          # source sheet (posix, relative) -> styles/<name>.uss
-    for s in sheets:
+    for s, _text in ordered:
         s = s.replace("\\", "/")
         sheet_dest[s] = "styles/" + _unique(taken, Path(s).name)
     asset_taken, asset_dest = set(), {}                      # absolute source file -> project path
@@ -496,6 +500,10 @@ def import_native_skin(ws, src, name):
     texts = {}
     for s, dest in sheet_dest.items():
         sdir = (src / s).parent
+        raw = (src / s).read_text(encoding="utf-8-sig")
+        # @import chains were resolved into sheet entries above; drop the directives so the copied sheets are flat
+        nl = "\n" if raw.endswith("\n") else ""
+        raw = "\n".join(l for l in raw.splitlines() if not re.match(r"\s*@import\s", l)) + nl
         def fix(m, sdir=sdir, s=s):
             u = m.group(2).strip()
             if re.match(r"^(?:[a-z][a-z0-9+.-]*:|/)", u, re.I):
@@ -505,7 +513,7 @@ def import_native_skin(ws, src, name):
                 notes.append("%s: url(%s) points at a file that is not in the skin folder; left as it was" % (s, u))
                 return m.group(0)
             return 'url("../%s")' % asset_dest[target]
-        texts[dest] = URL_RE.sub(fix, (src / s).read_text(encoding="utf-8-sig"))
+        texts[dest] = URL_RE.sub(fix, raw)
     p = project_mod.new(name)
     p["options"]["output"] = "native"
     p["native_sheets"] = list(sheet_dest.values())

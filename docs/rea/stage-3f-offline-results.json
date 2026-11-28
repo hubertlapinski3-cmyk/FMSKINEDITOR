@@ -1,0 +1,176 @@
+{
+  "header_src": {
+    "signature": "UnityFS",
+    "format": 8,
+    "revision": "6000.3.18f1-custom",
+    "size": 933527,
+    "directory_comp": 172,
+    "directory_uncomp": 311,
+    "flags": 579
+  },
+  "header_out": {
+    "signature": "UnityFS",
+    "format": 8,
+    "revision": "6000.3.18f1-custom",
+    "size": 941546,
+    "directory_comp": 175,
+    "directory_uncomp": 311,
+    "flags": 579
+  },
+  "sizes": [
+    933527,
+    941546
+  ],
+  "sha256": [
+    "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "9420942fee00dbf9852cc1def96933ed3787aadf41ad2af4623065fb10bcaa84"
+  ],
+  "byte_identical_overall": false,
+  "object_count": [
+    4198,
+    4198
+  ],
+  "path_id_sets_equal": true,
+  "types_equal": true,
+  "objects_with_differing_raw_bytes": [
+    "-8744014289983900540"
+  ],
+  "differing_objects_exactly_the_expected": true,
+  "cab": [
+    "CAB-ee9fb57ee732c9abd565f5c4171f2bad",
+    "CAB-ee9fb57ee732c9abd565f5c4171f2bad"
+  ],
+  "externals_equal": true,
+  "assetbundle_object_equal": true,
+  "container_entries": 4197,
+  "dependencies_equal": true,
+  "pptr_totals": [
+    41079,
+    41079
+  ],
+  "objects_with_pptr_mismatch": 0,
+  "deserialisation_errors_out": [],
+  "uncompressed_crc32": [
+    "3949995c",
+    "bb1e5719"
+  ],
+  "changed": true,
+  "notes": [
+    "2 cell position(s) in 1 composition(s)"
+  ],
+  "touched_path_ids": [
+    "-8744014289983900540"
+  ],
+  "only_the_two_y_leaves_changed": true,
+  "leaf_differences_src_vs_out": [
+    "/m_gridComponents[0]/m_location/y",
+    "/m_gridComponents[1]/m_location/y"
+  ],
+  "cells_before": {
+    "Training": {
+      "x": 12,
+      "y": 4,
+      "width": 4,
+      "height": 2
+    },
+    "Atmosphere": {
+      "x": 12,
+      "y": 6,
+      "width": 4,
+      "height": 2
+    },
+    "Tactics": {
+      "x": 12,
+      "y": 0,
+      "width": 4,
+      "height": 4
+    },
+    "HumanActionsControlPanelBlock": {
+      "x": 0,
+      "y": 0,
+      "width": 12,
+      "height": 1
+    },
+    "FirstTeamOverview": {
+      "x": 0,
+      "y": 1,
+      "width": 12,
+      "height": 7
+    }
+  },
+  "cells_after": {
+    "Training": {
+      "x": 12,
+      "y": 6,
+      "width": 4,
+      "height": 2
+    },
+    "Atmosphere": {
+      "x": 12,
+      "y": 4,
+      "width": 4,
+      "height": 2
+    },
+    "Tactics": {
+      "x": 12,
+      "y": 0,
+      "width": 4,
+      "height": 4
+    },
+    "HumanActionsControlPanelBlock": {
+      "x": 0,
+      "y": 0,
+      "width": 12,
+      "height": 1
+    },
+    "FirstTeamOverview": {
+      "x": 0,
+      "y": 1,
+      "width": 12,
+      "height": 7
+    }
+  },
+  "overlaps_before": [],
+  "overlaps_after": [],
+  "dimensions_unchanged": true,
+  "tiles_check_ops": [],
+  "composition_set_raw_equal": true,
+  "other_compositions_and_all_other_objects_raw_equal": true,
+  "catalog_crc_set_c": "3949995c",
+  "output_crc_equals_catalog_crc": false,
+  "source_bundle": {
+    "file": "ui-tileslayouts_assets_all.bundle",
+    "cab": "CAB-ee9fb57ee732c9abd565f5c4171f2bad",
+    "sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "size": 933527,
+    "uncompressed_crc32": "3949995c"
+  },
+  "output_bundle": {
+    "path": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\stage3f-test-bundles\\composition-swap\\ui-tileslayouts_assets_all.bundle",
+    "sha256": "9420942fee00dbf9852cc1def96933ed3787aadf41ad2af4623065fb10bcaa84",
+    "size": 941546,
+    "uncompressed_crc32": "bb1e5719"
+  },
+  "independent_recheck_of_durable_copy": {
+    "sha256": "9420942fee00dbf9852cc1def96933ed3787aadf41ad2af4623065fb10bcaa84",
+    "uncompressed_crc32": "bb1e5719",
+    "matches_run": true
+  },
+  "game_files_untouched": {
+    "installed_target_sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+    "equals_original": true,
+    "installed_catalog_sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d",
+    "equals_set_c_catalog": true,
+    "archived_set_c_bundle_unchanged": true
+  },
+  "stage": "3F",
+  "runtime_test": "not run; not approved",
+  "predicted_geometry_if_loaded_at_1440x900_windowed_large": {
+    "basis": "Stage 3E baseline: grid top y=108.1, row pitch 82.0",
+    "Atmosphere_y": 436.1,
+    "Training_y": 600.1,
+    "Tactics_y": 108.1,
+    "note": "heights 148 each; Atmosphere would sit directly under Tactics, Training below it; prediction only"
+  },
+  "catalog_note": "catalog.bin not touched in this stage; output CRC bb1e5719 differs from the set-C catalog CRC 3949995c, so the same CRC-mismatch/retry situation as Stage 3E applies"
+}

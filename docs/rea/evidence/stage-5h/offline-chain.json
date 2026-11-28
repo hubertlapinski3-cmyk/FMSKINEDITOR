@@ -1,0 +1,132 @@
+{
+ "scratch": {
+  "root": "%USERPROFILE%\\AppData\\Local\\Temp\\fm27se-5h-cjz5u87p\\scratch-install",
+  "profile": {
+   "install_id": "f08318ed33ed00a2",
+   "game_build": "27.1.0.2505117",
+   "catalog_sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d",
+   "catalog_hash_sha256": "da9456cc6a92f7e35c05b08715c03073427681ffab5ca4363deb37809a5aa092",
+   "manifest_dat_sha256": "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab"
+  },
+  "files_hashed": 541,
+  "identity_files": [
+   "fm_Data/manifest.dat",
+   "fm_Data/StreamingAssets/aa/catalog.bin",
+   "fm_Data/StreamingAssets/aa/catalog.hash",
+   "fm_Data/StreamingAssets/aa/settings.json",
+   "fm_Data/StreamingAssets/aa/StandaloneWindows64/*.bundle (all aa files)"
+  ]
+ },
+ "build_operation": {
+  "gate_valid": true,
+  "kind": "MoveNode",
+  "refused": null
+ },
+ "session_reload": {
+  "operations": 1,
+  "same_ids": true,
+  "applied": 1
+ },
+ "build": {
+  "cell_ok": true,
+  "targets": [
+   "ui-tileslayouts_assets_all.bundle"
+  ],
+  "bundles": {
+   "ui-tileslayouts_assets_all.bundle": "d78d8b3fc3594b94715843d50c618503c91b3e8aa1d0f49d741fd93c0ce39565"
+  },
+  "blocked": null
+ },
+ "preflight": {
+  "ready": true,
+  "blocked": [],
+  "required_confirmations": [
+   "catalog_crc_mismatch"
+  ],
+  "warnings": [
+   {
+    "code": "catalog_crc_mismatch",
+    "rel_path": "ui-tileslayouts_assets_all.bundle",
+    "message": "the catalog record for ui-tileslayouts_assets_all.bundle holds the ORIGINAL CRC; Unity will log a mismatch for the installed file. the catalog is never patched: Unity logs a CRC mismatch for this file and, in the one tested build and scenario (27.1.0.2505117, one composition edit, Stage 3G), still loaded the modified bundle - observed, not guaranteed; the exact retry path was not observed"
+   }
+  ]
+ },
+ "apply": {
+  "tx_id": "20261118T212028Z-e969d2f0",
+  "state": "completed",
+  "confirmations": [
+   "catalog_crc_mismatch"
+  ],
+  "installed_match_package": true,
+  "installed": {
+   "ui-tileslayouts_assets_all.bundle": "d78d8b3fc3594b94715843d50c618503c91b3e8aa1d0f49d741fd93c0ce39565"
+  }
+ },
+ "rollback": {
+  "state": "rolled_back",
+  "byte_identical": true,
+  "files_compared": 541
+ },
+ "recovery_scan": {
+  "transactions": {
+   "install_id": "f08318ed33ed00a2",
+   "transactions": []
+  }
+ },
+ "interrupted": {
+  "recovery_scan": {
+   "tx_id": "20261118T212031Z-8dc580c0",
+   "state": "installing",
+   "package_dir": "%USERPROFILE%\\AppData\\Local\\Temp\\fm27se-5h-cjz5u87p\\build",
+   "error": null,
+   "ops": 1,
+   "replaced": 0,
+   "safe_actions": [
+    "rollback",
+    "resume"
+   ],
+   "recommendation": "rollback",
+   "conflicts": [],
+   "note": "nothing was modified by this scan; resume or rollback is an explicit recover action"
+  },
+  "recoverable": true,
+  "recommendation": "rollback",
+  "recovered": "rolled_back",
+  "restored_byte_identical": true,
+  "diff": {
+   "extra": [],
+   "missing": [],
+   "changed": []
+  }
+ },
+ "changed_catalog_hash": {
+  "ready": false,
+  "blocked": [
+   {
+    "code": "stale_installation_identity",
+    "message": "the game folder no longer matches its profile",
+    "drift": [
+     {
+      "code": "catalog_hash_sha256_changed",
+      "message": "catalog_hash_sha256 changed (da9456cc6a92f7e35c05b08715c03073427681ffab5ca4363deb37809a5aa092 -> 84e0c0eafaa95a34c293f278ac52e45ce537bab5e752a00e6959a13ae103b65a)"
+     }
+    ]
+   }
+  ]
+ },
+ "changed_target": {
+  "ready": false,
+  "blocked": [
+   {
+    "code": "changed_target",
+    "message": "ui-tileslayouts_assets_all.bundle in the game folder is not the stock file, not a file this app installed, and not this package's output; it was changed by something else",
+    "rel_path": "ui-tileslayouts_assets_all.bundle",
+    "confirmation": "changed_target"
+   }
+  ]
+ },
+ "final_guard": {
+  "restored_to_baseline": true,
+  "live_workspace_untouched": true
+ }
+}

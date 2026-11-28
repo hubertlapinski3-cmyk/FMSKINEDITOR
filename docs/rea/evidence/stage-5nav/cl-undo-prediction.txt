@@ -1,0 +1,10 @@
+CL part C prediction (written before the launch). The custom-layout file PlayerReportOverviewComposition-Large is absent (moved to the backup area, restored afterwards), game stock. The game uses the bundle's layout: Happiness is in the first slot, columns 0, 4, 8, 12, 16, 24. Rects in UI units.
+
+grid 30 cols x 13 rows, content rect [15.6, 273.4, 2468.8, 1074.2]
+PlayerAttributesBlock      col  0 row  0  rect [27.6, 285.4, 2444, 804]
+Happiness                  col  0 row 10  rect [27.6, 1105.4, 312, 230]
+FItness                    col  4 row 10  rect [355.6, 1105.4, 312, 230]
+PlayerForm                 col  8 row 10  rect [683.6, 1105.4, 312, 230]
+PlayerTrainingOverview     col 12 row 10  rect [1011.6, 1105.4, 312, 230]
+PlayerSeasonStats          col 16 row 10  rect [1339.6, 1105.4, 640, 230]
+CareerStats                col 24 row 10  rect [1995.6, 1105.4, 312, 230]

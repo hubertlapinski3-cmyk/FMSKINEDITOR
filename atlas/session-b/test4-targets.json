@@ -1,0 +1,18 @@
+{
+ "committed_before": "any hover observation was captured or any join computed",
+ "committed_on": "2026-11-16",
+ "note": "Targets are chosen from elements seen live with the inspector (plugin 0.2.2) on the owner's save, not from the offline picker. Sources are hypotheses (contract section 6) and are decided by the plugin's observations, never by these notes.",
+ "targets": [
+  {"n": 1, "property": "SIGradient end colour on Tactics (#20665A -> #036150)", "hypothesis": "code",
+   "element": "SIGradient.sigradient.frame-tactics-nav-menu (no name)", "screen": "Tactics > Overview, the teal header band (Team Shape / Team Instructions)",
+   "seen_live": "fm_get_styles on this element read component startColour #20665A, endColour #036150, useCustomStyles false", "css_property": "--end-colour / SIGradient end colour"},
+  {"n": 2, "property": "defender position chip fill", "hypothesis": "none (determined by experiment)",
+   "element": "the chip showing 'D (C)' in the first table column (Pkd) of the first defender row on Tactics > Overview (text element SIText#StartingXI inside the chip)", "screen": "Tactics > Overview", "seen_live": "visible text 'D (C)' found by fm_find; chip is teal in the screenshot", "css_property": "background-color of the chip element"},
+  {"n": 3, "property": "one rich-text colour tag", "hypothesis": "markup",
+   "element": "SIText#SIText_headlinesubtitle holding \"Ligue 1 McDonald's\" on the Portal > Overview news tile", "screen": "Portal > Overview (news tile)", "seen_live": "text = <color=\"#FFFFFF\"><link=\"0\"><style=\"Norml\">Ligue 1 McDonald's</style></link></color> (one complete tag in one string)", "css_property": "color (the tag's colour)"},
+  {"n": 4, "property": "one position chip", "hypothesis": "code",
+   "element": "the chip showing 'GK' in the first table column (Pkd) of the first row on Tactics > Overview", "screen": "Tactics > Overview", "seen_live": "visible in the screenshot at the top of the Pkd column", "css_property": "background-color of the chip element"},
+  {"n": 5, "property": "one inline layout style", "hypothesis": "inline",
+   "element": "SELECTION RULE (no element named yet): of the observations the plugin captures, the first one in capture order whose captured inline style holds a property that the element's own layout also stores inline", "screen": "any", "seen_live": "not yet; no inline-bearing element has been identified live (fm_get_styles on the Tactics gradient showed inline {})", "css_property": "the inline property found"}
+ ]
+}

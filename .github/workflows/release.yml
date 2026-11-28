@@ -101,8 +101,11 @@ jobs:
           releaseName: FM Skin Studio ${{ github.ref_name }}
           releaseBody: ${{ env.RELEASE_NOTES }}
           releaseDraft: false
-          prerelease: false
-          includeUpdaterJson: true
+          # a release-candidate tag (-rc) must NEVER become the latest release: the published rc is marked
+          # pre-release and latest.json is left pointing at the last stable version, so 1.5.1 users are
+          # not auto-updated onto a release candidate by the updater.
+          prerelease: ${{ contains(github.ref_name, '-rc') }}
+          includeUpdaterJson: ${{ !contains(github.ref_name, '-rc') }}
           args: --config src-tauri/tauri.release.conf.json
 
       # The calibration report ships alongside the installer as release assets (it is not part of the update feed).

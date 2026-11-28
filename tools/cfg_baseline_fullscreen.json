@@ -1,0 +1,25 @@
+{
+  "Enabled": "true",
+  "Styles": "false",
+  "Sources": "false",
+  "Transitions": "false",
+  "Bindings": "false",
+  "FrameBudgetMs": "8",
+  "MaxSeconds": "90",
+  "MaxFrames": "6000",
+  "DumpFolder": "the Crimson workspace\\workspace\\notes\\ui-dumps",
+  "MainThreadBudgetMs": "40",
+  "AllowActions": "true",
+  "RecordClicks": "true",
+  "ClickLogFolder": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\rea-game-derived\\clicks",
+  "registry": {
+    "Screenmanager Fullscreen mode_h3630240806": 1,
+    "WindowedModeKey_h125218972": 0,
+    "WindowModeEnabled_h218053519": 0,
+    "SelectedResolution_h1589481762": "{\"Width\":2560,\"Height\":1440}",
+    "SelectedResolutionKey_h2435948501": "{\"Width\":2560,\"Height\":1440}",
+    "AdaptiveScalingLevelIndex_h4144025162": 0,
+    "AdaptiveScalingLevelIndexMatch_h2394026521": 2,
+    "TextScaling_h390065477": 120
+  }
+}

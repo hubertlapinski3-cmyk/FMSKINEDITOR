@@ -30,11 +30,11 @@ class NoLiveGamePath(unittest.TestCase):
 
     def test_the_scan_sees_the_files_it_is_meant_to_scan(self):
         names = {p.name for p in files()}
-        self.assertTrue({"gamebuild.py", "freeze_engine.py", "test_uxml.py"} <= names)
+        self.assertTrue({"gamebuild.py", "engine_entry.py", "test_uxml.py"} <= names)
         parts = ["Program Files (x86)", "Steam", "steamapps", "common", "Football Manager 27"]
         self.assertTrue(LIVE.search("C:\\" + "\\".join(parts) + "\\fm_Data"))
         self.assertTrue(LIVE.search("c:/" + "/".join(parts).lower()))
-        self.assertFalse(LIVE.search("C:\\example\\FM\\bundle-sets"))
+        self.assertFalse(LIVE.search("%USERPROFILE%\\Documents\\FMSKINSTUDIO\\bundle-sets-20261117"))
 
 
 if __name__ == "__main__":

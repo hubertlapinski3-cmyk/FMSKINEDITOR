@@ -1,0 +1,18 @@
+{
+ "composition": "SquadComposition-Standard",
+ "size": [
+  1440,
+  900
+ ],
+ "setting": "Large UI",
+ "stats": {
+  "visible_colour_nodes": 42,
+  "non_token_sources": 1,
+  "literal_occurrence_once_among_visible": 0,
+  "candidates": 0,
+  "note": "a declaration is a candidate only when its computed source is a literal rule in AlwaysAppliedStyleSheet with no token chain, the node has no runtime classes and is not a SIGradient child, and the literal occurs in exactly one declaration across all non-skipped sheets"
+ },
+ "literal_occurrences": {},
+ "candidates": [],
+ "note": "only declarations whose literal colour occurs ONCE across all non-skipped sheets; a literal swap then has exactly one hit"
+}

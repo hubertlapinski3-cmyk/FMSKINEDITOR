@@ -1,0 +1,35 @@
+{
+ "verified_on": "2026-11-16",
+ "reachable": [
+  {
+   "screen": "AveragePositionsCard",
+   "how": "opened by the owner on the Dortmund save (player average-position map); elements seen present with the inspector"
+  },
+  {
+   "screen": "InterfaceColoursPreferencesCard",
+   "how": "cog > Preferences > Interface > Colours; element seen present (8 instances)"
+  }
+ ],
+ "excluded": [
+  {
+   "screen": "OnlineLobbyBrowser",
+   "reason": "online state"
+  },
+  {
+   "screen": "AddNationsModal",
+   "reason": "not opened; probably a new-game flow"
+  },
+  {
+   "screen": "ContractNegotiationTool",
+   "reason": "needs a live negotiation; the changed-icons are not instantiated on the terms step"
+  },
+  {
+   "screen": "BudgetAdjustmentDialog",
+   "reason": "dialog opened; its two fields are not instantiated"
+  },
+  {
+   "screen": "ContractBreakdownTool",
+   "reason": "staff contract view opened; the warning frame is not instantiated"
+  }
+ ]
+}

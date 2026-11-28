@@ -1,0 +1,15 @@
+{
+ "roots": [
+  "%USERPROFILE%\\Documents\\Sports Interactive\\Football Manager 27",
+  "%USERPROFILE%\\AppData\\Local\\Sports Interactive\\Football Manager 27"
+ ],
+ "files_scanned": 686022,
+ "skipped": {
+  "save_files": 17,
+  "over_5MB": 19,
+  "unreadable": 0
+ },
+ "unreadable_by_folder": {},
+ "unreadable_samples": {},
+ "hits": []
+}

@@ -1,0 +1,24 @@
+Profile edit 1 predictions (written before the run). Edit: FItness m_maxSize 4x4 -> 6x4 on PlayerReportOverviewComposition-Large. Rects are UI units (x, y, w, h).
+Source of the numbers: skin_editor.render.preview.profile_hosts (the J4 expanding layout, rule V5+C2), stock layout dump of set C.
+
+(A) the edit takes effect, as the J4 preview shows it; the bottom band is at columns 0, 4, 10, 14, 18, 26 with FItness 6 wide
+grid 30 cols x 13 rows, content rect [15.6, 273.4, 2468.8, 1074.2]
+PlayerAttributesBlock      col  0 row  0  rect [27.6, 285.4, 2444, 804]
+Happiness                  col  0 row 10  rect [27.6, 1105.4, 312, 230]
+FItness                    col  4 row 10  rect [355.6, 1105.4, 476, 230]
+PlayerForm                 col 10 row 10  rect [847.6, 1105.4, 312, 230]
+PlayerTrainingOverview     col 14 row 10  rect [1175.6, 1105.4, 312, 230]
+PlayerSeasonStats          col 18 row 10  rect [1503.6, 1105.4, 640, 230]
+CareerStats                col 26 row 10  rect [2159.6, 1105.4, 312, 230]
+
+(B) the edit has no effect: the same as the measured stock layout (H2 and I2)
+grid 30 cols x 13 rows, content rect [15.6, 273.4, 2468.8, 1074.2]
+PlayerAttributesBlock      col  0 row  0  rect [27.6, 285.4, 2444, 804]
+Happiness                  col  0 row 10  rect [27.6, 1105.4, 312, 230]
+FItness                    col  4 row 10  rect [355.6, 1105.4, 312, 230]
+PlayerForm                 col  8 row 10  rect [683.6, 1105.4, 312, 230]
+PlayerTrainingOverview     col 12 row 10  rect [1011.6, 1105.4, 312, 230]
+PlayerSeasonStats          col 16 row 10  rect [1339.6, 1105.4, 640, 230]
+CareerStats                col 24 row 10  rect [1995.6, 1105.4, 312, 230]
+
+(C) any other layout: no prediction. It is recorded as measured, with every host's rect, column and row, and compared with (A) and (B).

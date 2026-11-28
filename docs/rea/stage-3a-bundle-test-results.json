@@ -1,0 +1,144 @@
+{
+  "stage": "3A",
+  "date": "2026-11-18",
+  "tooling": {
+    "UnityPy": "1.25.4",
+    "save_path": "skin_editor.bundles.patch_bundle (obj.save_typetree + env.save(pack='original'))",
+    "game_build_of_set": "27.1.0.2505117 (catalog ccf4d25f06156f55e54a3548a6a2bb2d)",
+    "unity_editor_version_in_bundle": "6000.3.18f1-custom"
+  },
+  "source_bundle": {
+    "archived_path": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\bundle-sets-20261117\\set-C-ccf4d25f\\StandaloneWindows64\\ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
+    "working_copy": "scratchpad s3a/src/ (byte-identical copy, hash checked)",
+    "sha256": "1618945bc2fd70fa234d61ee35b4802012b56fdf3b2bbaca062bdaad732059d2",
+    "size": 9333802,
+    "cab": "CAB-1ab8e16d7264cd64aba00192bdf91ea2",
+    "original_modified": false
+  },
+  "output_bundle": {
+    "path": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\stage3a-test-bundles\\modified\\ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
+    "sha256": "e6adce40477674d97a8b96dc714f44e07e4ce7ab1fc30aeb264ac9f5fe7a3146",
+    "size": 9429800,
+    "cab": "CAB-1ab8e16d7264cd64aba00192bdf91ea2",
+    "installed_in_game": false
+  },
+  "target_object": {
+    "type": "MonoBehaviour (StyleSheet, m_Name inlineStyle)",
+    "path_id": 7179116860271591937,
+    "owning_layout": "TacticsPositionFilledMediumForTacticsTile",
+    "owning_vta_path_id": 5502019306032038401,
+    "uxml_guid_m_Container_key": "a2afae9a26be60f4b8da6a64e23557ff",
+    "stage_2d_reference": "STAGE-2D section 5, dependency table row TacticsPositionFilledMediumForTacticsTile",
+    "referrers_in_bundle": [
+      {
+        "path_id": 5502019306032038401,
+        "field": "inlineSheet"
+      }
+    ],
+    "total_pptr_references_to_target_in_bundle": 1
+  },
+  "change": {
+    "property": "width (property id 131105) of m_Rules[0]; the value is dimensions[0], used only by that declaration",
+    "typetree_path": "/dimensions[0]/value",
+    "original_value": {
+      "unit": 1,
+      "value": 36.0
+    },
+    "modified_value": {
+      "unit": 1,
+      "value": 48.0
+    },
+    "fields_changed": 1
+  },
+  "round_trip_result": "PASS (offline serialization and reload only; not an in-game result)",
+  "integrity_checks": {
+    "reopened_with_unitypy": true,
+    "modified_value_read_back": 48.0,
+    "first_difference_src_vs_out": "/dimensions[0]/value",
+    "only_that_leaf_changed": true,
+    "object_count_src_out": [
+      10226,
+      10226
+    ],
+    "path_id_sets_equal": true,
+    "object_types_equal": true,
+    "objects_with_differing_raw_bytes": [
+      7179116860271591937
+    ],
+    "objects_with_differing_typetree_digest": [
+      7179116860271591937
+    ],
+    "assetbundle_object_identical": true,
+    "assetbundle_container_entries": 10225,
+    "assetbundle_dependencies_identical": true,
+    "externals_identical": true,
+    "cab_name_identical": true,
+    "serialized_version_identical": "6000.3f1-custom",
+    "pptr_count_src_out": [
+      241061,
+      241061
+    ],
+    "objects_with_pptr_mismatch": 0,
+    "deserialisation_errors_in_output": 0,
+    "header": {
+      "format": 8,
+      "unity_revision": "6000.3.18f1-custom",
+      "flags_src": 579,
+      "flags_out": 579,
+      "compression": "LZ4HC-flagged (3) both",
+      "directory_comp_size_src_out": [
+        2122,
+        2110
+      ]
+    },
+    "byte_identical_resave": false,
+    "size_delta_bytes": 95998,
+    "size_delta_note": "Re-pack with pack='original' re-chunks the data blocks; every object payload is byte-identical except the target. Previously recorded for the tactics bundle too (LEARNINGS 2026-11-12)."
+  },
+  "in_game_loading": {
+    "tested": false,
+    "prior_in_game_evidence": "docs/PHASE6-EVIDENCE.md: patched ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle + ui-styles_assets_default.bundle installed in place of stock on build 27.0.1.2503222; magenta class edit seen in game (user-reported). Not re-tested on build 27.1.0.2505117.",
+    "catalog_crc_observation": "Set-C catalog.bin (sha256 7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d; identical to the live file) has a nonzero 32-bit value before the file-size field for 414 of 414 uniquely matched bundles; this bundle: 0x0f7b8fe4. Set B (catalog dfa1892e, the Phase 6 in-game build) has 0 for globalvisualtreeassetpreload and for gameworld preload, and no size record for ui-styles_assets_default; overall B: 6 zero / 3 nonzero / 386 no size match. The value is not zlib.crc32 of the file (0x8f29c412) or the CAB payload (0x98c201bd). Layout inferred, not decoded.",
+    "settings_json": "m_CatalogLocations lists only catalog.bin; no mod/override directory present; Addressables 2.7.0",
+    "mod_directory_found": false,
+    "catalog_comparison": {
+      "A": {
+        "catalog_sha256_prefix": "6faeb7cb897bc098",
+        "unique_zero": 6,
+        "unique_nonzero": 3,
+        "no_size_match": 387,
+        "ambiguous": 138
+      },
+      "B": {
+        "catalog_sha256_prefix": "5222da9e51ddaaac",
+        "unique_zero": 6,
+        "unique_nonzero": 3,
+        "no_size_match": 386,
+        "ambiguous": 139
+      },
+      "C": {
+        "catalog_sha256_prefix": "7e83abcb289a0401",
+        "unique_zero": 0,
+        "unique_nonzero": 414,
+        "no_size_match": 2,
+        "ambiguous": 121
+      }
+    },
+    "verdict": "Phase 6 precedent (replacement loaded on build 27.0.1.2503222) does not transfer to 27.1.0.2505117: the field was zero/absent then and is populated now. Enforcement unknown; gating risk. Not tested in game.",
+    "recommended_next": "Stage 3B: decode catalog.bin bundle records offline. Stage 3C: one owner-run trial.",
+    "manual_trial_location": "Squad screen dashboard tactics tile (SquadScreen -> TacticsTile_4x4)"
+  },
+  "evidence_references": [
+    "docs/rea/evidence/stage-3a/exp.py",
+    "docs/rea/evidence/stage-3a/verify.py",
+    "docs/rea/evidence/stage-3a/verify-result.json",
+    "docs/rea/evidence/stage-3a/cand.py",
+    "docs/rea/STAGE-2D-SQUADSCREEN-STYLING-MAP.md section 5",
+    "docs/PHASE6-EVIDENCE.md",
+    "LEARNINGS.md (Windows findings 2026-11-12)",
+    "docs/rea/evidence/stage-3a/cat.py",
+    "docs/rea/evidence/stage-3a/cat2.py",
+    "docs/rea/evidence/stage-3a/guid.py"
+  ],
+  "erratum_stage_3b": "The catalog value is the CRC-32 of the bundle's uncompressed content (verified 534/534 in set C). The statement in in_game_loading.catalog_crc_observation that it matches neither the file nor the CAB-payload CRC is withdrawn: those tests used the wrong input. See STAGE-3B-CATALOG-ANALYSIS.md."
+}

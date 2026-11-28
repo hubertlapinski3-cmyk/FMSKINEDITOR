@@ -1,0 +1,162 @@
+{
+ "session": {
+  "resolution": "2560 x 1440",
+  "mode": "Windowed",
+  "information_display": "Small",
+  "text_scaling": "Larger (owner wording; Preferences screenshot shows Large)",
+  "source": "owner: windowed 2560x1440, Text Scaling Larger; Information Display Small"
+ },
+ "squad_overview": {
+  "composition": "SquadComposition-Large",
+  "panel_width": 2500.0,
+  "grid_content": {
+   "w": 2468.8,
+   "h": 1319.3
+  },
+  "stride": 82.0,
+  "cell": 65.4,
+  "gap": 16.6,
+  "cols": 30,
+  "rows": 16,
+  "hosts": [
+   {
+    "element": "Tactics",
+    "x": 2160.2,
+    "y": 97.7,
+    "w": 311.5,
+    "h": 311.5
+   },
+   {
+    "element": "Training",
+    "x": 2160.2,
+    "y": 425.8,
+    "w": 311.5,
+    "h": 311.5
+   },
+   {
+    "element": "Atmosphere",
+    "x": 2160.2,
+    "y": 753.9,
+    "w": 311.5,
+    "h": 147.5
+   },
+   {
+    "element": "HumanActionsControlPanelBlock",
+    "x": 28.3,
+    "y": 97.7,
+    "w": 2115.2,
+    "h": 66.4
+   },
+   {
+    "element": "FirstTeamOverview",
+    "x": 28.3,
+    "y": 179.7,
+    "w": 2115.2,
+    "h": 1213.9
+   }
+  ],
+  "optional_slots_shown": []
+ },
+ "tactics": {
+  "screen": "Tactics overview",
+  "panel_width": 2500.0,
+  "grid_content": {
+   "w": 2468.8,
+   "h": 1319.3
+  },
+  "hosts": [
+   {
+    "element": "Body",
+    "x": 28.3,
+    "y": 97.7,
+    "w": 2443.4,
+    "h": 1295.9
+   }
+  ],
+  "composition_inferred": "TacticalPlannerCoreComposition-Large",
+  "composition_evidence": "host element Body + Large design 20x10 at the 30x16 grid; inspector does not name the composition",
+  "stride_gap": "not applicable: single Body host, no tile box to measure",
+  "optional_slots_shown": []
+ },
+ "portal_overview": {
+  "screen": "Portal overview",
+  "panel": "P3/0/4/0 Panel#PortalScreen",
+  "panel_matches_display": true,
+  "panel_width": 2500.0,
+  "grid_content": {
+   "x": 15.6,
+   "y": 85.9,
+   "w": 2468.8,
+   "h": 1319.3
+  },
+  "grid": {
+   "cols": 30,
+   "rows": 16
+  },
+  "stride": 82.0,
+  "cell": 65.4,
+  "gap": 16.6,
+  "grid_children": [
+   {
+    "element": "Messages",
+    "x": 28.3,
+    "y": 97.7,
+    "w": 475.6,
+    "h": 1295.9
+   },
+   {
+    "element": "ClubTeamReport",
+    "x": 2160.2,
+    "y": 97.7,
+    "w": 311.5,
+    "h": 148.4
+   },
+   {
+    "element": "DataHub",
+    "x": 2160.2,
+    "y": 261.7,
+    "w": 311.5,
+    "h": 147.5
+   },
+   {
+    "element": "TransferBudget",
+    "x": 2160.2,
+    "y": 425.8,
+    "w": 311.5,
+    "h": 147.5
+   }
+  ],
+  "composition_inferred": "Portal-Large",
+  "composition_evidence": "Messages 6 columns + right column 4-column cells; subset of Portal-Large cells (PortalAdaptiveContent, WageBudget, Training not in the visible grid)",
+  "optional_slots_shown": "none of the missing Portal-Large cells are in the visible grid"
+ },
+ "player_profile": {
+  "screen": "Player profile",
+  "panel": "P3/0/4/0 Panel#SquadScreen",
+  "panel_matches_display": false,
+  "searched": [
+   "PlayerAttributesBlock",
+   "Happiness"
+  ],
+  "search_hits": [],
+  "grid_children": "Squad grid only (no PlayerReportOverview cells)",
+  "composition": "UNRESOLVED",
+  "reason": "UNRESOLVED because the inspector search covers only one panel tree (the screen behind the overlay); PlayerReportOverviewComposition is a real grid composition (Golden Boy evidence), not absent"
+ },
+ "window_mode_from_game": {
+  "value": "Windowed",
+  "evidence": "Win32 window style 0x14CF0000 has WS_CAPTION and WS_THICKFRAME; IsZoomed false; window rect 2576x1479 at -7,0; Preferences screenshot Fullscreen is stale/wrong"
+ },
+ "panel_ids": {
+  "player_profile_attempt": {
+   "panel": "P3/0/4/0 Panel#PortalScreen",
+   "grid_children": [
+    "Messages 475.6x1295.9",
+    "ClubTeamReport 311.5x148.4",
+    "DataHub 311.5x147.5"
+   ],
+   "valid": false,
+   "why": "panel PortalScreen; grid children are Portal/Team Instructions cells, none of PlayerReportOverviewComposition; screenshot shows the profile so the panel/grid do not describe it"
+  }
+ }
+}

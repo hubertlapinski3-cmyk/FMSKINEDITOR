@@ -1,0 +1,330 @@
+[
+ {
+  "type": "PanelRootElement",
+  "name": "DefaultLayerSettings",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "UIDocumentRootElement",
+  "name": "MainUIDocument-container",
+  "classes": [
+   "unity-ui-document__root"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "MenuTitle",
+  "classes": [
+   "main-card-report-height"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "Panel",
+  "name": "OverviewTitleBar",
+  "classes": [
+   "panel",
+   "panel--visible"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRoot",
+  "name": "TitleBarBindingRoot",
+  "classes": [
+   "main-navigation-overview-container"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingVariables",
+  "name": "",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingSetter",
+  "name": "NavBarBindingSetter",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "SecondaryNavigationBar",
+  "classes": [
+   "flex-grow-class",
+   "align-self-stretch",
+   "width-100-percent"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingExpect",
+  "name": "",
+  "classes": [
+   "row-direction-normal",
+   "justify-content-center",
+   "navigation-type-competition",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SISafeAreaElement",
+  "name": "",
+  "classes": [
+   "row-direction-normal",
+   "flex-grow-class",
+   "align-items-center"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "SecondaryNavigationBarTabs",
+  "classes": [
+   "padding-left-global-padding-extra-small",
+   "padding-right-global-padding-regular",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ComponentElement",
+  "name": "",
+  "classes": [
+   "main-nav-secondary-bar",
+   "min-width-none-class",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SecondaryNavigationBarShortcutElement",
+  "name": "SecondaryNavigationTabs",
+  "classes": [
+   "tile-mockups-navigation-secondary-nav-hi-standard-res-default",
+   "row-direction-normal",
+   "flex-grow-class",
+   "min-width-none-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "StreamedObjectList",
+  "name": "SecondaryTabsList",
+  "classes": [
+   "streamed-list-view",
+   "streamed-list--horizontal-list",
+   "main-nav-secondary-bar",
+   "align-self-stretch-class",
+   "min-width-none-class",
+   "navigatable-no-cursor"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VirtualisedList",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIScrollView",
+  "name": "",
+  "classes": [
+   "unity-scroll-view",
+   "virtualised-list__scroll-view",
+   "unity-scroll-view--scroll",
+   "unity-scroll-view--horizontal",
+   "siscrollview"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-and-vertical-scroll-container",
+  "classes": [
+   "unity-scroll-view__content-and-vertical-scroll-container"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-viewport",
+  "classes": [
+   "unity-scroll-view__content-viewport",
+   "unity-scroll-view__content-viewport--horizontal"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-container",
+  "classes": [
+   "unity-scroll-view__content-container",
+   "unity-scroll-view__content-container--horizontal"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "DropTarget",
+  "name": "View",
+  "classes": [
+   "virtualised-list__view",
+   "virtualised-list--horizontal-list"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "",
+  "classes": [
+   "streamed-object-list-item",
+   "streamed-list-view-item",
+   "virtualised-list__item"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ComponentElement",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIStyleSetter",
+  "name": "",
+  "classes": [
+   "navigation-secondary-text-portal-default-active-false"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableSwitchElement",
+  "name": "ButtonOrDropdownSwitch",
+  "classes": [
+   "switch-element",
+   "bindable-switch-element"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableSwitchElement",
+  "name": "",
+  "classes": [
+   "switch-element",
+   "bindable-switch-element"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIDropdown",
+  "name": "SecondaryTabDropdownButton",
+  "classes": [
+   "secondary-navigation-tab-dropdown",
+   "sitext-hover-cursor",
+   "align-self-stretch",
+   "secondary-navigation-padding-box",
+   "flex-no-shrink-class",
+   "navigatable-no-cursor",
+   "HasSIClickable"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "SelectionField",
+  "classes": [
+   "si-dropdown__selection-field",
+   "HasSIClickable"
+  ],
+  "states": [
+   "enabled"
+  ]
+ }
+]

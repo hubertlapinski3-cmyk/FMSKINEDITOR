@@ -1,0 +1,15 @@
+{
+ "verified_on": "YYYY-MM-DD",
+ "reachable": [
+  {
+   "screen": "<screen name>",
+   "how": "<how you reached it>"
+  }
+ ],
+ "excluded": [
+  {
+   "screen": "<screen name>",
+   "reason": "needs a new game / online state / ..."
+  }
+ ]
+}

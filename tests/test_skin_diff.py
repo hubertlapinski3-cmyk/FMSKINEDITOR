@@ -212,10 +212,10 @@ class TestSkinDiffFixtures(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             sdir = Path(tmp) / "skin"
             sdir.mkdir()
-            (sdir / "README_EN.txt").write_text("Sample-Skin for Football Manager 27 - Windows version 1.0.2\n", encoding="utf-8")
+            (sdir / "README_EN.txt").write_text("RR-Skin for Football Manager 27 - Windows version 1.0.2\n", encoding="utf-8")
             (sdir / "Dummy.bundle").write_bytes(b"")
             src = skin_diff.detect_skin_source(sdir)
-            self.assertEqual(src, {"name": "Sample-Skin", "version": "1.0.2", "label": "Sample-Skin v1.0.2"})
+            self.assertEqual(src, {"name": "RR-Skin", "version": "1.0.2", "label": "RR-Skin v1.0.2"})
             fake_rep = {
                 "bundle": "ui-tileslayouts_assets_all.bundle", "status": "changed",
                 "counts": {"added": 1, "removed": 0, "changed": 2, "unchanged": 10},
@@ -230,11 +230,11 @@ class TestSkinDiffFixtures(unittest.TestCase):
             with mock.patch("skin_editor.skin_diff.diff_bundle", return_value=fake_rep):
                 out = skin_diff.diff_skin_folder(sdir, tmp, resolver=res)
             self.assertEqual(out["default_screen"], "PlayerReport")
-            self.assertEqual(out["source"]["label"], "Sample-Skin v1.0.2")
+            self.assertEqual(out["source"]["label"], "RR-Skin v1.0.2")
             self.assertIn("PlayerReport", out["by_screen"])
             self.assertEqual(len(out["by_screen"]["PlayerReport"]["composition"]), 2)
             self.assertIn(skin_diff.NOT_TIED, out["by_screen"])
-            self.assertEqual(out["by_screen"][skin_diff.NOT_TIED]["navigation"][0]["source_label"], "Sample-Skin v1.0.2")
+            self.assertEqual(out["by_screen"][skin_diff.NOT_TIED]["navigation"][0]["source_label"], "RR-Skin v1.0.2")
 
 
 if __name__ == "__main__":

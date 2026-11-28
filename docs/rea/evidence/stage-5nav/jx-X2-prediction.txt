@@ -1,0 +1,23 @@
+JX X2 prediction (written before the launch), taken from the wired preview with the custom file applied. Game stock. Rects in UI units (SquadScreen content rect [15.6, 85.9, 2468.8, 1319.3]).
+
+X2 (add a tile). Happiness (SquadHappinessTileDescription, configuration 4x4) added at x=16, y=10 (the test D lowest-impact placement). Test D measured Happiness at 2160.2, 918.0, 311.5 x 311.5 with its text HAPPINESS (design y=12 packs under Atmosphere to row 10). Test D's own design bottom was 16 (no slot shown); at y=10 the design bottom is 14, so by the same slot rule SquadHierachy shows at row 14 and MedicalCentre and Loans start past the 16-row grid and are hidden.
+
+Every host (graded against):
+HumanActionsControlPanelBlock  col   0.0 row  -0.01  rect [28.3, 97.7, 2115.2, 66.4]
+Tactics                        col  26.0 row  -0.01  rect [2160.2, 97.7, 311.5, 311.5]
+FirstTeamOverview              col   0.0 row   0.99  rect [28.3, 179.7, 2115.2, 1213.9]
+Training                       col  26.0 row   3.99  rect [2160.2, 425.8, 311.5, 311.5]
+Atmosphere                     col  26.0 row   7.99  rect [2160.2, 753.9, 311.5, 147.5]
+Happiness                      col  26.0 row   9.99  rect [2160.2, 918, 311.5, 311.5]
+SquadHierachy                  col    26 row     14  rect [2159.6, 1245.9, 312, 148]
+
+PREVIEW GAP (recorded, not graded): the wired preview with this file gives Happiness at col 16 and FirstTeamOverview 886 high:
+HumanActionsControlPanelBlock  col     0 row      0  rect [27.6, 97.9, 2116, 66]
+Tactics                        col    26 row      0  rect [2159.6, 97.9, 312, 312]
+FirstTeamOverview              col     0 row      1  rect [27.6, 179.9, 2116, 886]
+Training                       col    26 row      4  rect [2159.6, 425.9, 312, 312]
+Atmosphere                     col    26 row      8  rect [2159.6, 753.9, 312, 148]
+Happiness                      col    16 row     10  rect [1339.6, 917.9, 312, 312]
+SquadHierachy                  col    26 row     14  rect [2159.6, 1245.9, 312, 148]
+
+Outcomes: 'shows as predicted' (every host within 1.5 px; the tile text reads HAPPINESS); 'ignored' (the stock layout shows); 'other'.

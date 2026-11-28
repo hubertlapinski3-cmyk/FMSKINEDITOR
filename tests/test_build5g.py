@@ -353,10 +353,53 @@ class Preflight(unittest.TestCase):
         self.assertIn("warnings", pf)
         self.assertTrue(isinstance(pf["blocked"], list))
 
+    def test_the_calibration_c_baseline_is_byte_identical(self):
+        import subprocess
+        import sys
+        root = Path(__file__).resolve().parents[1]
+        if not (root / "tools" / "publish_calibration.py").is_file():
+            raise unittest.SkipTest("tools/publish_calibration.py is not shipped")
+        tmp = tempfile.TemporaryDirectory(prefix="fm27se-5h-calib-c-", ignore_cleanup_errors=True)
+        self.addCleanup(tmp.cleanup)
+        out = Path(tmp.name) / "out"
+        env = dict(os.environ)
+        env.pop("FM27SE_WORKSPACE", None)
+        code = ("import sys; sys.path.insert(0, %r); from skin_editor.render import fixtures; "
+                "from tools.publish_calibration import publish; "
+                "publish(%r, update_guide=False, version='1.1.0', ctx=fixtures.Context(aa=%r))"
+                % (str(root), str(out), str(SETC)))
+        r = subprocess.run([sys.executable, "-c", code], env=env, capture_output=True)
+        self.assertEqual(r.returncode, 0, (r.stdout + r.stderr).decode("utf-8", "replace")[-800:])
+        pinned = root / "docs" / "evidence" / "phase9-c-calibration-20261118"
+        for name in ("calibration-report.json", "calibration-report.md"):
+            self.assertEqual(_sha(pinned / name), _sha(out / name), name)
+
+    def test_the_calibration_no_change_gate_is_byte_identical(self):
+        import subprocess
+        import sys
+        root = Path(__file__).resolve().parents[1]
+        if not (root / "tools" / "publish_calibration.py").is_file():
+            raise unittest.SkipTest("tools/publish_calibration.py is not shipped")
+        tmp = tempfile.TemporaryDirectory(prefix="fm27se-5g-calib-", ignore_cleanup_errors=True)
+        self.addCleanup(tmp.cleanup)
+        out = Path(tmp.name) / "out"
+        env = dict(os.environ)
+        env.pop("FM27SE_WORKSPACE", None)
+        # the gate is pinned on build B: use the ARCHIVED set B (the live folder is now build C)
+        code = ("import sys; sys.path.insert(0, %r); from skin_editor.render import fixtures; "
+                "from tools.publish_calibration import publish; "
+                "publish(%r, update_guide=False, version='1.1.0', ctx=fixtures.Context(aa=%r))"
+                % (str(root), str(out), str(SETB)))
+        r = subprocess.run([sys.executable, "-c", code], env=env, capture_output=True)
+        self.assertEqual(r.returncode, 0, (r.stdout + r.stderr).decode("utf-8", "replace")[-800:])
+        pinned = root / "docs" / "evidence" / "phase9-v110-calibration-20261114"
+        for name in ("calibration-report.json", "calibration-report.md"):
+            self.assertEqual(_sha(pinned / name), _sha(out / name), name)
+
 
 class Guards(unittest.TestCase):
     def test_the_archived_set_c_and_the_live_workspace_are_unchanged(self):
-        ws = Path(os.environ.get("FM27SE_WORKSPACE_REAL", r"__absent_fixture_path__"))
+        ws = Path(os.environ.get("FM27SE_WORKSPACE_REAL", os.environ.get("FM27SE_WORKSPACE", "__absent_workspace__")))
         before = {str(p): _sha(p) for p in [ws / "config.json", ws / "layout" / "current.json",
                                             SETC / "ui-tileslayouts_assets_all.bundle",
                                             SETC / "ui-tactics_assets_all.bundle"] if p.is_file()}

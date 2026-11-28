@@ -1,0 +1,15 @@
+{
+  "Enabled": "true",
+  "Styles": "false",
+  "Sources": "false",
+  "Transitions": "false",
+  "Bindings": "false",
+  "FrameBudgetMs": "8",
+  "MaxSeconds": "90",
+  "MaxFrames": "6000",
+  "DumpFolder": "the Crimson workspace\\workspace\\notes\\ui-dumps",
+  "MainThreadBudgetMs": "40",
+  "AllowActions": "true",
+  "RecordClicks": "true",
+  "ClickLogFolder": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\rea-game-derived\\clicks"
+}

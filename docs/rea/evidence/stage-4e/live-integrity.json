@@ -1,0 +1,132 @@
+﻿  0% art-characters-2d_assets_all.bundle (1 of 585)
+  92% ui-styles_assets_match.bundle (519 of 585)
+{
+ "scan": {
+  "scan_id": 1,
+  "mode": "quick",
+  "files": 585,
+  "reused": 0,
+  "new": 585,
+  "changed": 0,
+  "rehashed_unchanged": 0,
+  "missing": 0,
+  "errors": 0,
+  "states": {
+   "valid": 585
+  },
+  "seconds": 25.05
+ },
+ "annotate": {
+  "annotated": 585,
+  "skipped_fresh": 0,
+  "cancelled": false,
+  "catalog": {
+   "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\fm_Data\\StreamingAssets\\aa\\catalog.bin",
+   "sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d",
+   "size": 3315302,
+   "status": "ok",
+   "reason": null,
+   "records": 534,
+   "rejected_records": 107
+  },
+  "manifest": {
+   "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\fm_Data\\manifest.dat",
+   "sha256": "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab",
+   "size": 31200,
+   "status": "ok",
+   "reason": null,
+   "method": "search-based lookup: the 25-byte entry layout was not decoded (Stage 3D); a match is one occurrence of the whole-file CRC-32 in the manifest bytes, not a decoded record"
+  },
+  "catalog_crc_status": {
+   "catalog_crc_match": 534,
+   "catalog_record_missing": 51
+  },
+  "manifest_status": {
+   "manifest_match": 585
+  },
+  "seconds": 2.58
+ },
+ "annotate_seconds": 2.9,
+ "catalog_reference": {
+  "sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d",
+  "size": 3315302,
+  "status": "ok",
+  "records": 534,
+  "rejected_anchor_hits": 107,
+  "header": {
+   "magic": "0de38942",
+   "version": 2
+  },
+  "tiles_record": {
+   "offset": 411888,
+   "file": "ui-tileslayouts_assets_all.bundle",
+   "crc_hex": "3949995c",
+   "size": 933527,
+   "bundle_name32": "708a7f7d694c7f1c8594ce56407805d3",
+   "primary_key": "ui-tileslayouts_assets_all_00348c98b609bb2a79d9a971e529bc40.bundle"
+  }
+ },
+ "manifest_reference": {
+  "sha256": "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab",
+  "size": 31200,
+  "status": "ok",
+  "note": "search-based lookup: the 25-byte entry layout was not decoded (Stage 3D); a match is one occurrence of the whole-file CRC-32 in the manifest bytes, not a decoded record"
+ },
+ "manifest_tiles_lookup": {
+  "status": "manifest_match",
+  "crc32": "2decd7bf",
+  "offset": 13900,
+  "occurrences": 1,
+  "note": "search-based lookup: the 25-byte entry layout was not decoded (Stage 3D); a match is one occurrence of the whole-file CRC-32 in the manifest bytes, not a decoded record"
+ },
+ "integrity_bundle": {
+  "bundle": "ui-tileslayouts_assets_all.bundle",
+  "checked_utc": "20261118T113016Z",
+  "parsers": {
+   "catalog": "addressables-catalog/2 anchor-scan v1",
+   "crc": "bundles.crc32_of_env (zlib, uncompressed nodes)"
+  },
+  "diagnostics": [],
+  "source_installation": {
+   "install_id": "9762c3bb3aaf8a94",
+   "game_build": "27.1.0.2505117",
+   "catalog_sha256_profile": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d"
+  },
+  "catalog": {
+   "resolution": "found",
+   "offset": 411888,
+   "stored_crc32": "3949995c",
+   "stored_size": 933527,
+   "catalog_sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d",
+   "comparison": "catalog_crc_match"
+  },
+  "hashes": {
+   "source_file_sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+   "source_uncompressed_crc32": "3949995c",
+   "physical_file_crc32": "2decd7bf",
+   "physical_file_crc32_status": "manifest_match",
+   "catalog_stored_crc32": "3949995c",
+   "manifest_stored_crc32": "2decd7bf",
+   "names": {
+    "source_file_sha256": "SHA-256 over the physical bundle file",
+    "physical_file_crc32": "CRC-32 over the physical bundle file (what manifest.dat stores)",
+    "source_uncompressed_crc32": "CRC-32 over the bundle's uncompressed content (what the catalog stores)",
+    "catalog_stored_crc32": "the CRC-32 field of the catalog record",
+    "manifest_stored_crc32": "the whole-file CRC-32 found in manifest.dat"
+   }
+  },
+  "manifest_dat": {
+   "entry_status": "manifest_match",
+   "found": null,
+   "stored_crc32": "2decd7bf",
+   "note": "search-based lookup: the 25-byte entry layout was not decoded (Stage 3D); a match is one occurrence of the whole-file CRC-32 in the manifest bytes, not a decoded record",
+   "scope": "manifest.dat covers 589 of the 590 aa files (Stage 3D); bundles are in scope"
+  }
+ },
+ "game_files_unchanged": {
+  "catalog_bin": true,
+  "manifest_dat": true,
+  "tiles_bundle": true,
+  "tiles_sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6"
+ }
+}

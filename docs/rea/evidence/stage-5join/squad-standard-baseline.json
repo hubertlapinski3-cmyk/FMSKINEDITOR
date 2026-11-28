@@ -1,0 +1,166 @@
+{
+ "label": {
+  "build_identity": "27.1.0.2505117@catalog:unknown",
+  "game_build_label": "27.1.0.2505117",
+  "build_identity_source": "archived set C (read only)",
+  "catalog_hash": "unknown",
+  "bundle_hashes": {
+   "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle": "1618945bc2fd70fa234d61ee35b4802012b56fdf3b2bbaca062bdaad732059d2",
+   "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle": "9912a5b1b264112739dff1487414725dd5277ad87bab5526291ea751b2859559",
+   "ui-tileslayouts_assets_all.bundle": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6",
+   "ui-styles_assets_default.bundle": "44f92ef5b5bc0537e3821cbf963aab2fa25563e1b9695895337d26cc0fc914a7",
+   "ui-styles_assets_2x.bundle": "acfd796d88a0132d74611b85bc498c704dbe9ceaa386e168a14f11f369f8ccf5",
+   "ui-fonts_assets_production.bundle": "d79466d88b4b11fe6f012aaf1a97e5f5677c9e95aa96f46ef0937c810f2aacef",
+   "ui-fonts_assets_fmuniverse.bundle": "dfb129056c40446bdefc78dce474c81571eab5027602cfc6b497573db05fe6b9",
+   "ui-icons_assets_2x.bundle": "a8ecfaba4ab900c6626cffc8621d847a9b2eec4c1b50a1a63ebbcefdcc851b6c"
+  },
+  "logical_scheme": "top-layout-guid + structural path + occurrence among identical siblings",
+  "logical_scope": "deterministic within the serialized input; not a universal cross-build identity",
+  "cross_build_evidence": "B-to-C set C provisional; see docs/UIDOCUMENT-AUDIT.md",
+  "participating_bundle_set_sha256": "066f490fe450a3e85f103e61fc76e622058fd12753658626846b5c3a091cc46b"
+ },
+ "nodes": 292,
+ "kind_counts": {
+  "element": 236,
+  "host": 5,
+  "root": 28,
+  "screen": 1,
+  "template": 22
+ },
+ "gaps": [
+  "BUILD_CATALOG_HASH_UNKNOWN",
+  "BUILD_LABEL_SOURCE",
+  "GRID_CONTAINER_NOT_LINKED",
+  "INSTANTIATION_ORDER_UNEXPLAINED",
+  "M_ID_IS_A_LOCATOR_ONLY",
+  "NONVISUAL_COMPONENT_KEPT",
+  "RULE_INDEX_IS_A_LOCATOR_ONLY",
+  "RUNTIME_CLASSES_LEARNED",
+  "SHEET_NOT_APPLIED",
+  "STATE_SELECTORS_NOT_APPLIED",
+  "TILE_CONFIG_ASSUMED"
+ ],
+ "gap_counts": {
+  "NONVISUAL_COMPONENT_KEPT": 24,
+  "TILE_CONFIG_ASSUMED": 2,
+  "GRID_CONTAINER_NOT_LINKED": 1,
+  "INSTANTIATION_ORDER_UNEXPLAINED": 1,
+  "BUILD_LABEL_SOURCE": 1,
+  "RULE_INDEX_IS_A_LOCATOR_ONLY": 1,
+  "M_ID_IS_A_LOCATOR_ONLY": 1,
+  "BUILD_CATALOG_HASH_UNKNOWN": 1,
+  "SHEET_NOT_APPLIED": 3,
+  "STATE_SELECTORS_NOT_APPLIED": 1,
+  "RUNTIME_CLASSES_LEARNED": 1
+ },
+ "serialized": {
+  "m_gridBreakpoint": "present",
+  "m_gridComponents": 5,
+  "m_gridElementSet": "present",
+  "m_layoutMode": "present",
+  "m_layoutPreset": "present",
+  "m_optionalConditions": 0,
+  "m_optionalConfigConditions": 0,
+  "m_optionalSlices": "present",
+  "m_placementBindings": 5,
+  "m_reflowMode": "present",
+  "m_reverseOptionalForRTL": "present",
+  "m_bindingExpect": 0,
+  "m_expectRemaps": 0,
+  "m_compositionVersion": "present",
+  "m_contentAlignment": "present",
+  "m_allowedTags": 0
+ },
+ "optional_slices_total": 8,
+ "placement_bindings": 5,
+ "inventory_agreement": {
+  "layouts": {
+   "expected": 19,
+   "actual": 19,
+   "missing": [],
+   "extra": []
+  },
+  "tiles": {
+   "expected": 5,
+   "actual": 5,
+   "missing": [],
+   "extra": []
+  },
+  "templates": {
+   "expected": 20,
+   "actual": 20,
+   "missing": [],
+   "extra": []
+  },
+  "stylesheets": {
+   "expected": 26,
+   "actual": 26,
+   "missing": [],
+   "extra": []
+  },
+  "rules": {
+   "expected": 116,
+   "actual": 116,
+   "missing": [],
+   "extra": []
+  },
+  "tokens": {
+   "expected": 102,
+   "actual": 102,
+   "missing": [],
+   "extra": []
+  },
+  "hard_coded_colours": {
+   "expected": 4,
+   "actual": 4,
+   "missing": [],
+   "extra": []
+  },
+  "fonts": {
+   "expected": 2,
+   "actual": 2,
+   "missing": [],
+   "extra": []
+  },
+  "images": {
+   "expected": 7,
+   "actual": 7,
+   "missing": [],
+   "extra": []
+  },
+  "compositions": {
+   "expected": 1,
+   "actual": 1,
+   "missing": [],
+   "extra": []
+  },
+  "bundles": {
+   "expected": 8,
+   "actual": 8,
+   "missing": [],
+   "extra": []
+  },
+  "ui_elements": {
+   "expected": 229,
+   "actual": 229,
+   "missing": [],
+   "extra": []
+  },
+  "placement_bindings": {
+   "expected": 5,
+   "actual": 5,
+   "missing": [],
+   "extra": []
+  },
+  "serialized_references": {
+   "expected": 16,
+   "actual": 16,
+   "missing": [],
+   "extra": []
+  }
+ },
+ "computed": {
+  "with": 234,
+  "without": 0
+ }
+}

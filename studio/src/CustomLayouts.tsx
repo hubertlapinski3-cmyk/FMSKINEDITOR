@@ -26,12 +26,20 @@ export function LayoutRecoveryDialog({ items, project, say, onDone }: {
 }) {
   const [busy, setBusy] = useState<string | null>(null)
   const [err, setErr] = useState('')
-  const act = async (item: LayoutRecovery, action: 'complete' | 'undo') => {
+  const act = async (item: LayoutRecovery, action: 'complete' | 'undo' | 'restore' | 'resolve') => {
     setBusy(item.tx_id); setErr('')
     try {
       if (action === 'undo') {
         const r = await customlayout.rollback(item.tx_id)
         say(`recovery undo: ${item.tx_id} (${r.state})`)
+      } else if (action === 'restore') {
+        const first = await customlayout.restore_before(item.tx_id)
+        const needs = Boolean((first as { needs_confirmation?: boolean } | undefined)?.needs_confirmation)
+        const r = await customlayout.restore_before(item.tx_id, true)
+        say(`restored the game folder to its state before ${item.tx_id}${needs ? ' (confirmed)' : ''} (${r.state})`)
+      } else if (action === 'resolve') {
+        const r = await customlayout.mark_resolved(item.tx_id)
+        say(`marked ${item.tx_id} resolved by hand (${r.state})`)
       } else {
         if (!project) { setErr('Open a project to complete this transaction.'); return }
         // The engine refuses a new apply while an earlier transaction is busy: settle it first.
@@ -57,7 +65,11 @@ export function LayoutRecoveryDialog({ items, project, say, onDone }: {
         <div className="small dim">safe action: {t.safe_action}</div>
         <div className="pad">
           <button type="button" data-testid="cl-recover-complete" disabled={!!busy} onClick={() => act(t, 'complete')}>Complete</button>{' '}
-          <button type="button" data-testid="cl-recover-undo" disabled={!!busy} onClick={() => act(t, 'undo')}>Undo</button>
+          <button type="button" data-testid="cl-recover-undo" disabled={!!busy} onClick={() => act(t, 'undo')}>Undo</button>{' '}
+          <button type="button" data-testid="cl-recover-restore" disabled={!!busy}
+            title="Put every file of this transaction back to its state before Apply, even if a file changed since">Restore to before Apply</button>{' '}
+          <button type="button" data-testid="cl-recover-resolve" disabled={!!busy}
+            title="Acknowledge the current state: the journal stops blocking Apply (nothing is restored)">Mark resolved</button>
         </div>
       </div>)}
     </section>

@@ -1,0 +1,10 @@
+{
+ "by_attribute_key": {
+  "DebugDisplay": 9
+ },
+ "decoded_attributes": "scalar attrs of each element (render/layouts.py _scalar_attrs); bindings are not decoded",
+ "layouts_walked": 7467,
+ "layouts_with_such_strings": 9,
+ "strings_with_color_tag": 9,
+ "strings_without_a_complete_tag": 0
+}

@@ -1,0 +1,378 @@
+﻿  0% art-characters-2d_assets_all.bundle (1 of 585)
+  91% ui-fonts_assets_bundesliga.bundle (480 of 585)
+  92% ui-icons_assets_2x.bundle (540 of 585)
+{
+ "inventory_and_graph": {
+  "scan": {
+   "scan_id": 1,
+   "mode": "quick",
+   "files": 585,
+   "reused": 0,
+   "new": 585,
+   "changed": 0,
+   "rehashed_unchanged": 0,
+   "missing": 0,
+   "errors": 0,
+   "states": {
+    "valid": 585
+   },
+   "seconds": 25.92
+  },
+  "graph": {
+   "scope": "all",
+   "bundles": 585,
+   "built": 585,
+   "bundle_only": 0,
+   "failed": 0,
+   "edges": 196199,
+   "seconds": 25.23
+  },
+  "graph_summary": {
+   "bundles_by_state": {
+    "built": 585
+   },
+   "edges": 196199,
+   "by_resolution": {
+    "ambiguous": 771,
+    "resolved": 195163,
+    "unresolved": 265
+   },
+   "by_kind": {
+    "bundle_dependency": 1767,
+    "external_file": 1934,
+    "guid_reference": 109439,
+    "pptr": 83059
+   }
+  },
+  "seconds": 51.2
+ },
+ "review": {
+  "seconds": 0.6,
+  "bundles": {
+   "ui-tileslayouts_assets_all.bundle": {
+    "adapter": "composition",
+    "sections": [
+     "tile_moves"
+    ],
+    "in_snapshot": false,
+    "ops": [
+     {
+      "adapter": "composition",
+      "edit_kind": "value",
+      "asset": {
+       "bundle": "ui-tileslayouts_assets_all.bundle",
+       "cab": "CAB-ee9fb57ee732c9abd565f5c4171f2bad",
+       "path_id": "4181126630784745451",
+       "name": "SquadComposition-Large",
+       "type": "MonoBehaviour",
+       "role": "GridComposition",
+       "guid": "692315a58f16ec349ba614bc401f2b20"
+      },
+      "build_step": "tiles.apply_ops",
+      "ops": {
+       "moves": [
+        {
+         "cell_index": 0,
+         "cell_id": "Atmosphere",
+         "to": {
+          "x": 12,
+          "y": 8
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "findings": [
+   {
+    "level": "warning",
+    "code": "tile_overlap",
+    "message": "SquadComposition-Large: cell 0 (Atmosphere) overlaps cell 4 (FirstTeamOverview) in the region x=12..16, y=8..10. The game drops a tile when cells overlap (Stage 3E), so this is an error unless it is deliberately overridden.",
+    "composition": "SquadComposition-Large",
+    "tiles": [
+     {
+      "cell_index": 0,
+      "element_id": "Atmosphere",
+      "geometry": {
+       "x": 12,
+       "y": 8,
+       "w": 4,
+       "h": 2
+      }
+     },
+     {
+      "cell_index": 4,
+      "element_id": "FirstTeamOverview",
+      "geometry": {
+       "x": 0,
+       "y": 1,
+       "w": 16,
+       "h": 9
+      }
+     }
+    ],
+    "region": {
+     "x": 12,
+     "y": 8,
+     "w": 4,
+     "h": 2
+    },
+    "override": true,
+    "override_source": "edit_time_confirmation",
+    "bundle": "ui-tileslayouts_assets_all.bundle",
+    "path_id": "4181126630784745451"
+   }
+  ],
+  "impact": {
+   "evaluated": true,
+   "buildable": true,
+   "installation_readiness": "ready",
+   "per_asset": [
+    {
+     "asset": {
+      "bundle": "ui-tileslayouts_assets_all.bundle",
+      "cab": "CAB-ee9fb57ee732c9abd565f5c4171f2bad",
+      "path_id": "4181126630784745451",
+      "name": "SquadComposition-Large",
+      "type": "MonoBehaviour",
+      "role": "GridComposition",
+      "guid": "692315a58f16ec349ba614bc401f2b20"
+     },
+     "adapter": "composition",
+     "edit_kind": "value",
+     "status": "complete",
+     "reason": null,
+     "rebuild_required": [
+      "ui-tileslayouts_assets_all.bundle"
+     ],
+     "possibly_affected_at_runtime": [],
+     "unknown": [],
+     "evidence": {
+      "resolved_referrer_bundles": [],
+      "ambiguous_referrer_bundles": [],
+      "bundles_whose_externals_name_this_cab": [
+       "projectconfigurationassets_assets_all.bundle",
+       "ui-dynamiccardcollections_assets_all.bundle",
+       "ui-tactics_assets_all.bundle",
+       "ui-visualtreeassets_assets_fantasydraftvisualtreeassetpreload.bundle",
+       "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
+       "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle",
+       "ui-visualtreeassets_assets_introvisualtreeassetpreload.bundle",
+       "ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle"
+      ],
+      "guid_referrers_possible_in_unbuilt_bundles": 0
+     }
+    }
+   ],
+   "notes": []
+  },
+  "overrides": {
+   "allow_overlap": true,
+   "allow_overlap_source": "edit_time_confirmation",
+   "allow_unknown_impact": false
+  },
+  "blocked": []
+ },
+ "edit_read": {
+  "adapter": "composition",
+  "identity": {
+   "bundle": "ui-tileslayouts_assets_all.bundle",
+   "cab": "CAB-ee9fb57ee732c9abd565f5c4171f2bad",
+   "path_id": "4181126630784745451",
+   "name": "SquadComposition-Large",
+   "role": "GridComposition"
+  },
+  "summary": {
+   "name": "SquadComposition-Large",
+   "cells": 5
+  },
+  "positions_head": [
+   {
+    "cell_index": 0,
+    "element_id": "Atmosphere",
+    "x": 16,
+    "y": 8
+   },
+   {
+    "cell_index": 1,
+    "element_id": "Tactics",
+    "x": 16,
+    "y": 0
+   },
+   {
+    "cell_index": 2,
+    "element_id": "Training",
+    "x": 16,
+    "y": 4
+   }
+  ],
+  "fingerprint": "0573d1d2d0da9ea6...",
+  "adapter_evidence": "Runtime-proven (position edits)"
+ },
+ "adapters": [
+  {
+   "name": "stylesheet",
+   "version": 1,
+   "asset_types": [
+    "MonoBehaviour"
+   ],
+   "edit_kind": "value",
+   "properties": [
+    {
+     "name": "tokens",
+     "type": "colour tokens (--name)",
+     "evidence": "token_patch.SheetPatcher, gate check_edits"
+    },
+    {
+     "name": "literals",
+     "type": "exact RGBA or rgb-keep-alpha colour swaps",
+     "evidence": "patcher.swap_rgba + SheetPatcher"
+    },
+    {
+     "name": "append_rules",
+     "type": "new rules (mini-USS) appended to a named sheet",
+     "evidence": "verify_static._rule_matches"
+    },
+    {
+     "name": "edit_rules",
+     "type": "in-place replace/remove of a game rule's declarations",
+     "evidence": "verify_static.check_edits"
+    },
+    {
+     "name": "rename_classes",
+     "type": "class renames in every sheet's selectors",
+     "evidence": "token_patch count_renames"
+    }
+   ],
+   "limitations": [
+    "an appended rule is added at the end of the sheet; the game's own rules are never rewritten except by a declared replace/remove edit",
+    "the colour, float, dimension and string pools are append-only (the structural gate enforces it)",
+    "a colour entry that did not decode (outside 0..1) is never matched and never rewritten (patcher.refuse_unproven)",
+    "runtime proof on 27.1 exists for a tile composition edit, not for a sheet edit"
+   ],
+   "evidence": {
+    "status": "Confirmed",
+    "basis": "unit tests plus the object-level comparison against vanilla in every build; applied in game on an older build (Phase 6); the 27.1 in-game result of a sheet edit is not tested",
+    "stages": [
+     "3A",
+     "4A section 3"
+    ]
+   }
+  },
+  {
+   "name": "composition",
+   "version": 1,
+   "asset_types": [
+    "MonoBehaviour"
+   ],
+   "edit_kind": "value",
+   "properties": [
+    {
+     "name": "cell_position",
+     "type": "move-cell {to: {x, y}} (grid units)",
+     "evidence": "tiles.apply_ops / tiles.check_ops"
+    }
+   ],
+   "limitations": [
+    "only cell positions (m_location.x/y) are written; a size or config change is refused (a cell's size is derived from its configs)",
+    "the cell must still be the one the edit was made against (index and m_elementID guard), so a game update that moves it makes the build refuse rather than land somewhere else",
+    "the active composition depends on the window width; an edit is invisible when its composition is not the active one (Stage 3E)",
+    "an overlapping edit can drop a tile in game (Stage 3E): overlap is a validation error unless explicitly overridden"
+   ],
+   "evidence": {
+    "status": "Runtime-proven (position edits)",
+    "basis": "Stage 3G: a non-overlapping position edit of SquadComposition-Standard rebuilt only ui-tileslayouts_assets_all.bundle and moved the tile in the running game (build 27.1.0.2505117, 1440x900 windowed, Large UI); sizes and configs are blocked by placement.py",
+    "stages": [
+     "3E",
+     "3F",
+     "3G"
+    ]
+   }
+  },
+  {
+   "name": "texture",
+   "version": 1,
+   "asset_types": [
+    "Texture2D"
+   ],
+   "edit_kind": "value",
+   "properties": [
+    {
+     "name": "pixels",
+     "type": "a replacement image (png/jpg/webp) re-encoded into the same size and format",
+     "evidence": "images.swap_texture; checked object by object by the structural gate"
+    }
+   ],
+   "limitations": [
+    "writable formats: RGB24, RGBA32, ARGB32, DXT1, DXT5; a Crunch texture is re-encoded as plain DXT (larger file)",
+    "mip levels are reduced to 1 on write (UnityPy limitation)",
+    "the replacement is fitted (cover, contain, stretch) into the texture's own size; the size is not changed",
+    "runtime behaviour on 27.1 is untested (offline round-trip only)"
+   ],
+   "evidence": {
+    "status": "Confirmed",
+    "basis": "unit tests and Stage 3B offline round-trips; no 27.1 in-game result for a texture edit",
+    "stages": [
+     "3B",
+     "3F"
+    ]
+   }
+  },
+  {
+   "name": "sprite",
+   "version": 1,
+   "asset_types": [
+    "Sprite"
+   ],
+   "edit_kind": "value",
+   "properties": [
+    {
+     "name": "icon_pixels",
+     "type": "a replacement image written through the sprite atlas of every scale",
+     "evidence": "images.apply_icon_swaps; object-level comparison by the gate"
+    }
+   ],
+   "limitations": [
+    "an icon swap writes the atlas textures of every UI scale, not the sprite object itself",
+    "a sprite's rect, pivot, border or atlas membership is not editable (unsupported)",
+    "an icon is addressed by its 2x sprite (bundle ui-icons_assets_2x.bundle)"
+   ],
+   "evidence": {
+    "status": "Partial",
+    "basis": "the atlas write is tested; a sprite's own rect, pivot and border are never edited",
+    "stages": [
+     "4A section 3"
+    ]
+   }
+  },
+  {
+   "name": "font",
+   "version": 1,
+   "asset_types": [
+    "Font"
+   ],
+   "edit_kind": "value",
+   "properties": [
+    {
+     "name": "font_family_token",
+     "type": "a --token assigned a .ttf/.otf (native target only)",
+     "evidence": "font.set / native export"
+    }
+   ],
+   "limitations": [
+    "only the font-family token route exists, and only for a native skin export",
+    "a FontAsset inside a bundle is not replaced (unsupported)",
+    "no bundle build step: fonts never appear in the typed bundle build"
+   ],
+   "evidence": {
+    "status": "Partial",
+    "basis": "font.set writes a -unity-font-definition rule from a token; FontAsset replacement was spiked and is not implemented (docs/PHASE6-FONTS-SPIKE.md)",
+    "stages": [
+     "4A section 3"
+    ]
+   }
+  }
+ ]
+}

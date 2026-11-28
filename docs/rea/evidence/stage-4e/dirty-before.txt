@@ -1,0 +1,44 @@
+﻿ M LEARNINGS.md
+ M README.md
+ M docs/API.md
+ M docs/BUILD-C-WHAT-MOVED.md
+ M docs/HANDOFF-SIMPLE-MODE.md
+ M docs/OFFLINE-BATCH-20261117.md
+ M docs/RC-INSTALL-TEST-CHECKLIST.md
+ M docs/UIDOCUMENT-AUDIT.md
+ M docs/UIDOCUMENT-GATEB.md
+ M docs/UIDOCUMENT.md
+ M skin_editor/api/jobs.py
+ M skin_editor/api/methods.py
+ M skin_editor/bundles.py
+ M skin_editor/engine.py
+ M skin_editor/patcher.py
+ M skin_editor/plain.py
+ M skin_editor/render/assets.py
+ M skin_editor/render/guids.py
+ M skin_editor/render/layouts.py
+ M skin_editor/render/sheets.py
+ M skin_editor/uidoc/build.py
+ M skin_editor/uidoc/model.py
+ M skin_editor/uxml.py
+ M tests/test_uidoc.py
+?? docs/UPGRADE-CHANGELOG.md
+?? docs/UPGRADE-ROADMAP.md
+?? docs/rea/
+?? docs/revamp/
+?? rea.md
+?? skin_editor/adapters.py
+?? skin_editor/asset_hash.py
+?? skin_editor/buildplan.py
+?? skin_editor/bundlediff.py
+?? skin_editor/depgraph.py
+?? skin_editor/gameinstall.py
+?? skin_editor/graphview.py
+?? skin_editor/inventory.py
+?? skin_editor/manifest.py
+?? skin_editor/registry.py
+?? skin_editor/uidoc/composition.py
+?? skin_editor/uidoc/inventory.py
+?? tests/test_adapters.py
+?? tests/test_depgraph.py
+?? tests/test_inventory.py

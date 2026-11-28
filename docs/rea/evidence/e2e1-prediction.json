@@ -1,0 +1,258 @@
+{
+ "project": "e2e1-20261121",
+ "steps": [
+  {
+   "cell": "Atmosphere",
+   "y": 4,
+   "refused": "a collision needs a deliberate confirm"
+  },
+  {
+   "cell": "Atmosphere",
+   "y": 10,
+   "refused": null,
+   "recorded": "op-20261121T222314Z-d6f9e195"
+  },
+  {
+   "cell": "Training",
+   "y": 6,
+   "refused": null,
+   "recorded": "op-20261121T222314Z-9dbb10e0"
+  },
+  {
+   "cell": "Atmosphere",
+   "y": 4,
+   "refused": null,
+   "recorded": "op-20261121T222314Z-130cd6cf"
+  }
+ ],
+ "routing": {
+  "layout_route": "custom_layout",
+  "layout_route_explicit": true,
+  "layout_route_default": "custom_layout"
+ },
+ "stock_cells": {
+  "Atmosphere": {
+   "cell_index": 0,
+   "x": 16,
+   "y": 8,
+   "w": 4,
+   "h": 2
+  },
+  "Tactics": {
+   "cell_index": 1,
+   "x": 16,
+   "y": 0,
+   "w": 4,
+   "h": 4
+  },
+  "Training": {
+   "cell_index": 2,
+   "x": 16,
+   "y": 4,
+   "w": 4,
+   "h": 4
+  },
+  "HumanActionsControlPanelBlock": {
+   "cell_index": 3,
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 1
+  },
+  "FirstTeamOverview": {
+   "cell_index": 4,
+   "x": 0,
+   "y": 1,
+   "w": 16,
+   "h": 9
+  }
+ },
+ "effective_operations": [
+  {
+   "id": "op-20261121T222314Z-9dbb10e0",
+   "kind": "MoveNode",
+   "cell": "Training",
+   "geometry": {
+    "x": 16,
+    "y": 6,
+    "w": 4,
+    "h": 4
+   }
+  },
+  {
+   "id": "op-20261121T222314Z-130cd6cf",
+   "kind": "MoveNode",
+   "cell": "Atmosphere",
+   "geometry": {
+    "x": 16,
+    "y": 4,
+    "w": 4,
+    "h": 2
+   }
+  }
+ ],
+ "preview": {
+  "composition": "SquadComposition-Large",
+  "grid": {
+   "cols": 30,
+   "rows": 16,
+   "pitch": {
+    "cell": 65.5,
+    "gap": 16.5,
+    "measured": true,
+    "label": "MEASURED"
+   },
+   "content_rect": [
+    15.6,
+    85.9,
+    2468.8,
+    1319.3
+   ],
+   "measured_panel": "SquadScreen",
+   "layout_label": "rule V5+C2: fitted on 10 screens, passed 6 out of sample including one growth test"
+  },
+  "selection": "ESTIMATE above the largest measured point (1920x1080); the nearest point was measured with Large UI, not the requested Small UI: Stage 3E runtime tests on build 27.1.0.2505117 (measured on the Squad screen family)",
+  "hosts": [
+   {
+    "element_id": "Atmosphere",
+    "geometry": {
+     "x": 26,
+     "y": 4,
+     "w": 4,
+     "h": 2
+    },
+    "rect": [
+     2159.6,
+     425.9,
+     312,
+     148
+    ],
+    "flags": [
+     "dynamic"
+    ]
+   },
+   {
+    "element_id": "Tactics",
+    "geometry": {
+     "x": 26,
+     "y": 0,
+     "w": 4,
+     "h": 4
+    },
+    "rect": [
+     2159.6,
+     97.9,
+     312,
+     312
+    ],
+    "flags": []
+   },
+   {
+    "element_id": "Training",
+    "geometry": {
+     "x": 26,
+     "y": 6,
+     "w": 4,
+     "h": 4
+    },
+    "rect": [
+     2159.6,
+     589.9,
+     312,
+     312
+    ],
+    "flags": [
+     "dynamic"
+    ]
+   },
+   {
+    "element_id": "HumanActionsControlPanelBlock",
+    "geometry": {
+     "x": 0,
+     "y": 0,
+     "w": 26,
+     "h": 1
+    },
+    "rect": [
+     27.6,
+     97.9,
+     2116,
+     66
+    ],
+    "flags": [
+     "features:2"
+    ]
+   },
+   {
+    "element_id": "FirstTeamOverview",
+    "geometry": {
+     "x": 0,
+     "y": 1,
+     "w": 26,
+     "h": 15
+    },
+    "rect": [
+     27.6,
+     179.9,
+     2116,
+     1214
+    ],
+    "flags": []
+   },
+   {
+    "element_id": "SquadHierachy",
+    "geometry": {
+     "x": 26,
+     "y": 10,
+     "w": 4,
+     "h": 2
+    },
+    "rect": [
+     2159.6,
+     917.9,
+     312,
+     148
+    ],
+    "flags": [
+     "optional_slice"
+    ]
+   },
+   {
+    "element_id": "MedicalCentre",
+    "geometry": {
+     "x": 26,
+     "y": 12,
+     "w": 4,
+     "h": 2
+    },
+    "rect": [
+     2159.6,
+     1081.9,
+     312,
+     148
+    ],
+    "flags": [
+     "optional_slice"
+    ]
+   },
+   {
+    "element_id": "Loans",
+    "geometry": {
+     "x": 26,
+     "y": 14,
+     "w": 4,
+     "h": 2
+    },
+    "rect": [
+     2159.6,
+     1245.9,
+     312,
+     148
+    ],
+    "flags": [
+     "optional_slice"
+    ]
+   }
+  ]
+ }
+}

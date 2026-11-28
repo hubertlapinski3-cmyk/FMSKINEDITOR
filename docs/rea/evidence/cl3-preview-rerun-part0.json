@@ -1,0 +1,186 @@
+[
+ {
+  "case": "AA1",
+  "composition": "CoachReportCardGridComposition-Large",
+  "scored_hosts": 2,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "AA1",
+  "composition": "ContractNegotiationPromisesGridComposition_Large",
+  "scored_hosts": 4,
+  "pass": true,
+  "worst_px": 0.5,
+  "failing": []
+ },
+ {
+  "case": "AA1",
+  "composition": "InjuryHistoryCardGridComposition",
+  "scored_hosts": 4,
+  "pass": true,
+  "worst_px": 0.8,
+  "failing": []
+ },
+ {
+  "case": "AA1",
+  "composition": "PersonBiographyCardGridComposition-Large",
+  "scored_hosts": 2,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "AA1",
+  "composition": "PlayerContractUserOwnedNoWorkPermitGridComposition-Large",
+  "scored_hosts": 4,
+  "pass": true,
+  "worst_px": 0.8,
+  "failing": []
+ },
+ {
+  "case": "AA1",
+  "composition": "PlayerReportFitnessCardGridComposition-Large",
+  "scored_hosts": 3,
+  "pass": true,
+  "worst_px": 0.8,
+  "failing": []
+ },
+ {
+  "case": "AA1",
+  "composition": "PlayerReportPersonal-Large",
+  "scored_hosts": 4,
+  "pass": true,
+  "worst_px": 0.9,
+  "failing": []
+ },
+ {
+  "case": "AA1",
+  "composition": "PlayingTimeCardGridComposition-Large",
+  "scored_hosts": 3,
+  "pass": true,
+  "worst_px": 0.8,
+  "failing": []
+ },
+ {
+  "case": "AA1",
+  "composition": "SquadComposition-Large",
+  "scored_hosts": 5,
+  "pass": true,
+  "worst_px": 0.8,
+  "failing": []
+ },
+ {
+  "case": "AA1",
+  "composition": "PlayerReportOverviewComposition-Large",
+  "scored_hosts": 7,
+  "pass": true,
+  "worst_px": 0.8,
+  "failing": []
+ },
+ {
+  "case": "C4",
+  "composition": "HomegrownStatusToolGridComposition-Large",
+  "scored_hosts": 1,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "C4",
+  "composition": "PlayerReportDevelopmentProgressReportCardGridComposition-Large",
+  "scored_hosts": 1,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "C4",
+  "composition": "TacticalEffectivenessGridComposition-Large",
+  "scored_hosts": 1,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "C4",
+  "composition": "TeamIndividualTrainingToolTileComposition-Large",
+  "scored_hosts": 1,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "C4",
+  "composition": "TransferStatusCardGridComposition-Large",
+  "scored_hosts": 1,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "L3",
+  "composition": "Portal-Large (PortalScreen)",
+  "scored_hosts": 7,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "L3",
+  "composition": "SquadComposition-Large (SquadScreen)",
+  "scored_hosts": 5,
+  "pass": true,
+  "worst_px": 0.8,
+  "failing": []
+ },
+ {
+  "case": "L3b",
+  "composition": "ClubProfileCardGridComposition-Large (ClubProfileCard)",
+  "scored_hosts": 1,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "L3b",
+  "composition": "Portal-Large (PortalScreen)",
+  "scored_hosts": 7,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "L3b",
+  "composition": "TacticalEffectivenessGridComposition-Large (TacticalEffectivenessCard)",
+  "scored_hosts": 1,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "G1",
+  "composition": "PlayerSearchReportGridCompositionBottomBarLarge",
+  "scored_hosts": 6,
+  "pass": true,
+  "worst_px": 0.7,
+  "failing": []
+ },
+ {
+  "case": "CL B",
+  "composition": "PlayerReportOverviewComposition-Large",
+  "scored_hosts": 7,
+  "pass": true,
+  "worst_px": 0.8,
+  "failing": []
+ },
+ {
+  "case": "CL C",
+  "composition": "PlayerReportOverviewComposition-Large",
+  "scored_hosts": 7,
+  "pass": true,
+  "worst_px": 0.8,
+  "failing": []
+ }
+]

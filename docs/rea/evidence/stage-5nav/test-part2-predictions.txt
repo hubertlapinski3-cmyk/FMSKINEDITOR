@@ -1,0 +1,26 @@
+Part 2 predictions — three launches, one change each. Committed BEFORE any launch (2026-11-20).
+
+All runs: exactly 2560x1440 windowed, Information Display Small, Dortmund save only, stock set C builds,
+full rollback and 590 + 3 check. A run is discarded unless the Advice header is near y 122 and the grid is
+16 rows. Rows below are the preview's 0-based design rows.
+
+Launch 1 — remove-only Loans from m_bottom, SquadComposition-Large (candidate override recorded):
+  Prediction: SquadHierachy row 10, MedicalCentre row 12; Loans absent. 7 visible hosts
+  (5 grid + 2 slots). Grid 16 rows; Advice header near y 122.
+
+Launch 2 — reorder-slot: swap the two stock slots SquadHierachy and MedicalCentre:
+  new order m_bottom = [MedicalCentre, SquadHierachy, Loans].
+  Prediction: MedicalCentre row 10, SquadHierachy row 12, Loans row 14; 8 visible hosts, same contents
+  swapped by position. Grid 16 rows; Advice header near y 122.
+
+Launch 3 — instantiation-order control: the A3 change (Happiness added as a fourth m_bottom slot at offset
+  y6, 4x2) WITHOUT extending m_instantiationOrder (order stays [3,4,1,6,0,2,5,7]).
+  Prediction: Happiness starts at row 16, which is beyond the 16-row grid, so it will not be visible;
+  SquadHierachy row 10, MedicalCentre row 12, Loans row 14. 8 visible hosts. Grid 16 rows; Advice header
+  near y 122.
+  Decision rule (owner): if Happiness is visible, drop the 'extend m_instantiationOrder' requirement; if it
+  is not, record the extension as required at runtime. Note for the record: at row 16 Happiness is clipped
+  by the grid either way, so the control cannot separate order necessity from grid clipping; the rule is
+  applied as stated.
+
+Bundle/save/preference hashes and the 590 + 3 check are recorded per launch in its run file.

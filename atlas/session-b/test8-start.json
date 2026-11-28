@@ -1,0 +1,62 @@
+{
+ "at_utc": "2026-11-16T10:04:12Z",
+ "files": {
+  "Manager - Borussia Dortmund (v02).fm": {
+   "bytes": 160119641,
+   "mtime_utc": "2026-11-10T22:16:48Z",
+   "sha256": "2c2e49ded47b9e292c9d8f40748e789f9dffa231dc11808df34619458de3b949"
+  },
+  "Manager - Borussia Dortmund (v03).fm": {
+   "bytes": 161555701,
+   "mtime_utc": "2026-11-10T22:14:41Z",
+   "sha256": "d3eee52d2f3539fa17220a72519e3686d0efd11a6e12392b8c0ccb64575c3513"
+  },
+  "Manager - Borussia Dortmund.fm": {
+   "bytes": 164289329,
+   "mtime_utc": "2026-11-13T10:26:56Z",
+   "sha256": "871a3a72a03054ce0992c01eec825a5e0ead478a3fe440e0af808be4570365ac"
+  },
+  "Michal Markowski - Borussia Dortmund (v02).fm": {
+   "bytes": 141958611,
+   "mtime_utc": "2026-10-30T14:57:23Z",
+   "sha256": "0e0d4d73997b9df85811dd325686c90bc05931cf6d620568982d89f78c903b17"
+  },
+  "Michal Markowski - Borussia Dortmund (v03).fm": {
+   "bytes": 133550840,
+   "mtime_utc": "2026-10-30T14:35:59Z",
+   "sha256": "36f40e13eadb2a98038081c6e98c0b1c095f7ee59da3acf7e410c96c1763e875"
+  },
+  "Michal Markowski - Borussia Dortmund.fm": {
+   "bytes": 151331987,
+   "mtime_utc": "2026-11-04T18:56:29Z",
+   "sha256": "c0aabfb44ab2d2cc8ed832a98a978082079392732c782bad72696b649dcdcb16"
+  },
+  "auto save (v02).fm": {
+   "bytes": 290168349,
+   "mtime_utc": "2026-11-16T08:01:37Z",
+   "sha256": "197533ae07070a12078dcf7ffd9ab2d4665e722a7777ec330f7fbcbe07280f7a"
+  },
+  "auto save.fm": {
+   "bytes": 328078337,
+   "mtime_utc": "2026-11-16T08:56:32Z",
+   "sha256": "c52482babee481982371bd4258bb25489e892a2112825f25b69c5ce8685671cc"
+  },
+  "config.xml": {
+   "bytes": 215,
+   "mtime_utc": "2026-11-05T21:32:09Z",
+   "sha256": "354cc7f8909b49afdd7bb13816cc8c3e3fb5b035263ec031a4a9e3ac2854ab6e"
+  },
+  "last save overwrite backup.fm": {
+   "bytes": 314859703,
+   "mtime_utc": "2026-11-16T08:21:22Z",
+   "sha256": "fd6eea25550441f5454d8efe3b01f72e0b48665b64b98d89787727fc84ec3666"
+  }
+ },
+ "fm_file_count": 9,
+ "inspector_cfg_sha256": "ad6b2013eecb96bede74683338edc19f310044f5e8a3c0cc577a1ea7ff8a7092",
+ "inspector_dll_sha256": "1c698c3db45dc59fcf01fda0c4a8a64819ddc6185982237898ff29638ffd7c6f",
+ "label": "session-start",
+ "other_file_count": 1,
+ "saves_folder": "%USERPROFILE%\\Documents\\Sports Interactive\\Football Manager 27\\games\\",
+ "verify_stock": "STOCK: 67 of 67 UI bundles equal the stock reference hash; update status: same"
+}

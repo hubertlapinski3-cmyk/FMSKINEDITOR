@@ -8,7 +8,7 @@ from unittest import mock
 from skin_editor import config, playops
 from skin_editor.engine import Engine
 
-DUMP = Path(r"__absent_fixture_path__")
+DUMP = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\layout-dumps\layout-dump-C-27.1.0.2505117.json")
 SQUAD = "SquadComposition-Large"
 
 

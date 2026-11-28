@@ -401,7 +401,7 @@ class Comparison(unittest.TestCase):
 
 class LiveWorkspaceGuard(unittest.TestCase):
     def test_the_live_workspace_files_are_unchanged_by_the_test_run(self):
-        ws = Path(os.environ.get("FM27SE_WORKSPACE_REAL", "__absent_ws__"))
+        ws = Path(os.environ.get("FM27SE_WORKSPACE_REAL", r"%USERPROFILE%\AppData\Local\FM27SkinEditor"))
         targets = [ws / "config.json", ws / "layout" / "current.json"]
 
         def hashes():

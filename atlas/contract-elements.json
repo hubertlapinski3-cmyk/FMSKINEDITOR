@@ -1,0 +1,225 @@
+{
+ "bundles_spanned": [
+  "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
+  "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle"
+ ],
+ "candidate_screens": [
+  {
+   "bundles": [
+    "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle"
+   ],
+   "eligible_elements": 2,
+   "screen": "AveragePositionsCard"
+  },
+  {
+   "bundles": [
+    "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle"
+   ],
+   "eligible_elements": 1,
+   "screen": "InterfaceColoursPreferencesCard"
+  }
+ ],
+ "counts": {
+  "C1 name unique to one layout": 10198,
+  "C2 layout belongs to a screen": 5317,
+  "C3+C4 exactly one declaring rule, single compound, no pseudo": 141,
+  "C5 rejected for an inline value of the property (while picking)": 0,
+  "C7 candidates left after the observed filter": 3,
+  "C7 observed present (input)": 3,
+  "layouts with a screen": 2661,
+  "named_elements": 71667,
+  "recorded": 0,
+  "scored": 3,
+  "skipped: layout guid not found by the layout decoder (while picking)": 0
+ },
+ "criteria": "  C0  The element is a real element: its type is not a `Template:<alias>` placeholder (believed to be replaced by the included layout's root at run time; not observed).\n  C1  The element has a non-empty name that occurs in exactly ONE layout of the whole dump, and that layout's guid is unique (so name -> layout is a function), and the name occurs once inside that layout (several same-named instances would carry different run-time classes).\n  C2  Its layout belongs to a screen: it is an area layout (areas.map), a panel layout (panels), or is reached from one through `includes` or `tiles`\n      (breadth-first from the roots in sorted order; the first root to reach it names its `screen`). Layouts reached from none are skipped.\n  C3  One property per element, fixed by its type: SIText -> `color`; every other type -> `background-color`. (`color` is inherited, so the SIText\n      criterion C4 is applied to the element's own compound only; the property stays well defined because exactly one rule declares it for the compound.)\n  C4  Ancestor-independence: among the rules of the measured root sheets (render/sheets.py ROOT_SHEETS) whose LAST compound matches the element's own\n      type/id/classes (pseudo-classes ignored, ancestors ignored), exactly ONE declares the property, and its selector is a single compound with no pseudo-class.\n      So the winning rule does not depend on include ancestors, on the specificity tie-break, or on the hover state.\n  C5  The layout's inline sheet has no value for that property on that element (read with the layout decoder), so the answer is not 'inline'.\n  C6  Deterministic order and spread, no judgement: candidates are sorted by (layout name, element name) inside each layout bundle; the pick takes one from each\n      bundle in turn (bundles in sorted order), skipping a candidate whose screen already has 2 picks or that fails C5, until 10 are scored and 5 more are recorded.\n      The scored list must span at least 3 bundles; if it cannot, `finding` says so and the set is NOT widened.\n\n  C7  Observed at run time (state coverage, not screen coverage). With --observed FILE, only an element listed there as `present` (seen with the inspector on the\n      owner's save, on a screen in its default state, no mutation click needed) is eligible for the scored list. An element whose layout needs a state change to\n      populate (a value edited, funds requested, a contract type) is `state-dependent`: it is recorded, never scored. The offline criteria C1 to C6 describe what is in\n      the dump; C7 is what is instantiated at run time.\n\nReachability (test validity: a test must not fail for a reason unrelated to what it measures). A first run, with no --reachable file, is PROVISIONAL: its\nreachability is \"unverified\". The owner navigates to screens in the game without creating or modifying a save and records them in a --reachable JSON file\n({\"verified_on\": \"YYYY-MM-DD\", \"reachable\": [{\"screen\": ..., \"how\": ...}], \"excluded\": [{\"screen\": ..., \"reason\": ...}]}); a second run then restricts the\ncandidates to those screens. Only the `scored` list counts toward test 2 (threshold 8 of 10, denominator fixed at 10). Every other element the provisional run\npicked goes to `recorded` with the reason it is not scored; it is not tested.",
+ "dump_fingerprint": "65a3d2b49e25a18d9ab5f590158d1a9e62c3af162090e5f51a9e0676160d68e5",
+ "finding": "the scored list spans 2 bundle(s), fewer than 3; the candidate set was not widened",
+ "observed": {
+  "method": "fm_find by element name through the inspector (plugin 0.2.2, game 27.0.1.2503222) on the owner's save; the owner opened each screen; no value was changed",
+  "observed_on": "2026-11-16",
+  "state_dependent": [
+   {
+    "class_": "state-dependent",
+    "element": "base-details-tab-changed-icon",
+    "screen": "ContractNegotiationTool",
+    "seen": "contract terms step (Bonuses & Clauses present), negotiation in progress"
+   },
+   {
+    "class_": "state-dependent",
+    "element": "bonuses-tab-changed-icon",
+    "screen": "ContractNegotiationTool",
+    "seen": "same"
+   },
+   {
+    "class_": "state-dependent",
+    "element": "FrameCompensationWarning",
+    "screen": "ContractBreakdownTool",
+    "seen": "staff contract view; parent SIVisible compensation-warning-visible exists and is hidden"
+   },
+   {
+    "class_": "state-dependent",
+    "element": "AdditionalFundsValue",
+    "screen": "BudgetAdjustmentDialog",
+    "seen": "dialog titled Budget Adjustment opened from Club > Finances > Adjust Transfer Budget"
+   },
+   {
+    "class_": "state-dependent",
+    "element": "AvgWageValue",
+    "screen": "BudgetAdjustmentDialog",
+    "seen": "same"
+   },
+   {
+    "class_": "state-dependent",
+    "element": "textbox",
+    "screen": "Data Hub",
+    "seen": "Tactics > Data Hub default view"
+   },
+   {
+    "class_": "state-dependent",
+    "element": "oop-chance-circle",
+    "screen": "Data Hub",
+    "seen": "same"
+   },
+   {
+    "class_": "state-dependent",
+    "element": "oop-formationused-circle",
+    "screen": "Data Hub",
+    "seen": "same"
+   },
+   {
+    "class_": "state-dependent",
+    "element": "MessagesListSwitch",
+    "screen": "MessagesScreen",
+    "seen": "Portal default view"
+   },
+   {
+    "class_": "state-dependent",
+    "element": "SenderArea",
+    "screen": "MessagesScreen",
+    "seen": "Portal default view (checked twice)"
+   },
+   {
+    "class_": "state-dependent",
+    "element": "UnreadMessagesDot",
+    "screen": "PortalScreen",
+    "seen": "Portal default view"
+   }
+  ]
+ },
+ "reachability": {
+  "excluded": [
+   {
+    "reason": "online state",
+    "screen": "OnlineLobbyBrowser"
+   },
+   {
+    "reason": "not opened; probably a new-game flow",
+    "screen": "AddNationsModal"
+   },
+   {
+    "reason": "needs a live negotiation; the changed-icons are not instantiated on the terms step",
+    "screen": "ContractNegotiationTool"
+   },
+   {
+    "reason": "dialog opened; its two fields are not instantiated",
+    "screen": "BudgetAdjustmentDialog"
+   },
+   {
+    "reason": "staff contract view opened; the warning frame is not instantiated",
+    "screen": "ContractBreakdownTool"
+   }
+  ],
+  "reachable": [
+   {
+    "how": "opened by the owner on the Dortmund save (player average-position map); elements seen present with the inspector",
+    "screen": "AveragePositionsCard"
+   },
+   {
+    "how": "cog > Preferences > Interface > Colours; element seen present (8 instances)",
+    "screen": "InterfaceColoursPreferencesCard"
+   }
+  ],
+  "state": "verified",
+  "verified_on": "2026-11-16"
+ },
+ "recorded": [],
+ "schema": "fm27-atlas-contract-elements/2",
+ "scored": [
+  {
+   "bundle": "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
+   "classes": [
+    "column-direction-normal",
+    "border-radius-global-border",
+    "padding-global-padding-extra-large",
+    "align-self-stretch",
+    "sibutton-background-colour",
+    "flex-1-0-0"
+   ],
+   "element": "average-position-visuals-frame",
+   "expected_rule": {
+    "line": 1833,
+    "rule": 11,
+    "selector": ".sibutton-background-colour",
+    "sheet": "AlwaysAppliedStyleSheet",
+    "sheet_bundle": "ui-styles_assets_default.bundle",
+    "sheet_ordinal": 21
+   },
+   "guid": "16298c92b693769468971ce3c467db53",
+   "layout": "AveragePositionsMapBlock",
+   "property": "background-color",
+   "screen": "AveragePositionsCard",
+   "type": "VisualElement"
+  },
+  {
+   "bundle": "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle",
+   "classes": [
+    "ige-input-rgb",
+    "inputs-text-field-default-small-validation-default-type-filled",
+    "margin-horizontal-global-gap-regular",
+    "flex-no-shrink-class",
+    "align-self-start"
+   ],
+   "element": "thershold-edit-box",
+   "expected_rule": {
+    "line": 18449,
+    "rule": 2637,
+    "selector": ".inputs-text-field-default-small-validation-default-type-filled",
+    "sheet": "AlwaysAppliedStyleSheet",
+    "sheet_bundle": "ui-styles_assets_default.bundle",
+    "sheet_ordinal": 21
+   },
+   "guid": "efa6651f30c8e68468348f355f32feea",
+   "layout": "AttributeColourSelectionTemplate",
+   "property": "background-color",
+   "screen": "InterfaceColoursPreferencesCard",
+   "type": "BindableIntEditBox"
+  },
+  {
+   "bundle": "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
+   "classes": [
+    "tile-states-pass-maps",
+    "block",
+    "flex-grow-class"
+   ],
+   "element": "average-positions-frame",
+   "expected_rule": {
+    "line": 27941,
+    "rule": 4170,
+    "selector": ".tile-states-pass-maps.block",
+    "sheet": "AlwaysAppliedStyleSheet",
+    "sheet_bundle": "ui-styles_assets_default.bundle",
+    "sheet_ordinal": 21
+   },
+   "guid": "16298c92b693769468971ce3c467db53",
+   "layout": "AveragePositionsMapBlock",
+   "property": "background-color",
+   "screen": "AveragePositionsCard",
+   "type": "VisualElement"
+  }
+ ],
+ "scored_threshold": {
+  "of": 10,
+  "required": 8
+ }
+}

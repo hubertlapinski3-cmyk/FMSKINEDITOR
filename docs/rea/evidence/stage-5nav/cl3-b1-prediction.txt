@@ -1,0 +1,12 @@
+CL3 B1 prediction (written before the launch). A GENERATED custom file for SquadComposition-Large (no file exists there today), made from the bundle composition with one edit: Atmosphere location 4x2 -> 4x4 and max 4x4, the same edit as test C. Game stock. Rects in UI units.
+
+Prediction (from test C, measured 2026-11-20 on the same edit): Atmosphere at 2160.2, 753.9, 311.5 x 311.5; Tactics, Training, HumanActionsControlPanelBlock and FirstTeamOverview unchanged; the bottom optional slots as in test C: SquadHierachy row 12, MedicalCentre row 14, Loans hidden (design bottom 12). Every host:
+HumanActionsControlPanelBlock  col   0.0 row  -0.01  rect [28.3, 97.7, 2115.2, 66.4]
+Tactics                        col  26.0 row  -0.01  rect [2160.2, 97.7, 311.5, 311.5]
+FirstTeamOverview              col   0.0 row   0.99  rect [28.3, 179.7, 2115.2, 1213.9]
+Training                       col  26.0 row   3.99  rect [2160.2, 425.8, 311.5, 311.5]
+Atmosphere                     col  26.0 row   7.99  rect [2160.2, 753.9, 311.5, 311.5]
+SquadHierachy                  col  26.0 row  11.99  rect [2160.2, 1082, 311.5, 147.5]
+MedicalCentre                  col  26.0 row  13.99  rect [2160.2, 1246.1, 311.5, 147.5]
+
+Outcomes: 'generated file loaded' if the prediction holds within 1.5 px; 'ignored' if the stock layout shows (Atmosphere 311.5 x 147.5, Loans visible); 'other' for anything else.

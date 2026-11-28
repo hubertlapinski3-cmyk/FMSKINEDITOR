@@ -24,7 +24,9 @@ def command(out, name):
            "--add-data", "%s%sdata" % (ROOT / "data", sep),
            "--add-data", "%s%sdocs" % (ROOT / "docs" / "INGAME-CHECKLIST.md", sep),
            "--add-data", "%s%sdocs/rea/data" % (ROOT / "docs" / "rea" / "data", sep),
+           "--add-data", "%s%s%s" % (ROOT / "docs" / "rea" / "plans" / "ALL1-PANELS.md", sep, "docs/rea/plans"),
            "--add-data", "%s%sskin_editor/render" % (ROOT / "skin_editor" / "render" / "pitch.json", sep),      # measured cell pitch (M3), read by render.pitch
+           "--add-data", "%s%sskin_editor" % (ROOT / "skin_editor" / "build_stamp.json", sep),   # the commit + build time, read by buildinfo
            # UnityPy loads its typetree and resource files by path, and texture codecs are C extensions imported by name
            "--collect-all", "UnityPy", "--collect-all", "texture2ddecoder", "--collect-all", "etcpak",
            "--collect-all", "astc_encoder", "--collect-all", "archspec",            # the ASTC codec asks archspec for the CPU type, and archspec reads json data files: without them every ASTC picture (the icons) failed in the installed app
@@ -59,7 +61,14 @@ def main():
     out = Path(a.out).resolve()
     if (out / a.name).exists():
         shutil.rmtree(out / a.name)
-    r = subprocess.run(command(out, a.name), cwd=str(ROOT))
+    sys.path.insert(0, str(ROOT))
+    from skin_editor import buildinfo                                    # the freeze writes the stamp the app's About and app.state report
+    stamp = buildinfo.write()
+    print("build stamp: %s built %s" % (stamp["commit"] or "(no commit)", stamp["built"]), flush=True)
+    try:
+        r = subprocess.run(command(out, a.name), cwd=str(ROOT))
+    finally:
+        buildinfo.clear()
     if r.returncode:
         return r.returncode
     exe = out / a.name / (a.name + (".exe" if sys.platform == "win32" else ""))

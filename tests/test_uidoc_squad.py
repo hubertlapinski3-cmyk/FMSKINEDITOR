@@ -20,9 +20,9 @@ from skin_editor.uidoc import Source, build_document
 from skin_editor.uidoc.inventory import collect
 from skin_editor.uidoc.model import ROOT
 
-ARCHIVE = Path(os.environ.get("UIDOC_ARCHIVE", r"__absent_fixture_path__"))
+ARCHIVE = Path(os.environ.get("UIDOC_ARCHIVE", r"%USERPROFILE%\Documents\FMSKINSTUDIO\bundle-sets-20261117"))
 SETC = Path(os.environ.get("UIDOC_C_AA") or (next(iter(sorted(ARCHIVE.glob("set-C-*"))), Path("missing")) / "StandaloneWindows64"))
-C_DUMP = Path(os.environ.get("UIDOC_C_DUMP", r"__absent_fixture_path__"))
+C_DUMP = Path(os.environ.get("UIDOC_C_DUMP", r"%USERPROFILE%\Documents\FMSKINSTUDIO\layout-dumps\layout-dump-C-27.1.0.2505117.json"))
 COMPOSITION = "SquadComposition-Standard"
 KINDS = {"layouts": "layout", "tiles": "tile", "templates": "template", "stylesheets": ("stylesheet", "inline_sheet"), "rules": "rule", "tokens": "token",
          "hard_coded_colours": "hard_coded_colour", "fonts": "font", "images": "image", "compositions": "composition", "bundles": "bundle",

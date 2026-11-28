@@ -1,0 +1,837 @@
+[
+ {
+  "type": "PanelRootElement",
+  "name": "DefaultLayerSettings",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "UIDocumentRootElement",
+  "name": "MainUIDocument-container",
+  "classes": [
+   "unity-ui-document__root"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "MenuBody",
+  "classes": [
+   "main-menu-layer-body"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "Panel",
+  "name": "TacticalPlannerTool",
+  "classes": [
+   "panel",
+   "panel--visible"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRoot",
+  "name": "root",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ComponentElement",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableSwitchElement",
+  "name": "",
+  "classes": [
+   "switch-element",
+   "bindable-switch-element",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableSwitchElement",
+  "name": "",
+  "classes": [
+   "switch-element",
+   "bindable-switch-element",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "non-phone-panels",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "TacticCreated",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BaseCardTemplateImpl",
+  "name": "CardController",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "543219c0235e5834d9a9a6ac1bae3bc0",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "CardContainer",
+  "classes": [
+   "tool-container"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "CardContent",
+  "classes": [
+   "tool-content-container"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingVariables",
+  "name": "SpeakToVariables",
+  "classes": [
+   "height-100-percent"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIStyleSetter",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "",
+  "classes": [
+   "flex-grow-class",
+   "speakto-panel-left-aligned"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingVariables",
+  "name": "BindingVariables",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIImage",
+  "name": "Card-frame",
+  "classes": [
+   "unity-image",
+   "siimage",
+   "padding-horizontal-global-padding-none",
+   "justify-content-space-between"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SISafeAreaElement",
+  "name": "GridSafeArea",
+  "classes": [
+   "flex-grow-class",
+   "align-self-stretch-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ScalableBindableGridLayoutElement",
+  "name": "GridLayout",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRemapper",
+  "name": "",
+  "classes": [
+   "grid-content-wrapper"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "FixedAspectGridLayoutElement",
+  "name": "",
+  "classes": [
+   "si-tile-layout"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIScrollView",
+  "name": "",
+  "classes": [
+   "unity-scroll-view",
+   "unity-scroll-view--scroll",
+   "unity-scroll-view--vertical",
+   "siscrollview"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-and-vertical-scroll-container",
+  "classes": [
+   "unity-scroll-view__content-and-vertical-scroll-container"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-viewport",
+  "classes": [
+   "unity-scroll-view__content-viewport",
+   "unity-scroll-view__content-viewport--vertical"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-container",
+  "classes": [
+   "unity-scroll-view__content-container",
+   "unity-scroll-view__content-container--vertical"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "GridLayoutElementContent",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableVariableSizedGridElement",
+  "name": "Body",
+  "classes": [
+   "si-tile",
+   "grid-element-scope"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRemapper",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BlockElement",
+  "name": "",
+  "classes": [
+   "grid-element--Block"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingExpect",
+  "name": "",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIVisible",
+  "name": "",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "EventTrigger",
+  "name": "",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingVariables",
+  "name": "BindingVariables",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingSetter",
+  "name": "",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TutorialAnchorElement",
+  "name": "",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "TemplateContainer",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ComponentElement",
+  "name": "",
+  "classes": [
+   "base-template-grow",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TabGroup",
+  "name": "",
+  "classes": [
+   "tabgroup",
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SwitchElement",
+  "name": "TabsContent",
+  "classes": [
+   "switch-element",
+   "base-template-grow",
+   "tabgroup__tabscontent"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ComponentElement",
+  "name": "",
+  "classes": [
+   "base-template-grow",
+   "row-direction-always-normal"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ToggleRestrictedFocusContentContainer",
+  "name": "",
+  "classes": [
+   "flex-grow-class",
+   "row-direction-normal"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingSetter",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TabGroup",
+  "name": "",
+  "classes": [
+   "tabgroup",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SwitchElement",
+  "name": "TabsContent",
+  "classes": [
+   "switch-element",
+   "flex-grow-class",
+   "tabgroup__tabscontent"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableSwitchElement",
+  "name": "Overview",
+  "classes": [
+   "switch-element",
+   "bindable-switch-element",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindableSwitchElement",
+  "name": "Expanded",
+  "classes": [
+   "switch-element",
+   "bindable-switch-element",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TemplateContainer",
+  "name": "OutsideMatchExpanded",
+  "classes": [
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ComponentElement",
+  "name": "",
+  "classes": [
+   "components-frames-team-selection-table",
+   "flex-grow-class",
+   "no-padding",
+   "flex-shrink-class",
+   "border-color-layout-modules-block-border-colour"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "",
+  "classes": [
+   "row-direction-normal",
+   "flex-grow-class",
+   "align-self-stretch-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "TutorialAnchorElement",
+  "name": "",
+  "classes": [
+   "row-direction-normal",
+   "base-template-grow"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "StreamedTable",
+  "name": "Table",
+  "classes": [
+   "streamed-list-view",
+   "streamed-table",
+   "tactics-visualiser-table",
+   "padding-right-global-padding-small",
+   "margin-right-global-gap-large",
+   "align-items-start",
+   "flex-grow-class",
+   "align-self-stretch",
+   "navigatable-no-cursor"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VirtualisedList",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIScrollView",
+  "name": "",
+  "classes": [
+   "unity-scroll-view",
+   "virtualised-list__scroll-view",
+   "unity-scroll-view--scroll",
+   "unity-scroll-view--vertical-horizontal",
+   "siscrollview"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-and-vertical-scroll-container",
+  "classes": [
+   "unity-scroll-view__content-and-vertical-scroll-container"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-viewport",
+  "classes": [
+   "unity-scroll-view__content-viewport",
+   "unity-scroll-view__content-viewport--vertical-horizontal"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "VisualElement",
+  "name": "unity-content-container",
+  "classes": [
+   "unity-scroll-view__content-container",
+   "unity-scroll-view__content-container--vertical-horizontal"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "DropTarget",
+  "name": "View",
+  "classes": [
+   "virtualised-list__view"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRoot",
+  "name": "",
+  "classes": [
+   "streamed-table__row",
+   "row-direction-normal",
+   "streamed-list-view__disable-controller-cell",
+   "streamed-list-view-item",
+   "virtualised-list__item",
+   "virtualised-list__item--first"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingExpect",
+  "name": "",
+  "classes": [],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "BindingRemapper",
+  "name": "row-remapper",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ComponentElement",
+  "name": "",
+  "classes": [
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "FMDraggableObject",
+  "name": "DragObject",
+  "classes": [
+   "row-direction-normal"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "Cell",
+  "name": "",
+  "classes": [
+   "streamed-table__cell"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "ComponentElement",
+  "name": "",
+  "classes": [
+   "row-direction-normal"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIStyleSetter",
+  "name": "",
+  "classes": [
+   "row-direction-normal",
+   "flex-grow-class"
+  ],
+  "states": [
+   "hover",
+   "enabled"
+  ]
+ },
+ {
+  "type": "SIStyleSetter",
+  "name": "",
+  "classes": [
+   "flex-grow-class",
+   "buttons-button-tactics-picked-position",
+   "tactics-visualiser-player-position-type-gk-colour"
+  ],
+  "states": [
+   "enabled"
+  ]
+ }
+]

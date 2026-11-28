@@ -1,0 +1,16 @@
+JX X1 prediction (written before the launch), taken from the wired preview with the custom file applied. Game stock. Rects in UI units (SquadScreen content rect [15.6, 85.9, 2468.8, 1319.3]).
+
+X1 (move). SquadComposition-Large generated from the bundle; Training (4x4) and Atmosphere (4x2) differ in size, so they cannot trade positions: they trade PLACES in the right column (Atmosphere to y4, Training to y6, rows 4-5 and 6-9, no overlap, the design bottom stays 10). Expected: the column Tactics, Atmosphere, Training, then the bottom slots at rows 10, 12, 14.
+
+Every host (graded against):
+HumanActionsControlPanelBlock  col     0 row      0  rect [27.6, 97.9, 2116, 66]
+Tactics                        col    26 row      0  rect [2159.6, 97.9, 312, 312]
+FirstTeamOverview              col     0 row      1  rect [27.6, 179.9, 2116, 1214]
+Atmosphere                     col    26 row      4  rect [2159.6, 425.9, 312, 148]
+Training                       col    26 row      6  rect [2159.6, 589.9, 312, 312]
+SquadHierachy                  col    26 row     10  rect [2159.6, 917.9, 312, 148]
+MedicalCentre                  col    26 row     12  rect [2159.6, 1081.9, 312, 148]
+Loans                          col    26 row     14  rect [2159.6, 1245.9, 312, 148]
+
+
+Outcomes: 'shows as predicted' (every host within 1.5 px); 'ignored' (the stock layout shows); 'other'.

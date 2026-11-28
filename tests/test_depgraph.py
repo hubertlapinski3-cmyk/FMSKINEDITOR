@@ -12,7 +12,7 @@ from pathlib import Path
 from skin_editor import config, depgraph, gameinstall, graphview, inventory, registry
 from tests.test_inventory import FIXTURE, make_install, tree_hashes
 
-SETC = Path(os.environ.get("FM27SE_SETC", r"__absent_fixture_path__"))
+SETC = Path(os.environ.get("FM27SE_SETC", r"%USERPROFILE%\Documents\FMSKINSTUDIO\bundle-sets-20261117\set-C-ccf4d25f\StandaloneWindows64"))
 
 
 # ---------------------------------------------------------------- synthetic registry content

@@ -2,6 +2,38 @@
 
 All notable changes to **FM Skin Studio** are documented here.
 
+<<<<<<< HEAD
+=======
+## [1.5.1] - 2026-11-24
+
+### New & Fixed
+- **FM27 `27.1.1` support**: verified layout compatibility and updated stock baseline support for FM27 build `27.1.1.2511875`.
+- **"FM27 was updated" launch banner & reread flow**: when `update.status` detects `catalog_changed`, Studio now displays a top launch banner (*"FM27 was updated. Studio needs to reread the game before installing anything."*) with a **Reread now** button that runs the guided reread flow and reports the result, while **Game Layouts** keeps working throughout.
+- **Clearer Restore stock explanation**: when Restore stock refuses old-build backups after a game update, Studio now explains why mixing two builds is unsafe and how to verify in Steam and reread first.
+- **Build-tagged measurement labels**: confidence labels now tag the build they were measured on, including carried-over entries (`measured (27.1.0, carried over to 27.1.1)`).
+- **Information Display viewport profiles**: added `2560x1440 fullscreen, Medium, Larger` (`25x13`) and `2560x1440 fullscreen, Large, Larger` (`20x11`) alongside `2560x1440 fullscreen, Small, Larger` (`30x16`).
+
+>>>>>>> release/1.5.1
+## [1.6.0-rc.1] - 2026-11-27
+
+### New
+- **Game view**: browse the game's own screens like the game (menus, subtabs, profiles). Every tile shows a **Schematic** - the stock structure in stock colours, for everyone, no captures needed ("Schematic. The game fills in the content."); with your own capture folder, tiles show **cut-outs** at their measured rectangles (alignment verified after the unified-placement fix). One toggle switches all tiles; edit mode works the same in both. Match coverage is 1 of 24 and is shown as such.
+- **Colour handoff**: click a tile, tint it approximately, open the token in the styles editor.
+- **Squad edit + Apply/Rollback** through the same legality gates as Game Layouts, with the transaction journal and "Restore to before Apply" / "Mark resolved" recovery.
+
+### Fixed
+- **Cut-out alignment**: one unified placement function for cut-outs, the edit overlay and the runtime pane (938/1049 crops within 1 px; measured sets unchanged, PAR1).
+- **Tile colour tokens**: the tile inspector finds the game tokens again (`nav.tile_tokens`), with the rule source.
+- **Multi-file USS diagnostics**: `@import` chains resolve relative to the importing sheet, variables from any sheet of the same skin count as defined, missing imports are errors with file and line, and packaging warnings (a TESTING sheet in a release, token hues outside the skin's accent family, global border-width zeroing) are reported. CTRL27: 27 false errors and ~1,200 false warnings -> 0 errors.
+- **Layout transaction recovery**: a failed rollback no longer blocks Apply silently - the refusal carries the reason and the recovery actions.
+- **Captures folder**: flat and nested layouts both index recursively; Studio reports the capture count.
+
+### Docs
+- Reworked user guide (Game view, captures), owner test sheet (GV1), SKIN-CTRL1 third-party analysis, PAR1/ALIGN1 placement verification records.
+
+### Experimental (unchanged, off by default)
+- Slot edits, bundle layout edits, experimental bundle tile sizes.
+
 ## [1.5.1] - 2026-11-24
 
 ### New & Fixed

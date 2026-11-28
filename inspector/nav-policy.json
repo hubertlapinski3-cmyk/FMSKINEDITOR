@@ -1,0 +1,783 @@
+{
+  "schema": "fm27-nav-policy/1",
+  "version": "0.2.36-scan-nav",
+  "name": "FM27 inspector navigation policy",
+  "match": "exact equality on the whole normalised name/id/class; no substring search and no ancestor-token deny",
+  "allow": {
+    "mainTabs": ["Portal", "Squad", "Tactics", "Recruitment", "Training", "Club"],
+    "mainPanels": [
+      "PortalScreen", "SquadScreen", "TacticalPlannerTool", "RecruitmentScreen", "TrainingScreen", "ClubScreen"
+    ],
+    "subPanels": [
+      "CompetitionFixturesTool",
+      "CareerStatsInMatchCard",
+      "ClubProfileInMatchCard",
+      "CompetitionInMatchCard",
+      "CustomPortalPostMatchFindingsCard",
+      "CustomPortalPreMatchAnalysisCard",
+      "FullScreenTeamSelection",
+      "MatchDayInfoCard",
+      "MatchDetailLevel",
+      "MatchEventsCard",
+      "MatchMomentumCard",
+      "MatchMomentumDH",
+      "MatchOppositionInstructionsTool",
+      "MatchPenaltiesTool",
+      "MatchPreparationMessageCard",
+      "MatchPreviewCard",
+      "MatchSetPiecesTool",
+      "MatchStatsCard",
+      "MatchTactics",
+      "NationalTeamContainerProfileInMatchCard",
+      "PassMapsMatch_Card",
+      "PlayerFormInMatchCard",
+      "PlayerSeasonStatsInMatchCard",
+      "PlayersInvolvedInMatchesPortalCard"
+    ],
+    "profilePanels": [
+      "PlayerReport", "PlayerReportPersonal", "PlayerReportPerformance",
+      "PlayerReportDevelopmentProgressReportCard", "NonPlayerReport", "NonPlayerReportPersonal"
+    ],
+    "mainTabElements": [
+      "PortalButton", "SquadButton", "TacticsButton", "RecruitmentButton", "TrainingButton", "ClubButton",
+      "ClubTacticsButton"
+    ],
+    "backElements": ["BackButton", "BackButtonWidget", "Back"],
+    "continueElements": ["ContinueButton", "ContinueButtonWidget", "Continue"],
+    "dropdownElements": ["SecondaryTabDropdownButton", "NavTabDropdown"],
+    "playerRowTemplate": "player-name-button-template",
+    "elementRoles": ["main-tab", "secondary-tab", "player-row", "back", "continue", "load-card"],
+    "exitFlow": ["force-quit"],
+    "moreOverflow": {
+      "name": "SecondaryTabDropdownButton",
+      "ancestor": "MoreButton",
+      "container": "SecondaryNavigationBar",
+      "entryList": "SecondaryTabsList",
+      "notes": "the secondary tab bar's More overflow, selected only through SIDropdown.TrySetSelectedValue with an exact option; tab switching only, never a click"
+    },
+    "profileTabs": [
+      {"id":"PlayerReport/Overview","role":"profile-tab","panel":"OverviewTitleBar","handler":"SIButton","element":"","text":"Overview","anchorNote":"session-relative path is a note only; matching is by label","anchor":"P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/0/0/0/0/0","opens":"PlayerReport"},
+      {"id":"PlayerReport/Personal","role":"profile-tab","panel":"OverviewTitleBar","handler":"SIDropdown","element":"SecondaryTabDropdownButton","text":"Personal","anchorNote":"session-relative path is a note only; matching is by label","anchor":"P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1/0","option":"read at runtime","opens":"PlayerReportPersonal"},
+      {"id":"PlayerReport/Contract","role":"profile-tab","panel":"OverviewTitleBar","handler":"SIDropdown","element":"SecondaryTabDropdownButton","text":"Contract","anchorNote":"session-relative path is a note only; matching is by label","anchor":"P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/2/0/0/0/0/0","option":"read at runtime","opens":"unknown"},
+      {"id":"PlayerReport/Transfer","role":"profile-tab","panel":"OverviewTitleBar","handler":"SIDropdown","element":"SecondaryTabDropdownButton","text":"Transfer","anchorNote":"session-relative path is a note only; matching is by label","anchor":"P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/3/0/0/0/0/0","option":"read at runtime","opens":"unknown"},
+      {"id":"PlayerReport/Development","role":"profile-tab","panel":"OverviewTitleBar","handler":"SIDropdown","element":"SecondaryTabDropdownButton","text":"Development","anchorNote":"session-relative path is a note only; matching is by label","anchor":"P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/4/0/0/0/0/0","option":"read at runtime","opens":"PlayerReportDevelopmentProgressReportCard"},
+      {"id":"PlayerReport/Performance","role":"profile-tab","panel":"OverviewTitleBar","handler":"SIDropdown","element":"SecondaryTabDropdownButton","text":"Performance","anchorNote":"session-relative path is a note only; matching is by label","anchor":"P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/5/0/0/0/0/0","option":"read at runtime","opens":"PlayerReportPerformance"},
+      {"id":"PlayerReport/Career","role":"profile-tab","panel":"OverviewTitleBar","handler":"SIDropdown","element":"SecondaryTabDropdownButton","text":"Career","anchorNote":"session-relative path is a note only; matching is by label","anchor":"P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/6/0/0/0/0/0","option":"read at runtime","opens":"unknown"},
+      {"id":"PlayerReport/Comparison","role":"profile-tab","panel":"OverviewTitleBar","handler":"SIButton","element":"","text":"Comparison","anchorNote":"session-relative path is a note only; matching is by label","anchor":"P1/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/7/0/0/0/0","opens":"unknown"}
+    ],
+    "textLinks": [
+      {
+        "id": "SquadScreen/Gregor Kobel",
+        "role": "text-link",
+        "panel": "SquadScreen",
+        "element": "primary-text",
+        "text": "Gregor Kobel",
+        "linkId": 0,
+        "notes": "the only rich-text link action: SIText.InvokeLink(0) on the exact squad row; the owner click hit this SIText, not a NavigableLink"
+      },
+      {
+        "id": "SquadScreen/Waldemar Anton",
+        "role": "text-link",
+        "panel": "SquadScreen",
+        "element": "primary-text",
+        "text": "Waldemar Anton",
+        "linkId": 0,
+        "notes": "outfield-player profile test (I2): same primary-text link 0, not a goalkeeper"
+      }
+    ],
+    "tabBars": [
+      {
+        "name": "MainNav",
+        "role": "main",
+        "entryList": "ManagingClubButtons",
+        "proofPath": "P3/0/3/0/0/0/0/0/0/0",
+        "proof": "measured tree run 20261120T093637Z (2560x1440): MainNav is the 2500x53.7 top bar and contains BackButtonWidget/SIButton#BackButton, ForwardButton, SIButton#ClubButton (history icon), the clock and Continue. The main tab controls are NOT those: they sit deeper at MainNavigationBar > MenuBar > ButtonGroup#ManagingClubButtons as six SIButton#buttons-button-navigation-default entries (Portal, Squad, ClubTactics/Tactics, Recruitment, Training, Club). Container alone is therefore not enough; the entry list is required."
+      },
+      {
+        "name": "SecondaryNavigationBar",
+        "role": "sub",
+        "entryList": "SecondaryTabsList",
+        "proofPath": "P3/0/3/0/0/0/0/2",
+        "proof": "measured tree run 20261120T093637Z: SecondaryNavigationBar is the 2500x30.3 second row and contains SecondaryNavigationBarTabs > SecondaryNavigationTabs > StreamedObjectList#SecondaryTabsList with the visible sub-tab controls (SIButton, or SIDropdown#SecondaryTabDropdownButton when a tab is collapsed), plus a separate Bookmarks region (StreamedObjectList#BookmarksList with SIButton#BookmarkButton) that is outside SecondaryTabsList and is not a sub-tab."
+      }
+    ],
+    "tabs": [
+    {
+      "id": "Portal",
+      "kind": "tab",
+      "container": "MainNav",
+      "handler": "SIButton",
+      "elementName": "buttons-button-navigation-default",
+      "ancestor": "PortalButton",
+      "text": "",
+      "panel": "PortalScreen",
+      "path": "P2/0/3/0/0/0/0/0/0/0/2/1/0/0/0/0/0/0/0/0/1/0/0/0",
+      "notes": "main navigation entry inside ButtonGroup#ManagingClubButtons; opens the panel this session measured"
+    },
+    {
+      "id": "Squad",
+      "kind": "tab",
+      "container": "MainNav",
+      "handler": "SIButton",
+      "elementName": "buttons-button-navigation-default",
+      "ancestor": "SquadButton",
+      "text": "",
+      "panel": "SquadScreen",
+      "path": "P2/0/3/0/0/0/0/0/0/0/2/1/0/0/0/0/0/0/0/0/2/0/0/0",
+      "notes": "main navigation entry inside ButtonGroup#ManagingClubButtons; opens the panel this session measured"
+    },
+    {
+      "id": "Tactics",
+      "kind": "tab",
+      "container": "MainNav",
+      "handler": "SIButton",
+      "elementName": "buttons-button-navigation-default",
+      "ancestor": "ClubTacticsButton",
+      "text": "",
+      "panel": "TacticalPlannerTool",
+      "path": "P2/0/3/0/0/0/0/0/0/0/2/1/0/0/0/0/0/0/0/0/3/0/0/0",
+      "notes": "main navigation entry inside ButtonGroup#ManagingClubButtons; opens the panel this session measured"
+    },
+    {
+      "id": "Recruitment",
+      "kind": "tab",
+      "container": "MainNav",
+      "handler": "SIButton",
+      "elementName": "buttons-button-navigation-default",
+      "ancestor": "RecruitmentButton",
+      "text": "",
+      "panel": "PlayerSearchReport",
+      "path": "P2/0/3/0/0/0/0/0/0/0/2/1/0/0/0/0/0/0/0/0/4/0/0/0",
+      "notes": "main navigation entry inside ButtonGroup#ManagingClubButtons; opens the panel this session measured"
+    },
+    {
+      "id": "Training",
+      "kind": "tab",
+      "container": "MainNav",
+      "handler": "SIButton",
+      "elementName": "buttons-button-navigation-default",
+      "ancestor": "TrainingButton",
+      "text": "",
+      "panel": "TacticalEffectivenessCard",
+      "path": "P2/0/3/0/0/0/0/0/0/0/2/1/0/0/0/0/0/0/0/0/5/0/0/0",
+      "notes": "main navigation entry inside ButtonGroup#ManagingClubButtons; opens the panel this session measured"
+    },
+    {
+      "id": "Club",
+      "kind": "tab",
+      "container": "MainNav",
+      "handler": "SIButton",
+      "elementName": "buttons-button-navigation-default",
+      "ancestor": "ClubButton",
+      "text": "",
+      "panel": "ClubProfileCard",
+      "path": "P2/0/3/0/0/0/0/0/0/0/2/1/0/0/0/0/0/0/0/0/6/0/0/0",
+      "notes": "main navigation entry inside ButtonGroup#ManagingClubButtons; opens the panel this session measured"
+    },
+    {
+      "id": "PortalScreen/Overview",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Overview",
+      "panel": "PortalScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PortalScreen"
+    },
+    {
+      "id": "PortalScreen/Messages",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Messages",
+      "panel": "PortalScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PortalScreen"
+    },
+    {
+      "id": "PortalScreen/Calendar",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Calendar",
+      "panel": "PortalScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/2/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PortalScreen"
+    },
+    {
+      "id": "PortalScreen/News",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "News",
+      "panel": "PortalScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/3/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PortalScreen"
+    },
+    {
+      "id": "PortalScreen/Competitions",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Competitions",
+      "panel": "PortalScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/4/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PortalScreen"
+    },
+    {
+      "id": "PortalScreen/Career",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Career",
+      "panel": "PortalScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/5/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PortalScreen"
+    },
+    {
+      "id": "SquadScreen/Overview",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Overview",
+      "panel": "SquadScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on SquadScreen"
+    },
+    {
+      "id": "SquadScreen/First Team",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "First Team",
+      "panel": "SquadScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1/0",
+      "notes": "sub-tab in SecondaryTabsList on SquadScreen"
+    },
+    {
+      "id": "SquadScreen/Borussia Dortmund U19",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Borussia Dortmund U19",
+      "panel": "SquadScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/2/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on SquadScreen"
+    },
+    {
+      "id": "SquadScreen/Borussia Dortmund II",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Borussia Dortmund II",
+      "panel": "SquadScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/3/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on SquadScreen"
+    },
+    {
+      "id": "SquadScreen/Dynamics",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Dynamics",
+      "panel": "SquadScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/4/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on SquadScreen"
+    },
+    {
+      "id": "SquadScreen/Loans",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Loans",
+      "panel": "SquadScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/5/0/0/0/1",
+      "notes": "sub-tab in SecondaryTabsList on SquadScreen"
+    },
+    {
+      "id": "SquadScreen/Youth Setup",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Youth Setup",
+      "panel": "SquadScreen",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/6/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on SquadScreen"
+    },
+    {
+      "id": "TacticalPlannerTool/Overview",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Overview",
+      "panel": "TacticalPlannerTool",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on TacticalPlannerTool"
+    },
+    {
+      "id": "TacticalPlannerTool/Set Pieces",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Set Pieces",
+      "panel": "TacticalPlannerTool",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1",
+      "notes": "sub-tab in SecondaryTabsList on TacticalPlannerTool"
+    },
+    {
+      "id": "TacticalPlannerTool/Penalties",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Penalties",
+      "panel": "TacticalPlannerTool",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/2/0/0/0/1",
+      "notes": "sub-tab in SecondaryTabsList on TacticalPlannerTool"
+    },
+    {
+      "id": "TacticalPlannerTool/Opposition",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Opposition",
+      "panel": "TacticalPlannerTool",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/3/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on TacticalPlannerTool"
+    },
+    {
+      "id": "TacticalPlannerTool/Tactics Feedback",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Tactics Feedback",
+      "panel": "TacticalPlannerTool",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/4/0/0/0/1",
+      "notes": "sub-tab in SecondaryTabsList on TacticalPlannerTool"
+    },
+    {
+      "id": "TacticalPlannerTool/Data Hub",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Data Hub",
+      "panel": "TacticalPlannerTool",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/5/0/0/0/1",
+      "notes": "sub-tab in SecondaryTabsList on TacticalPlannerTool"
+    },
+    {
+      "id": "PlayerSearchReport/Overview",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Overview",
+      "panel": "PlayerSearchReport",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PlayerSearchReport"
+    },
+    {
+      "id": "PlayerSearchReport/Player Database",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Player Database",
+      "panel": "PlayerSearchReport",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/1",
+      "notes": "sub-tab in SecondaryTabsList on PlayerSearchReport"
+    },
+    {
+      "id": "PlayerSearchReport/Scouting",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Scouting",
+      "panel": "PlayerSearchReport",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/2/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PlayerSearchReport"
+    },
+    {
+      "id": "PlayerSearchReport/Planner",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Planner",
+      "panel": "PlayerSearchReport",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/3/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PlayerSearchReport"
+    },
+    {
+      "id": "PlayerSearchReport/TransferRoom",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "TransferRoom",
+      "panel": "PlayerSearchReport",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/4/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PlayerSearchReport"
+    },
+    {
+      "id": "PlayerSearchReport/Transfers",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Transfers",
+      "panel": "PlayerSearchReport",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/5/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PlayerSearchReport"
+    },
+    {
+      "id": "PlayerSearchReport/Shortlists",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Shortlists",
+      "panel": "PlayerSearchReport",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/6/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on PlayerSearchReport"
+    },
+    {
+      "id": "PlayerSearchReport/Staff Recruitment",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Staff Recruitment",
+      "panel": "PlayerSearchReport",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/7/0/0/0/1/0",
+      "notes": "sub-tab in SecondaryTabsList on PlayerSearchReport"
+    },
+    {
+      "id": "TacticalEffectivenessCard/Overview",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Overview",
+      "panel": "TacticalEffectivenessCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on TacticalEffectivenessCard"
+    },
+    {
+      "id": "TacticalEffectivenessCard/Tactical Effectiveness",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Tactical Effectiveness",
+      "panel": "TacticalEffectivenessCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on TacticalEffectivenessCard"
+    },
+    {
+      "id": "TacticalEffectivenessCard/Individual Training",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Individual Training",
+      "panel": "TacticalEffectivenessCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/2/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on TacticalEffectivenessCard"
+    },
+    {
+      "id": "TacticalEffectivenessCard/Mentoring",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Mentoring",
+      "panel": "TacticalEffectivenessCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/3/0/0/0/1",
+      "notes": "sub-tab in SecondaryTabsList on TacticalEffectivenessCard"
+    },
+    {
+      "id": "TacticalEffectivenessCard/Training Intensity",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Training Intensity",
+      "panel": "TacticalEffectivenessCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/4/0/0/0/1",
+      "notes": "sub-tab in SecondaryTabsList on TacticalEffectivenessCard"
+    },
+    {
+      "id": "TacticalEffectivenessCard/Coach Assignments",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Coach Assignments",
+      "panel": "TacticalEffectivenessCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/5/0/0/0/1",
+      "notes": "sub-tab in SecondaryTabsList on TacticalEffectivenessCard"
+    },
+    {
+      "id": "TacticalEffectivenessCard/Medical Centre",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Medical Centre",
+      "panel": "TacticalEffectivenessCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/6/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on TacticalEffectivenessCard"
+    },
+    {
+      "id": "ClubProfileCard/Overview",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Overview",
+      "panel": "ClubProfileCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on ClubProfileCard"
+    },
+    {
+      "id": "ClubProfileCard/Club Profile",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Club Profile",
+      "panel": "ClubProfileCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/1/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on ClubProfileCard"
+    },
+    {
+      "id": "ClubProfileCard/Club Vision",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Club Vision",
+      "panel": "ClubProfileCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/2/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on ClubProfileCard"
+    },
+    {
+      "id": "ClubProfileCard/Supporters",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Supporters",
+      "panel": "ClubProfileCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/3/0/0/0/1",
+      "notes": "sub-tab in SecondaryTabsList on ClubProfileCard"
+    },
+    {
+      "id": "ClubProfileCard/Staff",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Staff",
+      "panel": "ClubProfileCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/4/0/0/0/1",
+      "notes": "sub-tab in SecondaryTabsList on ClubProfileCard"
+    },
+    {
+      "id": "ClubProfileCard/Responsibilities",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIButton",
+      "elementName": "",
+      "ancestor": "",
+      "text": "Responsibilities",
+      "panel": "ClubProfileCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/5/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on ClubProfileCard"
+    },
+    {
+      "id": "ClubProfileCard/Finances",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Finances",
+      "panel": "ClubProfileCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/6/0/0/0/1/0",
+      "notes": "sub-tab in SecondaryTabsList on ClubProfileCard"
+    },
+    {
+      "id": "ClubProfileCard/Club History",
+      "kind": "sub-tab",
+      "container": "SecondaryNavigationBar",
+      "handler": "SIDropdown",
+      "elementName": "SecondaryTabDropdownButton",
+      "ancestor": "",
+      "text": "Club History",
+      "panel": "ClubProfileCard",
+      "path": "P2/0/3/0/0/0/0/2/0/1/1/0/0/1/0/0/0/0/0/0/7/0/0/0/0/0",
+      "notes": "sub-tab in SecondaryTabsList on ClubProfileCard"
+    }
+  ],
+    "loadCards": [
+      {
+        "kind": "load-card",
+        "type": "SIButton",
+        "name": "layout-tile-interaction-button",
+        "classes": ["anchor-loadmostrecentsave"],
+        "id": "SIButton#layout-tile-interaction-button.anchor-loadmostrecentsave",
+        "notes": "the exact 'load most recent save' card handler on the start screen; the only load-card target"
+      }
+    ]
+  },
+  "deny": {
+    "panels": [
+      "Preferences", "PreferencesPanel", "PreferencesCard", "PreferencesFMMenuCard", "PreferencesFirstBoot",
+      "PreferencesFullscreenMenuCard", "InterfaceColoursPreferencesCard", "InterfaceColoursPreferencesCard_Phone",
+      "DataLanguagePreferences", "ShortcutsPreferences", "MatchPreferencesCard", "AdvancedSettingsCard",
+      "Settings", "Options", "Data Hub", "Online", "OnlineCareerPreferences", "OnlineCareerPreferencesFullScreen",
+      "OnlineLobbyBrowser", "OnlineManagerAndGameStatus", "OnlineManagerAndGameStatusFullscreen",
+      "OnlineMatchesInProgressCard", "OnlineStartOrJoinReport", "Multiplayer", "Workshop", "Store", "TouchStore",
+      "StartScreenStore", "StartScreenTouchStore", "StoreBoardOverrideCard", "StoreRecruitmentContractsCard",
+      "StoreRecruitmentShortlistCard", "StoreSquadLoansCard", "Community", "Cloud", "CloudSave",
+      "SaveGame", "SaveGameBrowser", "SaveNeedsReconcileDialog", "RestoreUnsavedGameDialog",
+      "LoadGame", "LoadGameBrowser", "LoadGameBrowserFullscreen", "LoadGameDetailsFloatingBlock",
+      "LoadGameLoadingScreen", "LoadPreviousSavesNoticeDialog", "AddOnSaveBrowser", "AddOnLoadBrowser",
+      "FMMenu", "FMMenuCard", "FMMenuScreen", "MainMenu", "MainMenuBackground", "QuitGame", "QuitConfirm",
+      "ExitGame", "ConfirmDialog", "DeleteSave", "OverwriteSave", "TimeAdvance", "InstantResult", "Holiday",
+      "Resign", "Sack", "TransferOffer", "ContractOffer", "TeamTalk", "Substitution"
+    ],
+    "elements": [
+      "PreferencesButton", "Preferences", "SettingsButton", "Settings", "OptionsButton", "OnlineButton",
+      "MultiplayerButton", "WorkshopButton", "StoreButton", "CommunityButton", "CloudButton",
+      "SaveGameButton", "LoadGameButton", "SaveButton", "LoadButton", "OverwriteButton", "DeleteButton",
+      "ConfirmButton", "AcceptButton", "SubmitButton", "AgreeButton", "YesButton", "OkButton",
+      "CancelButton", "CloseButton", "QuitButton", "ExitButton", "AdvanceButton", "InstantResultButton",
+      "HolidayButton", "ResignButton", "SackButton", "TransferOfferButton", "ContractOfferButton",
+      "TeamTalkButton", "SubstitutionButton"
+    ],
+    "elementClasses": [
+      "si-dialog-confirm", "confirm-dialog", "dialog-confirm", "si-popup-confirm",
+      "buttons-button-confirm", "buttons-button-accept", "buttons-button-submit"
+    ]
+  },
+  "loadCardGuard": {
+    "clubOnly": true,
+    "clubMarker": "Borussia Dortmund",
+    "managerMarker": "Manager",
+    "saveMarker": "Manager - Borussia Dortmund",
+    "confirmAfterLoad": ["Manager"],
+    "requireLoadCardGone": true,
+    "waitMs": 60000,
+    "onMismatch": "ForceQuitGame(0) WITHOUT saving and fault load_mismatch with what was seen",
+    "notes": "clubOnly=true: the card text is guarded on the club name only, because the card shows club, game date and Last Saved but not the manager or save name. managerMarker and saveMarker are kept as expected values (and for a non-club-only policy) but are not required from the card text. After the click the career's own captured text must contain Manager. There is deliberately no save timestamp here: the date changes with every save."
+  },
+  "views": {
+    "PortalScreen": ["Overview"],
+    "SquadScreen": ["Overview", "First Team", "Borussia Dortmund U19", "Borussia Dortmund II", "Dynamics", "Loans", "Youth Setup", "More"],
+    "TacticalPlannerTool": ["Overview"],
+    "RecruitmentScreen": ["Overview"],
+    "TrainingScreen": ["Overview"],
+    "ClubScreen": ["Overview"],
+    "CompetitionFixturesTool": ["Overview"],
+    "PlayerReport": ["Overview"],
+    "PlayerReportPersonal": ["Overview"],
+    "PlayerReportPerformance": ["Overview"],
+    "PlayerReportDevelopmentProgressReportCard": ["Overview"],
+    "NonPlayerReport": ["Overview"],
+    "NonPlayerReportPersonal": ["Overview"]
+  },
+  "viewsNote": "A view is (panel id + sub-tab selection). Sub-tab labels are runtime data (the dump stores SIDropdown#SecondaryTabDropdownButton / StreamedObjectList#SecondaryTabsList, not their values). The seed therefore holds the entry view of every in-scope panel plus the eight Squad sub-tabs captured live at 2560x1440; the discover tool records the rest without ever allowing them.",
+  "autoScope": {
+    "enabled": true,
+    "appliesToRoles": ["main-tab", "tab", "sub-tab", "secondary-tab", "more-overflow"],
+    "outOfScopeCategories": {
+      "dialogs": ["dialog", "popup", "overlay", "confirm", "modal"],
+      "match-day": ["matchday", "match"],
+      "intro": ["intro", "induction", "tutorial", "firstboot"],
+      "phone": ["phone"],
+      "fantasy-draft": ["fantasy", "draft"],
+      "tooltips": ["tooltip"]
+    },
+    "notes": "a panel opened by an approved main tab, promoted tab/sub-tab or the More overflow is in scope automatically, recorded with its opener, unless the exact deny list matches or the panel id matches an out-of-scope category token. Auto-scoped panels are never written into the policy."
+  },
+  "discovery": {
+    "outputFolder": "%USERPROFILE%\\Documents\\FMSKINSTUDIO\\rea-game-derived\\nav-candidates",
+    "neverAutoAllow": true,
+    "policyWritableByTool": false,
+    "kinds": ["tab", "sub-tab", "nav-link", "dropdown", "button", "unknown"],
+    "classifier": "container-context: an element is a tab/sub-tab only when it is inside allow.tabBars[].name AND that bar's entryList, and its own handler is SIButton, NavigableLink or SIDropdown; bare images, text nodes, style setters and chrome outside the entry list are never tabs",
+    "notes": "Candidates are evidence only. nav-policy.json is changed only by an explicit edit by the owner or the task author."
+  },
+  "timeouts": {
+    "defaultMs": 20000,
+    "quitMs": 8000,
+    "loadMs": 60000
+  }
+}
+
+
+
+
+
+

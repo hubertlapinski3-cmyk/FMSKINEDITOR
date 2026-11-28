@@ -1,0 +1,3017 @@
+{
+ "label": "post-restore",
+ "taken": "2026-11-18 10:01:35",
+ "control": {
+  "manifest.dat": {
+   "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\fm_Data\\manifest.dat",
+   "size": 31200,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "bb4db720d237e81530fc424fe7c762b355227f9f59258c1682282f7dd474b3ab"
+  },
+  "catalog.bin": {
+   "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\fm_Data\\StreamingAssets\\aa\\catalog.bin",
+   "size": 3315302,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d"
+  },
+  "catalog.hash": {
+   "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\fm_Data\\StreamingAssets\\aa\\catalog.hash",
+   "size": 32,
+   "mtime": "2026-11-17 19:47:22",
+   "sha256": "da9456cc6a92f7e35c05b08715c03073427681ffab5ca4363deb37809a5aa092"
+  },
+  "settings.json": {
+   "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\fm_Data\\StreamingAssets\\aa\\settings.json",
+   "size": 1148,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "3a74d3cbd3bb0470605f7588b137cf782b9789681a65131e7614ee7f4df2999a"
+  },
+  "GameAssembly.dll": {
+   "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\GameAssembly.dll",
+   "size": 59904984,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "3f4a26c4869d6429d2e73c276adc64bdfaf6f3c86ce44fe0de93d14683a5d7e9"
+  },
+  "fm.exe": {
+   "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\fm.exe",
+   "size": 682456,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "a8247abcb57f409b4b45daf28234f09aca335a34e93b753004f1d438efb02349"
+  },
+  "cache -1323679235.bin": {
+   "path": "%USERPROFILE%\\AppData\\LocalLow\\Sports Interactive\\Football Manager 27\\com.unity.addressables\\-1323679235.bin",
+   "size": 5630722,
+   "mtime": "2026-11-17 19:58:42",
+   "sha256": "e2c32fc2bc6772d3cbffd0a0faa26bb205f924d6daf64ba3354aa27b9d8e83ed"
+  },
+  "cache -1323679235.hash": {
+   "path": "%USERPROFILE%\\AppData\\LocalLow\\Sports Interactive\\Football Manager 27\\com.unity.addressables\\-1323679235.hash",
+   "size": 32,
+   "mtime": "2026-11-17 19:58:42",
+   "sha256": "e94edee02d559fd1e385910109a9dab0f36ea97608a06bd7ec292d0f8634a026"
+  },
+  "target bundle": {
+   "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\fm_Data\\StreamingAssets\\aa\\StandaloneWindows64\\ui-tileslayouts_assets_all.bundle",
+   "size": 933527,
+   "mtime": "2026-11-18 10:01:35",
+   "sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6"
+  }
+ },
+ "cache_dir_listing": [
+  "-1323679235.bin",
+  "-1323679235.hash"
+ ],
+ "aa_files": 590,
+ "aa_inventory": {
+  "catalog.bin": {
+   "size": 3315302,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "7e83abcb289a0401504faf6a6f7dbe092c6663670155962a4576bcc1101ab12d"
+  },
+  "catalog.hash": {
+   "size": 32,
+   "mtime": "2026-11-17 19:47:22",
+   "sha256": "da9456cc6a92f7e35c05b08715c03073427681ffab5ca4363deb37809a5aa092"
+  },
+  "settings.json": {
+   "size": 1148,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "3a74d3cbd3bb0470605f7588b137cf782b9789681a65131e7614ee7f4df2999a"
+  },
+  "AddressablesLink\\link.xml": {
+   "size": 164652,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "ab101061d53c8840f0646b33ea28ca21f51d6a4e758059c80bd32bec48acbcb5"
+  },
+  "StandaloneWindows64\\art-characters-2d_assets_all.bundle": {
+   "size": 6457,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "37c5546f84d21672b32f447dae6e524edf62bd0e04a34f5de6ad89119d0c50c8"
+  },
+  "StandaloneWindows64\\art-characters-3d_assets_all.bundle": {
+   "size": 6498,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "5356c8b2ff515a050e5731b1b72eb0e1fab4c57a2e926e9dbe7db205d30f9110"
+  },
+  "StandaloneWindows64\\art-characters-eyes_assets_all.bundle": {
+   "size": 1293314,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "03dcd32c5f8fc5dc6eb649d863473de35fea23d48fd6766b118c70a18be12736"
+  },
+  "StandaloneWindows64\\art-characters-female-accessories_assets_all.bundle": {
+   "size": 8156521,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "91639b1a288b3e29b6edfe34c042b7f37fd0daab43043ca06ee45b773212958b"
+  },
+  "StandaloneWindows64\\art-characters-female-facialhair_assets_assets_art_materials_characters_female_hair_facialhair.bundle": {
+   "size": 42738,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "5a1aeab231222344044938b4b02e0df07e5341b8acabce671bc020118122837a"
+  },
+  "StandaloneWindows64\\art-characters-female-facialhair_assets_facialhair.bundle": {
+   "size": 1991,
+   "mtime": "2026-11-05 22:03:55",
+   "sha256": "77955d4bcb00e157c13307b576e76ed84fbb0e37b06b16600776ac283431de7c"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_.bundle": {
+   "size": 2470895,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "aba9d896b7b3a160dd3c2e93dedf8b507d35acbb61b83cff9272640f52e71b18"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairbaldfemale.bundle": {
+   "size": 2151,
+   "mtime": "2026-11-05 22:32:25",
+   "sha256": "92a40d0467e842ba9ebe821223f48749d5847ca213f2993cdd333416c8e4e891"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_01.bundle": {
+   "size": 9590285,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "68a54ff9fba3dcad9808173efb483278ef2bc6c9b861dc8a8fc542166e5ece08"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_02.bundle": {
+   "size": 8600116,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "c9daf22a77c343b1d1201963b94f4e29d6d92c0765678431a6449e3e4122a278"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_03.bundle": {
+   "size": 8945220,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "4099a2d9c1ccc603ae05531b189d2c52bba089fc1f636541861d744146472ea4"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_04.bundle": {
+   "size": 10684019,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "eea5b1a1dcc64b922b52e88ba4f20899b8bc1c7251d010d5193d74ed9d0b2935"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_05.bundle": {
+   "size": 11680384,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "9d36e8c02e5dc7966822287f84deef80c54f236d5f21c3140a3e0e8b9b83d9af"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_06.bundle": {
+   "size": 13156993,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "bc2ccda249cd00312131db2e997983684af66873a0320904a7cb3236d8b1e030"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_07.bundle": {
+   "size": 10492282,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "21ee45190cd8783084c07f4d0d52d4df020bf3929cc957c8942dbc89abc164ea"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_08.bundle": {
+   "size": 19556295,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "2761c208ec75919a6f8462eccd35a074ae3679a6a72bfac4d5c2a772e4e06f16"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_09.bundle": {
+   "size": 7716581,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "926b7926bce8e96df8808b464248785be257b9a660a39e7d3f7cdb3d995ebb4b"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_10.bundle": {
+   "size": 14101339,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "1a4a3284caa7bda40e62774447948ab8bacb4e0bdec6f7cd93c4c47df7eecfe3"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_11.bundle": {
+   "size": 10013812,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "98d39e19a079917dacebee96f0719b432449e881fec8da38227f7e424ae261ae"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_12.bundle": {
+   "size": 10767820,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "28da9cd9cf612fcd7719c5202493775ae425c4c56a1cca6330a677cc22f8deb6"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_13.bundle": {
+   "size": 16956766,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "4989d456d8e22b651ad940838744ef45df08f8b784d6b7c762469a74b2c939ac"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_14.bundle": {
+   "size": 15878771,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "985ff3085d3f9bfa8b1f57b50e05622bd165bdd24477896f5494f29f4f23e076"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_15.bundle": {
+   "size": 10114153,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "821a26443688b67a05c8865303e5bf4b4f99bdd77c8572cae11e0b58bb6f4970"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairlongfemale_16.bundle": {
+   "size": 13560861,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "5c13c6adf9bb459f1face3379825abf19e5d8365b4234ec9f18ffd5488214157"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairmediumfemale_01.bundle": {
+   "size": 10725270,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "adffcfd28f62b521e12dcdc09efe234048d56cb84189109971c720c6cdfcc484"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairmediumfemale_02.bundle": {
+   "size": 9947498,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "34205018826f78c4ccca2bb2a998723d0b256930230a9c4e25118b9791731877"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairmediumfemale_03.bundle": {
+   "size": 10370236,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "39699cb1ac2e5265a41ef50d86c06411122d4c6f40427a6c093afad9c41804c2"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairmediumfemale_04.bundle": {
+   "size": 11276494,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "c44e8cad7107be1093cce6341e2271ae53b0e7ffb9a68c63e997a625632f8155"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairmediumfemale_05.bundle": {
+   "size": 10066941,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "9ff86b4aec3a3cbbfa5cf69fe2251b387efa632e366ed5152fb9ca8aa640f214"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairmediumfemale_06.bundle": {
+   "size": 11061095,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "fb7c2f8179f0a7dc4f0f828517655d93b3521d5e9cda9a886b462bc1dde920f4"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairmediumfemale_07.bundle": {
+   "size": 8529131,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "464a080facdb2733a5e6268c4790ac97217bb5ddd1a043201ea5b9227c9b7673"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairmediumfemale_08.bundle": {
+   "size": 8677653,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "5aa509b611e6ee5069f7fd989d37bbb5cceec35996ff8a9d8518558df84f4217"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairmediumfemale_09.bundle": {
+   "size": 9586003,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "f3cb5b26a08b9c65fcddeff700c0d29e788673eca6a6e54a2b1f304d282ab941"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairmediumfemale_10.bundle": {
+   "size": 11902097,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "8be00623a21a2239349c1c591b5fb40ddb97740f1a92d51450a882fa2ceaec54"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairshortfemale_02.bundle": {
+   "size": 12647302,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "6628450804fefb742b6c4730865bdbd57a9bcbd862619b5a4023bf5fc05d381f"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairshortfemale_03.bundle": {
+   "size": 10194020,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "2b88bf7e06dc0ec32792e5ed8f4af28bb8c3e0b973e5a7e6c9e410cbe3cf3bc5"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairshortfemale_04.bundle": {
+   "size": 12427482,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "bb44dbc289e2a4482b17f68018b8552002d8720bc50b9e1255e7e7ddcc184837"
+  },
+  "StandaloneWindows64\\art-characters-female-hair_assets_hairshortfemale_05.bundle": {
+   "size": 12198428,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "fe5cde466901f92854d0075e8371e9cb52c4ae2bd9a171fa88fa2dd2283d7d72"
+  },
+  "StandaloneWindows64\\art-characters-female-manager_assets_all.bundle": {
+   "size": 3607895,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "79b95fe480ed4396f4a0df07df2fadcc88d4c627ba9b41575989628a26b57add"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_assets_art_materials_characters_female_clothes_manager.bundle": {
+   "size": 105089942,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "8878774cbbb0ed78a377412c5cf997702780cf60992458d7359dbaadac2d1fae"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_assets_prefabs_characters_female_manager.bundle": {
+   "size": 339114,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "9f15b5a5289c444b683268f65cdb28057c3cb399047e6dadc387f11facfaa27b"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_assets_prefabs_characters_female_sharedassets_hats.bundle": {
+   "size": 13335418,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "6c4f25e944173599dd9022779bbc3d66e109e75c9ff49c0f2098f22c4b0b161f"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attirejeans_female_01_legs.bundle": {
+   "size": 5381,
+   "mtime": "2026-11-05 22:12:49",
+   "sha256": "9199ab9db40ed014659b8b5731a929e981012bad5197eb29d651cdf957f28acd"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attireovercoatandtie_female_01_torso.bundle": {
+   "size": 14218,
+   "mtime": "2026-11-17 19:47:19",
+   "sha256": "f1a9acd3ca9cfe6d7ec358fc1d03fd27f402e94663f738c134d366f47daf88ed"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attireovercoat_female_01_torso.bundle": {
+   "size": 14172,
+   "mtime": "2026-11-17 19:47:07",
+   "sha256": "32df7271e7f73251a31ce1a3246dc6afec0b3ed8354fcb12f20461374197bce4"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attirepolo_female_01_torso.bundle": {
+   "size": 19713,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "99c6103fa612edae83897946029e300ab018e715354a0c81ac2cfd46a7ed996f"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attireraincoat_female_01.bundle": {
+   "size": 4157,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "07764c4ccfe67a13df244739eec58d6a80b6bf0a771944e52e92912f82e73af2"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attireraincoat_female_01_torso.bundle": {
+   "size": 13984,
+   "mtime": "2026-11-17 19:47:25",
+   "sha256": "ff6d33d38f10027d678c2f800f88d9bb2f81a5c4d283d13ed30f192c18fdd7f0"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attireshirttucked_female_01_torso.bundle": {
+   "size": 13876,
+   "mtime": "2026-11-17 19:47:25",
+   "sha256": "ade116b4bbcaee66d7b4c5e70ded285211df6b84106ea225117280aad89c9684"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attireshirt_female_01_torso.bundle": {
+   "size": 13907,
+   "mtime": "2026-11-17 19:47:25",
+   "sha256": "ba348e19713ab3fc78185f281f13665c78edcacb702502ec14c3a3b8fb0362d7"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attiretshirt_female_01_torso.bundle": {
+   "size": 19801,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "e8f966a1fa9138254c86164544a12df99649939e8d7492c83a446141b0304ebb"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attirewengercoat_female_01_torso.bundle": {
+   "size": 14067,
+   "mtime": "2026-11-17 19:47:20",
+   "sha256": "c6d3687376a3b21b457ae0e5b81afcf76679b323bf4613e5620293a11e7f59e7"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attirewooljumper_female_01.bundle": {
+   "size": 4172,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "b8e06bad636dc40f81dc2f6df14d72af4519be21f39965c74eb7c5ec682d84be"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_attirewooljumper_female_torso.bundle": {
+   "size": 13886,
+   "mtime": "2026-11-17 19:47:20",
+   "sha256": "319942e2581346d8f2038aabc8bd32fe6fbad77fd799e8d4fadd84ba261d8045"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_attirejeans_female_01.bundle": {
+   "size": 4109,
+   "mtime": "2026-11-05 21:57:02",
+   "sha256": "bc4c7ec79a4118b4db81a5665bcd95162f3260f984cdb980f1cf67d49f254101"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_attireovercoatandtie_female_01.bundle": {
+   "size": 4545,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "e017ccb9edd7b94f861108713cff69596cec7dd07688bf9501cb1764e064d800"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_attireovercoat_female_01.bundle": {
+   "size": 4501,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "35674d57f1f41a01e736baf7aa74c8f3f6a66ae348122f4b841b6f4919ee6000"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_attirepolo_female_01.bundle": {
+   "size": 4140,
+   "mtime": "2026-11-05 22:12:49",
+   "sha256": "d65cf5c550e0c7297e1d46189f77cff60f9fdfe0f509486c1ee66be4ee7fcb70"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_attireraincoat_female_01.bundle": {
+   "size": 1301882,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "75d72a8013b0487cf317b7664a6cd2c9f73ef9e3a79de2f3e4f85121922740d9"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_attireshirttucked_female_01.bundle": {
+   "size": 4148,
+   "mtime": "2026-11-05 22:19:43",
+   "sha256": "bd81158a8ccb310fdc3eeab8b1cf1073dd7541c4b2e1771ccfbf9b2d54dea9ee"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_attireshirt_female_01.bundle": {
+   "size": 4145,
+   "mtime": "2026-11-05 22:16:39",
+   "sha256": "a8fe9b2763f1d56bd0681504ff56aba73a398a0f8246a357eac387e30b80c15a"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_attiretshirt_female_01.bundle": {
+   "size": 4178,
+   "mtime": "2026-11-05 21:57:02",
+   "sha256": "0fe5057db0f4a4a3230595b826fa2fb566695508c77da4454ecc87cfaa543c66"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_attirewengercoat_female_01.bundle": {
+   "size": 4143,
+   "mtime": "2026-11-05 22:17:26",
+   "sha256": "9f7f984968f04e6252f9ae42385ddd2e4eeb14c948698edb1334c87270b6d6a0"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_attirewooljumper_female_01.bundle": {
+   "size": 1291023,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a97a595505176045d1bd3075773d12062feeaf15a097d83b7f17cfdd8345facf"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_footshoes_female_01.bundle": {
+   "size": 4119,
+   "mtime": "2026-11-05 22:08:31",
+   "sha256": "1aa2e68d2ce8f03c16797e0278cc6affab6ea65935b540df62836cd023e5e056"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_foottrainers_female_01.bundle": {
+   "size": 4155,
+   "mtime": "2026-11-05 22:17:30",
+   "sha256": "9241bc2d3cb25f4b6152a2922bb353c6823fae61bd335ce82070b618e2b65e5c"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_managerfootboots_female_01.bundle": {
+   "size": 4147,
+   "mtime": "2026-11-05 22:17:30",
+   "sha256": "fd3b9930ee5e036bb16e0041dcc5fa9fef0f5d5fdf1a3610bde46df1026f52bd"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_suitblazerandtie_female_01.bundle": {
+   "size": 4169,
+   "mtime": "2026-11-05 22:32:36",
+   "sha256": "a6e71d52fc215d3805a938dc922d2d78b7f3d8419938b8928a7da465db82f793"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_suitblazerandtie_female_02.bundle": {
+   "size": 4174,
+   "mtime": "2026-11-05 22:15:00",
+   "sha256": "147d0c465889bb16bed136100f92331cae74082f14f4cadb4a3765e82e687eae"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_suitblazertuckedandtie_female_01.bundle": {
+   "size": 1452527,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "087a1d2580e36be0fb5413a8e1fc86a82b325a65cf4b9733adb0473ffe260187"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_suitblazertucked_02.bundle": {
+   "size": 1408723,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "091a8ad50e288a8840564302efc95b9d198835dc0dbfde55285fd7c52f4d7384"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_suitblazer_female_01.bundle": {
+   "size": 4171,
+   "mtime": "2026-11-05 22:32:29",
+   "sha256": "da02ffcc96bc51c71122aaf1371bb061a4cdf9a6baa61eea95e028a98a128149"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_suitblazer_female_02.bundle": {
+   "size": 4164,
+   "mtime": "2026-11-05 22:20:13",
+   "sha256": "ddd23b0904460361a07b261c5ee4c7bee364528d4e1eafa65f53b3a8d7ceef68"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_suittrousers_female_01.bundle": {
+   "size": 4140,
+   "mtime": "2026-11-05 22:08:31",
+   "sha256": "5b04d0ea00e944bc3bee811c8af259d6f2443219120266eba62129b446dea1a4"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_trackbottoms_female_01.bundle": {
+   "size": 4101,
+   "mtime": "2026-11-05 22:15:07",
+   "sha256": "041e33150db5fb9442043cd2d80e69d815857d21e95173306b828bebfc36adb6"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_trackbottoms_female_02.bundle": {
+   "size": 4134,
+   "mtime": "2026-11-05 22:28:34",
+   "sha256": "5857f0135196e34578014c7678f616f39d92998097a5bc9d6ed1b5b4a3b91082"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_trackbottoms_female_03.bundle": {
+   "size": 4118,
+   "mtime": "2026-11-05 22:13:05",
+   "sha256": "52db25ac059455a221966e972941418fbec08d5ab7374716756fef8511f8b719"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_trackjumper_female_01.bundle": {
+   "size": 4152,
+   "mtime": "2026-11-05 22:19:33",
+   "sha256": "4449c20308aa0fe804d57866b4a3a1c5770d6deae09a9abc655113ea60008d44"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_tracktop_female_01.bundle": {
+   "size": 4163,
+   "mtime": "2026-11-05 22:16:39",
+   "sha256": "98fb3fece03aef6306fe364739a74057a361a4346d9a8fab189ee8cbb83febd0"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_clothes_tracktop_female_03.bundle": {
+   "size": 4119,
+   "mtime": "2026-11-05 21:57:02",
+   "sha256": "ac0887bbfe993324fde494759afbed79360393a9e62600203dc3c2a3ac155b6a"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_footboots_female_01_feet.bundle": {
+   "size": 5386,
+   "mtime": "2026-11-05 22:13:05",
+   "sha256": "54961a3040ded93f25926dca692edcfe078f09ffe119993cfcfa0d73a2430c64"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_footshoes_female_01_feet.bundle": {
+   "size": 13292,
+   "mtime": "2026-11-05 22:32:29",
+   "sha256": "98d19b3bebb93991e769a4b99e2b51de66d7300bb18df22da175ad98548248d2"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_foottrainers_female_01_feet.bundle": {
+   "size": 5362,
+   "mtime": "2026-11-05 22:20:13",
+   "sha256": "b916ae097c1fb134fbad38156716ee95076771d56f8ada2ded56a6d5a9d4a867"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_attirejeans_female_01.bundle": {
+   "size": 431218,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "e50ddc9c2233720af7054f386a2a6f9ad86ec2d141508829c8a73d788cdfc3a8"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_attireovercoatandtie_female_01.bundle": {
+   "size": 1549171,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "e97de3be424ff5e69ee0789732179911770f085a574ba57acaf95936eac0adbd"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_attireovercoat_female_01.bundle": {
+   "size": 1477941,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "b4d910d01c53f820680b8e73b946fc8ddc6d2184250971e4d67cb92eb1b77a6c"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_attirepolo_female_01.bundle": {
+   "size": 1068003,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "9f29736b007a276037103093b28aced47210099cf7a690351df43c2e83705d7d"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_attireshirttucked_female_01.bundle": {
+   "size": 1268641,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "219cb3491b5889b74609078620dbccad0364c1db9bb22ae874fb50187a204629"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_attireshirt_female_01.bundle": {
+   "size": 1267186,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "1519399b8260c7844bfbb692c43b7b4879240851e23b9b9d21ef6d9cf0ac1362"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_attiretshirt_female_01.bundle": {
+   "size": 780455,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "12cd1661a3fc3257e52d8a9f3327a79bcec06acaf762034fdd1d479481e0f9b1"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_attirewengercoat_female_01.bundle": {
+   "size": 1460735,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "7e652ebeaf0367d42f9f645275200c230cbc40f066d817e693ff09eaf030bcf3"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_footshoes_female_01.bundle": {
+   "size": 106247,
+   "mtime": "2026-11-05 22:08:33",
+   "sha256": "0f6bd1c753d132a09b0dac6915029897b54d2cd7e4a580b8566e2cff2d72a59f"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_foottrainers_female_01.bundle": {
+   "size": 226926,
+   "mtime": "2026-11-05 22:18:14",
+   "sha256": "b842849c71238e604fc86bbea172ebb9c2f702d8c8691eb9ace246a105a3b03d"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_managerfootboots_female_01.bundle": {
+   "size": 135541,
+   "mtime": "2026-11-05 22:13:13",
+   "sha256": "916d02ca31c06a4b652e6e0c83d67e20fffe926166c75b7ad3dbe9443888f2fd"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_suitblazerandtie_female_01.bundle": {
+   "size": 1363648,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a16dfff92dea5671174e3ce2942e22318b0b4958ad56533695ce7222e5cd81f2"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_suitblazerandtie_female_02.bundle": {
+   "size": 1452510,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "f91a1dcfc6a13a919c55f00f88ff3b81ab516d1db7c3d6964e5f4745d00e34ef"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_suitblazer_female_01.bundle": {
+   "size": 1364098,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "de6708e58f0632d14258539ef9b0d1c5e2689e52e9c8b89f832a6ce47a6eabad"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_suitblazer_female_02.bundle": {
+   "size": 1392651,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "70911692dd0873f4c2b05575afcceb9a318515c7417f051d90a12f2a829ac198"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_suittrousers_female_01.bundle": {
+   "size": 549790,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "8b537620d477545bef5b6e2c512c62eba02c248412e96128a477df7aab9fd513"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_trackbottoms_female_01.bundle": {
+   "size": 426747,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "fbed060965555d57e15ded274023241951fd72bb5c44c1a8a877df2061f9792b"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_trackbottoms_female_02.bundle": {
+   "size": 425124,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "1f73f5121aa0aec048504598c60862d12918cc5154b73ac552e4db46f0783a21"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_trackbottoms_female_03.bundle": {
+   "size": 403845,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "d8f324ef52e3fdc274556ff04cf02339032eb2f8397eefc8fc08f17a1acd2f44"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_trackjumper_female_01.bundle": {
+   "size": 1096034,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "563f5c623410c758d6b445892b09a0c8a7b9b123163f6a7e94b8bc43919179cb"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_tracktop_female_01.bundle": {
+   "size": 1061758,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "589f5764b3d847e1715d36ea1d2e0fd45b55515a0c783930b8a47c60161eb5e1"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_manager_clothes_tracktop_female_03.bundle": {
+   "size": 1170131,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "6c9a5b9a9ee452a86eff90c84aed10feff3e338a469d4a23f3e532a85a38c504"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_suitblazerandtie_female_01_torso.bundle": {
+   "size": 13953,
+   "mtime": "2026-11-17 19:47:08",
+   "sha256": "d18d262086a924a9ba3a1f218b791eb4c7cb8c6b18e500c618b2358a76e3ad81"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_suitblazerandtie_female_02_torso.bundle": {
+   "size": 13931,
+   "mtime": "2026-11-17 19:47:25",
+   "sha256": "9c554ab8bcf8586f24ee6abfb1ca2563443af6061489d9d4f7297a91c6a19ced"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_suitblazertuckedandtie_02_torso.bundle": {
+   "size": 13970,
+   "mtime": "2026-11-17 19:47:25",
+   "sha256": "8032e2ff4b29b0260fceb51bbd798bc9b26cda21067028cd40155b7d99b8c95c"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_suitblazertuckedandtie_female_01.bundle": {
+   "size": 4194,
+   "mtime": "2026-11-05 22:13:15",
+   "sha256": "e72e1a3338ed5d2fa6e369aa1e7eb1b26d6cc35047165f0909121bb9711084ef"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_suitblazertucked_02.bundle": {
+   "size": 4191,
+   "mtime": "2026-11-05 22:13:37",
+   "sha256": "26c4d6b1dbb74cd5537efedeb7f84f672199f75c0bc13d7b69abb493cb44677e"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_suitblazertucked_02_torso.bundle": {
+   "size": 13934,
+   "mtime": "2026-11-17 19:47:08",
+   "sha256": "9936f93d0c4204777492473b77947145a7306b0a85cfa54e525cf0d30ed277d9"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_suitblazer_female_01_torso.bundle": {
+   "size": 13952,
+   "mtime": "2026-11-17 19:47:08",
+   "sha256": "e78ff60dc0141ad7e22101b860a6b6cc5b10c48697dfbe2c750ecd9fabc5cff8"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_suitblazer_female_02_torso.bundle": {
+   "size": 13896,
+   "mtime": "2026-11-17 19:47:08",
+   "sha256": "d0f191f894f7509554e7aad3e23b0cf9830f4f0645e9a3c37824d8fd42c0490a"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_suittrousers_female_01_legs.bundle": {
+   "size": 5405,
+   "mtime": "2026-11-05 22:17:28",
+   "sha256": "923ae614c83c29bfe6d48b814442a0bd8b5952ca8bff85e6a2d0c3e9164d6106"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_trackbottoms_female_01_legs.bundle": {
+   "size": 5380,
+   "mtime": "2026-11-05 21:57:02",
+   "sha256": "afca2d9f66c5f727b739a68b2a7b0d5f3155b89c33a96a0477bb92dfa4585d2f"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_trackbottoms_female_02_legs.bundle": {
+   "size": 5399,
+   "mtime": "2026-11-05 22:08:34",
+   "sha256": "9398b5f1443f811c44fa40e47710b9921f6c3850eabb353430b2e73f1c0dbd88"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_trackbottoms_female_03_legs.bundle": {
+   "size": 5382,
+   "mtime": "2026-11-05 22:21:17",
+   "sha256": "5882b524fe2d54c182b9ca19401ac3d9825b9a824db4f2a5c993fab1071eaf3c"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_trackjumper_female_01_torso.bundle": {
+   "size": 13876,
+   "mtime": "2026-11-17 19:47:25",
+   "sha256": "a4f6adcef8d379d2af05c1ac21cd247286566bc161dddd156ad08e48d8de1c98"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_tracktop_female_01_torso.bundle": {
+   "size": 13908,
+   "mtime": "2026-11-17 19:47:21",
+   "sha256": "097a1de6d11e4cc4b1e8fc3d38ff77fe6240a5e21629a008819636855c3b2a81"
+  },
+  "StandaloneWindows64\\art-characters-female-outfits_assets_tracktop_female_03_torso.bundle": {
+   "size": 13891,
+   "mtime": "2026-11-17 19:47:08",
+   "sha256": "b2ce95033cfdb769ee3205e449bf3a9e8670aa5ca955d24fca5bef246aeaccd4"
+  },
+  "StandaloneWindows64\\art-characters-female-player_assets_all.bundle": {
+   "size": 84009280,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "66ad2619620de2a9179b7d001682dcd0cd0acdc537a9e38ed2f6953286f3691f"
+  },
+  "StandaloneWindows64\\art-characters-female-skin_assets_.bundle": {
+   "size": 15462523,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "41bd3a1615275dcf9fa9a719ca7d83c84d2c3febaf48403940183f1299d6439a"
+  },
+  "StandaloneWindows64\\art-characters-female-skin_assets_skinafrican_female.bundle": {
+   "size": 12655395,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "f45b8d0ac4704fb9b37dbca8e79cef304574369e62c6a9e30c35ac8274abfd2c"
+  },
+  "StandaloneWindows64\\art-characters-female-skin_assets_skinasian_female.bundle": {
+   "size": 11875140,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "28be5aaa29636bbace9ffbff41f4ee555454321bd431d8bc54f025d200a08bd8"
+  },
+  "StandaloneWindows64\\art-characters-female-skin_assets_skineuropean_female.bundle": {
+   "size": 9605757,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "f9a6477e2cb2fe9191e8a416c433ba529dc47e9fd4b3d2dc63e18d587163de5d"
+  },
+  "StandaloneWindows64\\art-characters-female-skin_assets_skinmixed_female.bundle": {
+   "size": 11742633,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "f38fe4bb86a3fdd23f677989918c212c8938977e73bea9705fc823b52684c97f"
+  },
+  "StandaloneWindows64\\art-characters-female-skin_assets_skinsouthasian_female.bundle": {
+   "size": 10718440,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "cb700d03d29da10ac38125c678c2c42261d8ccce6662043c0d3a42eb18e45eb9"
+  },
+  "StandaloneWindows64\\art-characters-female-skin_assets_skinsouthpacific_female.bundle": {
+   "size": 12679210,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "797a7ab2c4e623a829f2d15d7a3895ade61fab02910ed02da406f7cecbcf7399"
+  },
+  "StandaloneWindows64\\art-characters-generic_assets_all.bundle": {
+   "size": 102390,
+   "mtime": "2026-11-17 19:46:10",
+   "sha256": "131c2b4b937728e684f9dd8ad54c1b47e92b8f286be38114660319166086c21f"
+  },
+  "StandaloneWindows64\\art-characters-kitresources_assets_all.bundle": {
+   "size": 160830,
+   "mtime": "2026-11-05 22:21:18",
+   "sha256": "f483c46b3f72d88a07be65b2e0ed462c1384a9ab65e0f584a46e948fefbd4603"
+  },
+  "StandaloneWindows64\\art-characters-male-accessories_assets_all.bundle": {
+   "size": 6581404,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "b4cd953a08614acec8d2a5ba8dc26f24cac185d678aa860b295caa5ca04910f3"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_.bundle": {
+   "size": 27808201,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "e9fafaf6530c2e8115746798f9bc25e810efe220583567b19bc662031a70697e"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_beard_male_01.bundle": {
+   "size": 33566753,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "75c248175bdfe9eb93ca5f894ea4dab037c669031606c12b34518f83435a9b41"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_beard_male_02.bundle": {
+   "size": 51724182,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "d5b4c6b9dd49cc6e130961d84c1d8901ffddee4dfc20b73450d9df447a11444d"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_beard_male_03.bundle": {
+   "size": 53803085,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "d75123098d0d79fc213bed0c5bd2be6aa1860c0702c9049b014e4369e466ceae"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_beard_male_04.bundle": {
+   "size": 48510624,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "7ae8247cd9503017e702a69fc257d00b8dc62424ac6c09b201e5c4a224cef3d6"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_beard_male_05.bundle": {
+   "size": 52864212,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "8e58d223d548164848b24ef1bafe402dccc9848978b5c063d0d4f0f11dbbf298"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_beard_male_06.bundle": {
+   "size": 64084902,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "4fcc99fdb2ee20751a9cc1c750f2030eb2bdef930fff027f0277a435ff6754ff"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_beard_male_07.bundle": {
+   "size": 32819796,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "a687bc9451a378d866ff4181de5ec073af0c7722d3d06abe4401f5bee7e67de7"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_capfacialhair_male_01.bundle": {
+   "size": 1104267,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "c450bbad1c588704ec94defb860b6f55841a554dee43de2971fca3d28f80a587"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_caphairfacestubble_male_01.bundle": {
+   "size": 14349,
+   "mtime": "2026-11-05 22:32:04",
+   "sha256": "798a03e891266945470614439f144bc748fd2f325a1efb7c840f79fe3f320492"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_caphairfacestubble_male_02.bundle": {
+   "size": 14434,
+   "mtime": "2026-11-05 22:24:35",
+   "sha256": "817db4aeb9a6f4873a4f586fb75a3800404b75a50b4b5e3b003e0d90706f9738"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_caphairfacestubble_male_03.bundle": {
+   "size": 14446,
+   "mtime": "2026-11-05 22:29:46",
+   "sha256": "fcb675995485cb355997f0083ac4cafdc51ea8f54a66eb99776c78eac628cf77"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_goatee_male_01.bundle": {
+   "size": 56282846,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "0e5ef404a95c2dfd53f96c69ff3c55d4467b09bba66f3454ccce0c71d188dd3a"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_moustache_male_01.bundle": {
+   "size": 48449759,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "0a1f199dd86723a88603086b224aba9662eff827428134c0e3e70bc253f29bc9"
+  },
+  "StandaloneWindows64\\art-characters-male-facialhair_assets_nonefacialhair_male.bundle": {
+   "size": 1968,
+   "mtime": "2026-11-05 22:27:52",
+   "sha256": "caeaa9ff1b5a94609debe73bbba8cd43b1d7dfbbafbf7297b559046f1c26fda9"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_.bundle": {
+   "size": 1080241,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "4710a0944a0dee7dd97a00551ac99eee2dbcbe45f9b8b317a0782888e61531a0"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairlongmale_01.bundle": {
+   "size": 9596341,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "9c2f1a68a8259bfae2181e68bf82e091409128d2687333deaee21ffb80a4143a"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairlongmale_02.bundle": {
+   "size": 12184443,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "35659ad88cd541eb0727a71d86df07d0750fb111bd00f27b4590ada441f87646"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairlongmale_03.bundle": {
+   "size": 8956352,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "857173eda3a1b55473ee4a735a8c13e71b6590654bd6beba832d457c28e48808"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairlongmale_04.bundle": {
+   "size": 12008352,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "71ac98d5c709374bd7962d41b725c86dfd36e7cdb453dbdccdff713c2a2858c6"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairlongmale_05.bundle": {
+   "size": 12352761,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "0c0c47e227030272997b427bdd1fa1ded1a87a69f9d60e0a084d4c6a4354b1eb"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairlongmale_06.bundle": {
+   "size": 12982836,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "91ed41cebada72bcc1ae9e7d1a14f6bf92217c8b8937192866d08f97ce8d452c"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairlongmale_07.bundle": {
+   "size": 10947774,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "2e025e74fabb8700f47a671116da90b162c7dcb6e2462c5827aa908645eb829e"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairlongmale_08.bundle": {
+   "size": 16507719,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "8c642a38317ece45c87899fd251253b95573eeb3cb9486a1f4060200e4597da3"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairlongmale_09.bundle": {
+   "size": 10505467,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "42b997a2ba7ea7c874b06a4e8dcfa5f2d7409d64c51bc9e5bb494b9942e64622"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairlongmale_10.bundle": {
+   "size": 16467470,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "910a8196863347d4e7b20134b9a3f2bd01b3c0a9eb1ae1ed55d7516389bf06aa"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairlongmale_11.bundle": {
+   "size": 13584316,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "332b5b7fdb41c2eff83d82eadcaedf38020f768a0c7f7a13450c7ebbca85347b"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairmediummale_01.bundle": {
+   "size": 16321150,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "46eed4da880027138647d466574ea3af56f2e357f74e72359e3aef45669f4587"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairmediummale_02.bundle": {
+   "size": 12284624,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "aac9276d2ca1d001998dcfdf165b8469676b0bce9646c27b650db1894dd48dbd"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairmediummale_03.bundle": {
+   "size": 10346208,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "a5d4b92831c391912edeb9ccc562c1507c225df095998027840319b9348ae289"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairmediummale_04.bundle": {
+   "size": 16109490,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "a549aeccd966212309c6ffaa68f075d3dc36a00e37c03101e88bc70201439565"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairmediummale_05.bundle": {
+   "size": 17850001,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "2961fdaa9867177a1e6d8ccb1d3125960d76720cf1d78acba2a3464d11952c17"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairmediummale_06.bundle": {
+   "size": 14523667,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "71eef45cbcee8a19afdc751c42285c7c261282c5d850a215b15af50b66f17637"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairmediummale_07.bundle": {
+   "size": 16494453,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "ed2f930dea9025876c33e0f248d3b0436b8755b45b59fab392a78031d1e328df"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_02.bundle": {
+   "size": 1844844,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "298e548fe38ec7004d5ca373aaed1df5fe9f8ad518c1b2074ac89f23033a4a95"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_03.bundle": {
+   "size": 10503938,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "fbb170c4f43e23456ff651da461b3605bcdd9a89e7e18b12c73cef56e00857ab"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_04.bundle": {
+   "size": 15567346,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "5c0951fe096928d528babc0da685570f79fe8847f41459185cf1a54a78e93259"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_05.bundle": {
+   "size": 7602384,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "a0af4dc2d1fe5613084d6d04c60a67216a15594f86414836240f259ccc5cb5ed"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_06.bundle": {
+   "size": 17704595,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "b3d5d8a266c2d844922782336ea2cee579adb30f8c4728fa7841a0a058c69c85"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_07.bundle": {
+   "size": 16378131,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "f9f02467bd428e0d85eb6aa49f8bda889f040c7881151fa4bd28d403ff4257e0"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_08.bundle": {
+   "size": 15000419,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "9d2ab23438f421905be27b4756efd3abe4e12d19ffc8858e7b84881278d4a920"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_09.bundle": {
+   "size": 10543770,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "9e497a501d0829ec87cbb269399054878821add382be502f4c595401e5ec39f0"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_10.bundle": {
+   "size": 13126344,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "2747c825028cda8f688911dae69098928ce9ad8912bd838152c8c3c2d717fb16"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_11.bundle": {
+   "size": 10777476,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "d86d95a8dcb956fa33ea8175f4c46f533509f7e55125f7276f49811c72716347"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_12.bundle": {
+   "size": 10650278,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "8246519d04349e3ac2597f1123897a172c202d9ba9a48cd4ee8b0b9ae2ce8fe4"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_13.bundle": {
+   "size": 10671068,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "1eca1083cd6caaa2c1f61ba12ee46505e2e1b71d446cb793e91b6a260124f22d"
+  },
+  "StandaloneWindows64\\art-characters-male-hair_assets_hairshortmale_14.bundle": {
+   "size": 10198737,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "bab0af5d064f89d2bf9ed390a9e1d016a4c68e8e15378eda53c34bcee3698f10"
+  },
+  "StandaloneWindows64\\art-characters-male-manager_assets_all.bundle": {
+   "size": 4822702,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "deb6c03d426c98f47c722c1930cc0d1b46c7fee6a7df19c87e3199d5fac16edd"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_assets_art_materials_characters_male_clothes_manager.bundle": {
+   "size": 83246372,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "acb8b51c024df777b9b1f5b9e7a4128f72346abbcc8fa86c56615cd31284327f"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_assets_prefabs_characters_male_manager_clothes.bundle": {
+   "size": 10723,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "7c7beeca6ff7823284338e9367169e7139e259bee1cffe0d36bfb162d2c2b786"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_assets_prefabs_characters_male_sharedassets_hats.bundle": {
+   "size": 7943356,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "687a809dd7293c5baafb9e2f4e4855b8dbd29b7175c841c55e6b4b0e9918b266"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attirejeans_male_01_legs.bundle": {
+   "size": 5430,
+   "mtime": "2026-11-05 22:31:24",
+   "sha256": "1d93c2031e4fb626c6d044f0d0de77bb96f4849eb30216ace083a650a194c9c7"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attireovercoatandtie_male_01_torso.bundle": {
+   "size": 6981,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "6f49d09dab28c2784ba3a932294bf125b3289ea691790e3f4f1ebfb6849fd745"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attireovercoat_male_01_torso.bundle": {
+   "size": 6967,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "32b088258bdaf2355cbf3a5388342a8913b9fb287021c6a09eb067b737ee07fa"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attirepolo_male_01_torso.bundle": {
+   "size": 19630,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "f989f1e650eabf5caddd2f2140d8c6f5c07cae3385a8d1e3f78063bd2984a66e"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attireraincoat_male_01.bundle": {
+   "size": 4156,
+   "mtime": "2026-11-05 22:01:43",
+   "sha256": "82f581cb21db5698f1771ff704d94d77084bfa6fa85cfc4dab4b1f970073e4c0"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attireraincoat_male_01_torso.bundle": {
+   "size": 6791,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "1b3427efde32e15c427d82453e0bfd070fb5bd5023c073b8c02784dbc4affe8f"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attireshirttucked_male_01_torso.bundle": {
+   "size": 6815,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "b4c2c813fc07e4da3a3164d78bb053989502b8183774f6d90ca4c381be242953"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attireshirt_male_01_torso.bundle": {
+   "size": 6781,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "68d5f63ad2d1d66880b55c79ff1734eacb4436551daed8377e0de23525477437"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attiretshirt_male_01_torso.bundle": {
+   "size": 19728,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "3ca59ab6c29a2d914df52d7ac13807845901bd12afae0af599da7ef7a269fd14"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attirewengercoat_male_01_torso.bundle": {
+   "size": 6951,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "78d125e357cf6cd607a985d2c404c2ee8e7b1acb6072542c93bbf57d9b0ace31"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attirewooljumper_male_01.bundle": {
+   "size": 4171,
+   "mtime": "2026-11-05 22:32:35",
+   "sha256": "36dffb4f3acbe3a07e8de6899602c25b121ebf8450f3b0a2a74344434a7e98c5"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_attirewooljumper_male_01_torso.bundle": {
+   "size": 6803,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "6315cdb238a5380953bcb2e02ed545216c4a1e6c5af5d6335420de86413b0ca1"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attirejeans_male_01.bundle": {
+   "size": 4174,
+   "mtime": "2026-11-05 22:33:18",
+   "sha256": "b49d1e7fd42bccfa8a9fd83a57c2f485275671775401b532a1c569c51d8ea838"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attireovercoatandtie_male_01.bundle": {
+   "size": 4525,
+   "mtime": "2026-11-10 18:24:17",
+   "sha256": "e28ad909eabef6acd276b0744327bd13b37af5b2346646130c1353074e505e06"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attireovercoat_male_01.bundle": {
+   "size": 4459,
+   "mtime": "2026-11-10 18:24:17",
+   "sha256": "736c406fba000db597972a02a5e8f96c8638783b647766d6aef42f18efaee8b2"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attirepolo_male_01.bundle": {
+   "size": 4168,
+   "mtime": "2026-11-05 22:32:36",
+   "sha256": "34b7102843bc3be5f44c019072fd0d183304099f75990f593206ada74c83e8e6"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attireraincoat_male_01.bundle": {
+   "size": 1273459,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "011cc5abbca5398f2ce1e4183b8600e47ca314eea244bdde37003510cc406fe2"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attireshirtandtie_male_01.bundle": {
+   "size": 4172,
+   "mtime": "2026-11-05 22:32:36",
+   "sha256": "294f6b55fe50b26268bb606ca92ee258c5cd14953858ab48ed91c2ca5543478b"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attireshirttuckedandtie_male_01.bundle": {
+   "size": 4160,
+   "mtime": "2026-11-05 22:33:14",
+   "sha256": "98fbc1ac59da1c2d2a8c9ca0e29559400c517a30ea312f9b68a72c794d063217"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attireshirttucked_male_01.bundle": {
+   "size": 1180680,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "d7ab4fa3bea2021d3cfba55d3f41039b8330c51ea99bae1688067d416f3d912d"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attireshirt_male_01.bundle": {
+   "size": 1216623,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "b100f8dc71e77b3290d015dbad0e5e5203816c5c209623c175e5fa3f8d1cdc50"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attiretshirt_male_01.bundle": {
+   "size": 4184,
+   "mtime": "2026-11-05 22:33:14",
+   "sha256": "5624e0f24f79d05ca7a3c565933ec78c4eefa6fdea2a7ceb4004e3686f59b4b9"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attirewengercoat_male_01.bundle": {
+   "size": 4161,
+   "mtime": "2026-11-05 22:32:36",
+   "sha256": "f9a2239546c282fff13e0104b0f2c272cd2ce193affc8052d11f60df1b99590f"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_attirewooljumper_male_01.bundle": {
+   "size": 1306691,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "92fad7ccd6726829035f5b96a36a73f58302491ab2322a7fafa1e097f506a61a"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_footshoes_male_01.bundle": {
+   "size": 4128,
+   "mtime": "2026-11-05 22:32:47",
+   "sha256": "2cb014fd5c93e2fd00fda960342602ab47efa34fef96ee410a5a3ae54764f693"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_foottrainers_male_01.bundle": {
+   "size": 4151,
+   "mtime": "2026-11-05 22:31:24",
+   "sha256": "b0fbe8db21ac83e7bb105b746f233879e825c9c484c0583de4455d1333769cbe"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_managerfootboots_male_01.bundle": {
+   "size": 4135,
+   "mtime": "2026-11-05 22:33:18",
+   "sha256": "1be4fd0e082aa3f0ea5e90bb0e9cf9caff533c2fbe7fc28dbd08774d92cb58d6"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_suitblazerandtie_male_01.bundle": {
+   "size": 4186,
+   "mtime": "2026-11-05 22:32:58",
+   "sha256": "ea7ee29e7422adcbb41710b74613b513f0930aa8ca23bf0f9779747300be9480"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_suitblazerandtie_male_02.bundle": {
+   "size": 4185,
+   "mtime": "2026-11-05 22:01:43",
+   "sha256": "028ddc0bd80eb8e0d108d1915ea3db30dc4932e410de452a389742e0c643872f"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_suitblazertuckedandtie_male_02.bundle": {
+   "size": 1469362,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "3a682076a76633d71fc2b460e403fb86b88301a653e287e8f3e3da749265b604"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_suitblazertucked_male_02.bundle": {
+   "size": 1421004,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a1e5f643788cabddf3761a904a177d828545812c811213d9f685e00d470a17d7"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_suitblazer_male_01.bundle": {
+   "size": 4185,
+   "mtime": "2026-11-05 22:31:24",
+   "sha256": "e272b97f36521dd6ac7e32c2450b2500fa0ac4f6afffc9aa350d257940f98e92"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_suitblazer_male_02.bundle": {
+   "size": 4154,
+   "mtime": "2026-11-05 22:32:44",
+   "sha256": "55df7fc970313028b65e5b6b59d634674aeb91da476c63c32ae45ee315d40f72"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_suittrousers_male_01.bundle": {
+   "size": 4162,
+   "mtime": "2026-11-05 22:32:13",
+   "sha256": "bbea6926eaf7ca9b1807aee7fc79f728b50b1e7f5d381231bdaac4d550e37310"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_trackbottoms_male_01.bundle": {
+   "size": 4152,
+   "mtime": "2026-11-10 18:24:17",
+   "sha256": "e8f09f47bdfbf0031cb90c5299e090bac4832a0630b99e21bfe5bd50d817d031"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_trackbottoms_male_02.bundle": {
+   "size": 4219,
+   "mtime": "2026-11-05 22:33:14",
+   "sha256": "e196faa614dfc8fece05f3492cc97925601fe3a763afedf4bef9e70d08cb58a9"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_trackbottoms_male_03.bundle": {
+   "size": 4187,
+   "mtime": "2026-11-05 22:32:37",
+   "sha256": "1ee8716435fb0bcac91094da119fca32c327b1f57c9d13f9eca237a161a0cc23"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_trackjumper_male_02.bundle": {
+   "size": 4152,
+   "mtime": "2026-11-05 22:31:24",
+   "sha256": "73653d788494e726d0c0c640a4b0df602de4122aa4cd3cc186f6a9ca8c4f07e4"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_tracktop_male_01.bundle": {
+   "size": 4182,
+   "mtime": "2026-11-05 22:32:13",
+   "sha256": "2f3a8792d0960d353f0a2f7705a6c619c26d9e8ba5db57b2327f6faa1d96423e"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_clothes_tracktop_male_03.bundle": {
+   "size": 4189,
+   "mtime": "2026-11-05 22:32:46",
+   "sha256": "f5c948079922e5593ccb1c7b76a662c50590e360596ce52a2849c96d7b7382c3"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_footboots_male_01_feet.bundle": {
+   "size": 5385,
+   "mtime": "2026-11-05 22:32:44",
+   "sha256": "21d770b92003e631b00611562e66fd309777f4d873e7e95477ce02b39d14a5c3"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_footshoes_male_01_feet.bundle": {
+   "size": 5366,
+   "mtime": "2026-11-05 22:01:43",
+   "sha256": "cf42f6ebd1dafcc6bf3e66564db2b5ae2e83d221f358ea45fc501202b4338b14"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_foottrainers_male_01_feet.bundle": {
+   "size": 5398,
+   "mtime": "2026-11-05 22:32:46",
+   "sha256": "317f84c4858219c3a8aa2473da6e7396d4ac1826b67092da4230bd70e45f60ee"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_attirejeans_male_01.bundle": {
+   "size": 478984,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "b8d38360838cc97e4fbcbb44db24eecafe7d3539c0eee3cc050ed71724b73f51"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_attireovercoatandtie_male_01.bundle": {
+   "size": 1443358,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "55eb76276ce27b6756131fb81e1613eda2cdb6f5524d74f974c2d00565be78b6"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_attireovercoat_male_01.bundle": {
+   "size": 1471448,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "bc86e9643df1fa6776dce50a79809edeae4924a871884ccd76e1b868768e8d0b"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_attirepolo_male_01.bundle": {
+   "size": 850690,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "442bb140fe058b7945d6241390e83cf0adcc961d547e9d742cc9d695a1d3e99e"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_attireshirtandtie_male_01.bundle": {
+   "size": 1359321,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a2df856ef43b320a3388c72a1ed7d7d6e128ec125058ea383d9ac05a30271c7e"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_attireshirttuckedandtie_male_01.bundle": {
+   "size": 1339058,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "7dd8fb4c13bcd3ffdf3ba291e1f9d2a58780b1ce8e47833a0205847a8d5d5354"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_attiretshirt_male_01.bundle": {
+   "size": 873811,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a65e8bbb3bebeddb192a0d9fe4faa7798a328ff0ef19f7bc1b9f8da86e0ba872"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_attirewengercoat_male_01.bundle": {
+   "size": 1402856,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "3b8dfd9d6d07371a1108243633f2611e98ae902126b7fbe10a4a10531d868a2c"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_footshoes_male_01.bundle": {
+   "size": 107094,
+   "mtime": "2026-11-05 22:31:29",
+   "sha256": "51c6127261c24008b18adb7d5e1cc4143c75f250bcba80a9708d2abfda39bc5c"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_foottrainers_male_01.bundle": {
+   "size": 239348,
+   "mtime": "2026-11-05 22:32:59",
+   "sha256": "4dfec8cec20f153faccb706c709726bc069c6d65e0df1423c3ec77e4f84fecde"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_managerfootboots_male_01.bundle": {
+   "size": 116626,
+   "mtime": "2026-11-05 22:01:45",
+   "sha256": "3f05f72d15270ed7ad7d31b202dff8f6fa93f2eb4ed2f8e9422757a9d2656660"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_suitblazerandtie_male_01.bundle": {
+   "size": 1419700,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "9be7e0b98788de5c704af6b1cb83403b59a0741881abec71b48c1b483443f85f"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_suitblazerandtie_male_02.bundle": {
+   "size": 1457445,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "52a1ad3f2718286c0847ce23e166b47290b0e7ddea85e2192aaf52f4b8940d45"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_suitblazer_male_01.bundle": {
+   "size": 1390170,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "3d15f2c09f68ced8882f5e05ec97a7e9e96490b45443ae7811083162bf6d1037"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_suitblazer_male_02.bundle": {
+   "size": 1404952,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "5b0148af5a014ca76fe1cee17174e1dddfc371cfc6ae0af6df178a3996829596"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_suittrousers_male_01.bundle": {
+   "size": 617634,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "9fa45e58ff6564ff5bbbfc9cc15cf99aa0306bcbcdd6ce631d3dbae6aec4d2e8"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_trackbottoms_male_01.bundle": {
+   "size": 490123,
+   "mtime": "2026-11-10 18:24:16",
+   "sha256": "ac0586036463d6ca128ff5e6f255379a07ae009415c124b933e1fcd66e2e0d84"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_trackbottoms_male_02.bundle": {
+   "size": 399333,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "9b800db517827d90fa2f6f87f42c876fc0554a783507ce5794dd9903c1884a41"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_trackbottoms_male_03.bundle": {
+   "size": 347718,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "2c25d4744b1fe3b5a438afe309e77209e4b79b88cd7f57f700ae775577ae2766"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_trackjumper_male_02.bundle": {
+   "size": 686887,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "ecdccd238c1bf8c5c84d79e5d09e1c9cf93aff7a5adcdecf015cc2399c66fc82"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_tracktop_male_01.bundle": {
+   "size": 1168620,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "d32700555cb5d53f7703e05fa17c16fa498eefba2df9f82df65caf307bfeddbf"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_manager_clothes_tracktop_male_03.bundle": {
+   "size": 780194,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "1aac7d4ca71c5cd72f7ac166cd105a113c8a5bbf6c01c99cde86a3b705ad5390"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_suitblazerandtie_male_01_torso.bundle": {
+   "size": 6819,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "418f3f31f6ba939adbdc90c05e330bfffbe97b9d955d6e9be97523f882466de0"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_suitblazerandtie_male_02_torso.bundle": {
+   "size": 6809,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "b7e25955439a5928ede780fc88331fb6ccf99717bc3d68d77f9fc25c88e907c2"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_suitblazertuckedandtie_male_02.bundle": {
+   "size": 4194,
+   "mtime": "2026-11-05 22:31:41",
+   "sha256": "61ef7d0d9e34a5b05cde37bd16adcf8b7b511182c4c0769bb5e7aae52ac73901"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_suitblazertuckedandtie_male_02_torso.bundle": {
+   "size": 6834,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "63f93ff3e95ba4a30cf10537acd5003ef6a20873f11484727c8a7815ff9f0c3a"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_suitblazertucked_male_02.bundle": {
+   "size": 4165,
+   "mtime": "2026-11-05 22:33:12",
+   "sha256": "460828fb64195821c879d56e6cdbd8d2503d74efa6534e3f6d41a10e32fd7107"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_suitblazertucked_male_02_torso.bundle": {
+   "size": 6779,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "640f601c18f16afd3c164a06c61a15d7d64e5a78963e5af05cb77b864c80b6b4"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_suitblazer_male_01_torso.bundle": {
+   "size": 6784,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "a0eecb9285542048f8190490c5f4add7229d489b2008a1bb2186251b5dbf9d04"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_suitblazer_male_02_torso.bundle": {
+   "size": 6795,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "dbdc27666eaed02d8f5bb4c409dda89ae01db3ca5018b006135d051ca7fe784b"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_suittrousers_male_01_legs.bundle": {
+   "size": 5383,
+   "mtime": "2026-11-05 22:32:36",
+   "sha256": "9b530e0b3255d6f178d87305b71b41db9730e4b2dc9e8e8f4b620d5d52715b2c"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_trackbottoms_male_01_legs.bundle": {
+   "size": 5395,
+   "mtime": "2026-11-10 18:24:17",
+   "sha256": "8b3a7ca28ef5c87ca4bd61298c2c9eaee5b0269b71d4e0d543347dafd433bf2d"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_trackbottoms_male_02_legs.bundle": {
+   "size": 5466,
+   "mtime": "2026-11-05 22:01:43",
+   "sha256": "c363415944f0ebd80da7ba03008c4b3ebd471016976b428199cbf170c18fd78d"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_trackbottoms_male_03_legs.bundle": {
+   "size": 5425,
+   "mtime": "2026-11-05 22:32:48",
+   "sha256": "1cf47f31ae5934d08045d538002f6ebb651a6064098af8d1c1cd5142051f1b70"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_trackjumper_male_02_torso.bundle": {
+   "size": 6776,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "3f1faa643e11cbbe9cdfa2b541d66609bb9ddfbbc1a21bf5668519355bca36ba"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_tracktop_male_01_torso.bundle": {
+   "size": 6797,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "a1de7fcc87a5af0f1e6cf46221c1c4988b9147471b1cb3de52f304c30cc1ad98"
+  },
+  "StandaloneWindows64\\art-characters-male-outfits_assets_tracktop_male_03_torso.bundle": {
+   "size": 14326,
+   "mtime": "2026-11-17 19:47:52",
+   "sha256": "c949830731e098b33c5dd7f7d3f44ff0e8b4766d4d42838fe8f878627e4535a5"
+  },
+  "StandaloneWindows64\\art-characters-male-player_assets_all.bundle": {
+   "size": 74361918,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "528428f3fb05398d5927aee4aab40fcdf89b2c1229704665903bff162bb22a9b"
+  },
+  "StandaloneWindows64\\art-characters-male-skin_assets_.bundle": {
+   "size": 16236332,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "2d5d84a06c7d8cc84ebfa9ed007f602781bd1174593937bff642a66df004de56"
+  },
+  "StandaloneWindows64\\art-characters-male-skin_assets_skinafrican_male.bundle": {
+   "size": 15482970,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "cc0c7bbae19adeb1b2f599c4113beb754be790a285552587376762737db3cc39"
+  },
+  "StandaloneWindows64\\art-characters-male-skin_assets_skinasian_male.bundle": {
+   "size": 15378839,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "b7ff6110fed0df4b1d4f419e20935edda86125fcaacb21577fcc48a917f27ddc"
+  },
+  "StandaloneWindows64\\art-characters-male-skin_assets_skineuropean_male.bundle": {
+   "size": 13942758,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "e8b5aef43307ccc8890fcebbd15a8659351b2d3e0b487cac0717c686edace135"
+  },
+  "StandaloneWindows64\\art-characters-male-skin_assets_skinmixed_male.bundle": {
+   "size": 17841958,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "eeb89cc8542656dd5848116bd7b7aca129b3af3f488f973f8f592d8d45c8aaef"
+  },
+  "StandaloneWindows64\\art-characters-male-skin_assets_skinsouthasian_male.bundle": {
+   "size": 16135164,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a4fca17fffafb87efd69ed8d5c576b23d59c6a3702cf6ea322cc584cd1435f10"
+  },
+  "StandaloneWindows64\\art-characters-male-skin_assets_skinsouthpacific_male.bundle": {
+   "size": 16010302,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a6f4ee1b33a1861d6917ad697727f7af32e4ecf11184b2a4af5166d8ff04ed98"
+  },
+  "StandaloneWindows64\\art-characters-shared-manager_assets_all.bundle": {
+   "size": 61731200,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "d6cbe5ecd0208d1b0d0ab0669aad50c7e43b80f61ed5095a48c7030e91277f57"
+  },
+  "StandaloneWindows64\\art-characters-shared-player_assets_all.bundle": {
+   "size": 4877000,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "c00f7ad50bff41a189a6d9010125391e8a2dd45522925a33cbddd362c4c27413"
+  },
+  "StandaloneWindows64\\art-characters_assets_.bundle": {
+   "size": 27442,
+   "mtime": "2026-11-05 22:33:07",
+   "sha256": "8207df9e9bc0967ab857d5ff9f8222c6018a5718f10f088e3903dfe411b729a9"
+  },
+  "StandaloneWindows64\\art-characters_assets_common.bundle": {
+   "size": 7997,
+   "mtime": "2026-11-05 22:33:07",
+   "sha256": "fa4c155b4ba2f105e3dd8e5f32c12554279a2d774bf6704fc503f1dad01b877d"
+  },
+  "StandaloneWindows64\\art-characters_assets_female.bundle": {
+   "size": 23664,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "38215b8f5945e96ba171f12a1a13698e852f0487f5c9c5d9551832829af43dc7"
+  },
+  "StandaloneWindows64\\art-characters_assets_male.bundle": {
+   "size": 20324,
+   "mtime": "2026-11-17 19:46:11",
+   "sha256": "8d3e3e3d9dc8b29b47f54da626e16975cda4dac0c9c7a16c63d9b9c229000066"
+  },
+  "StandaloneWindows64\\art-common_assets_all.bundle": {
+   "size": 927051,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "f4b7e67cb4dedf44285052d4e585708c8fc42510e7bb59cd018c8797d5d170cf"
+  },
+  "StandaloneWindows64\\art-environments-buildings_assets_all.bundle": {
+   "size": 11727513,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "84d5ddde6066faa95bc94f3c706321b3ecc20c3a208d0ce71dc776d463f17a6f"
+  },
+  "StandaloneWindows64\\art-environments-cityassets_assets_all.bundle": {
+   "size": 193123394,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "d329592568b312bde863b2792a93cbea5a8891b93e6554f51c8b23513207d702"
+  },
+  "StandaloneWindows64\\art-environments-modularkit_assets_all.bundle": {
+   "size": 14395790,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "f93529e3e42a6493a7bf9d42da8916f1d55d3fda5f97337b1a111af3410f4bbf"
+  },
+  "StandaloneWindows64\\art-environments-tiles_assets_.bundle": {
+   "size": 19431369,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "24549611bc772844d873983a09d79a715070417c045e9cac12546711f41f15ad"
+  },
+  "StandaloneWindows64\\art-environments-tiles_assets_changingrooms.bundle": {
+   "size": 38557891,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "ad2deb38baaeafe7466f14614947bdd57ab6e8aa9199e6ae3c937a00ca869a0e"
+  },
+  "StandaloneWindows64\\art-environments-tiles_assets_changingroomsstadiums.bundle": {
+   "size": 5156261,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "93864f8f514248b4ca4753c56f5093ae10ca9d63e63438cb7d3f203721849c1c"
+  },
+  "StandaloneWindows64\\art-environments-tiles_assets_common.bundle": {
+   "size": 78463,
+   "mtime": "2026-11-05 22:33:33",
+   "sha256": "8592d72795a8a954087779bd871f98d1900a7e97ace47a8be9d24a3326092ad6"
+  },
+  "StandaloneWindows64\\art-environments-tiles_assets_stadiums.bundle": {
+   "size": 92238545,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "afcceb00a9360248a3cb0a3942ff7f3ff1b6ec5cadd436644112e2fe2f93534b"
+  },
+  "StandaloneWindows64\\art-environments-vista-props_assets_all.bundle": {
+   "size": 159647,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "2fff0d318fafdc88e7576ba8394af7333ec61326342431a11e356881b8237a0f"
+  },
+  "StandaloneWindows64\\art-environments-vista_assets_all.bundle": {
+   "size": 810816,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "1a45a274bbb1028d778d2155c0d41a0ef1590356588f2a8b01fc79482996dfe0"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_allsky_overcast3_highequirect.bundle": {
+   "size": 12945925,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "be648ecbb1a4f13d4d602ab83fd8d7cc6af805e0efec738750e2cfe2aac2d718"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_autumn_field_puresky_2k.bundle": {
+   "size": 5469590,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "570c886964d2638a9a1a48acf8bdd17641368cf6f3145041e2452b30fc9c2b43"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_belfastsunset.bundle": {
+   "size": 5170660,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a2196d11b10dac2046016a11d9105a3b25c42d308d86cac4a25ccad12e45aa51"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_coldcloudsequirect.bundle": {
+   "size": 4428509,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "1cf16933b79faf6cd2117e76a7e8d4752ece13a02b38500563a0c3e4f07f9726"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_darkovercastskydome.bundle": {
+   "size": 4812440,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "c189915cce2dfa9a3936e079452a035603765c44d5316603b38706d909930aee"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_daysunhighepicdensecloudsequirect.bundle": {
+   "size": 17163333,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "85e57830583180c3f72cc965fe39cbf66afe22ced72394abdce9a76b2bd0efea"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_daysunlowepichighequirect.bundle": {
+   "size": 18885316,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "d5ad41a9c6a47dc969d07a75d88af53444f6b64fddce44153107a40a46b44911"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_daysunmidsummersky3.bundle": {
+   "size": 19241956,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "42cb05b77f275c41435bd7debbe7d1ef234920d6ad6e96025cd9494e51fef78a"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_daysunmidsummerskyequirect.bundle": {
+   "size": 2472,
+   "mtime": "2026-11-05 22:05:43",
+   "sha256": "385e191a7de5fc9ae7ad81ca5403893da1a7ee66d12fe72dac636d3c59564116"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_daysunpeakclearequirect.bundle": {
+   "size": 2443,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "13860f225a8f558778ecef5792d6e0bb8d3d10e35fd6bece51408b80fdf5e7fc"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_daysunsunsetsummersky3equirect.bundle": {
+   "size": 16802898,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "6e580f1c9ede3bef22301d3ad2cc2173925cbd8919a1772ed2fc90473519b224"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_daytwilightsummerskyequirect.bundle": {
+   "size": 596479,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "81d1ad24d0e456237c5bdd2671a17b502fabafa275c454dd5a6101f597cc5528"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_drackensteinquarry.bundle": {
+   "size": 5560098,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "5120b8dd42e32413b3371961f797d80a9f94aaf586fad060689c3124b14e6c5e"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_drakensberg_solitary_mountain_puresky_2k.bundle": {
+   "size": 4972858,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "85825372974448fac62b1b2cfc7fde79dcd7b26bf73479c3991b720b1269fdc0"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_epicbrightsunsetequirect.bundle": {
+   "size": 21406574,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "fd68533af696ff413da573d05256429e0f3ebe5b25ee57502bc119dc8eb112b4"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_epicsunsetbequirect.bundle": {
+   "size": 23139603,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "70a74d914e87e938b4fa66c59c139fe723a0be71bf48b3d3f034466b921a6b1f"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_epic_gloriouspinkequirect.bundle": {
+   "size": 23422272,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "9d35803d6e01e470b30fc2538495783745190817cab9947054e759392c82788a"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_epic_twilightstormglowequirect.bundle": {
+   "size": 979663,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "214c75560dcffc453c73875c6bfd3a7294202cf215b26b8169b86c4983c7fd46"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_farmfield_puresky_overcast.bundle": {
+   "size": 5467832,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "c366b3bbc26cbbf54cce1ca2714bfe172c0ca77a3c1d3898f330dbad655d4c14"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_haze_coldincomingsnowequirect.bundle": {
+   "size": 2719,
+   "mtime": "2026-11-05 22:33:35",
+   "sha256": "ed509a8e1ffd3b990460a13c2b26e4559b4efbd99cc3ab38a04da3e62ae15aea"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_haze_warmraincloudsonhorizonequirect.bundle": {
+   "size": 20932209,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "8b9801304b07f7154337069a75ebcbd874db94b439a651659b1e689ff59a5cf2"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_hillyterrain_sunset_puresky.bundle": {
+   "size": 5499221,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a0740256a70ee6219cbebaec1f86670701ab0f209a8942880ac8573ae4d71dde"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_industrial_sunset_02_puresky_2k.bundle": {
+   "size": 5561602,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "4dbac489fd2d883c4080d3e67086d1c673ff37ba55ad1f8e1ba9f11cd28c5202"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_kloofendal38d_puresky_clear.bundle": {
+   "size": 5594492,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "c7ccbdde49c6bf65ad72d0862754f8c9586e9c5eef5e5262f5b54929e2c04bd1"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_kloofendal48d_puresky_clear.bundle": {
+   "size": 22981491,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "2ee49a9d40c845e93aefee5c701945f809b5c10190d6bc0d6af93e5da65f0289"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_kloppenheim02_puresky_night.bundle": {
+   "size": 5697191,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a1a646a4d6ad00cb8416bd032a2cb0cabe6d4ba34a66d0bb8e7028d729de0cfe"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_kloppenheim07_puresky_night.bundle": {
+   "size": 5518699,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "3b2b117f3fe5c1e2417a7939ed202249a06b2a86f0aceb3a74ef76ba4629335b"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_kloppenheim_07_puresky_4k.bundle": {
+   "size": 21816219,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a784e93c548972e22f253911a0db8f7505c9fbd3a2db3fe47bc479e388e8ce3b"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_lonely_road_afternoon_puresky_2k.bundle": {
+   "size": 5644168,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "256a4acbb3f938a95d181811466315c01d2db6d8c2bd323af4146a4e7975fd38"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_mpumalanga_veld_puresky_2k.bundle": {
+   "size": 5472580,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "c2c240a1467c48235f9ce045ed1e9769ae1b6ad98dc35bc938c5007539e30ae4"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_mudroad_puresky_overcast.bundle": {
+   "size": 5125151,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "2944cdca7b6132284b7ef38e02662ca180ec805a9ed3aeb343945047eb36fed1"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_mud_road_16k.bundle": {
+   "size": 6508969,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "b26c47dcbfed0aa71e20fe7e435108e184079f0ad5a6592cd38c071b6ab9cec0"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_nightmoonmidautumnalequirect.bundle": {
+   "size": 2473,
+   "mtime": "2026-11-05 22:34:08",
+   "sha256": "7c8b9697a300b4d1ece313634b18cfa7e2cdc0f4e7f7594dc28c84241225d6cc"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_nightmoonmidautumnal_adjusted_stars.bundle": {
+   "size": 20059521,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "9b6cca67866d0a46368f29558ab24eb10088934f959df56ba456989472da7ef1"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_nightmoonmiddark.bundle": {
+   "size": 2470,
+   "mtime": "2026-11-05 22:34:22",
+   "sha256": "cd7e0452964069c24f7111477b333c78f86fee79956c495da781ea07c678295c"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_nightmoonmidheavyequirect.bundle": {
+   "size": 23315083,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "509e1b4d5a8b09b3378c8d00af1d8bc1bac11507f265f7eee5cdecfcb1d877b7"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_overcastsoilpuresky.bundle": {
+   "size": 2976,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "e3cc37f30612a928edcf799cef77b77da3a33f7d157e08d123d87039044e9bf3"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_overcastsoilpuresky1.bundle": {
+   "size": 4695480,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "1cd78d442cf5e6a217a0a1265e247575f47b87b19cbf8320bc6804ddd7c19ce7"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_overcast_soil_puresky_2k.bundle": {
+   "size": 5177621,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "2f1fb780b0857f69d3eaa6f9d607cf107da6aba093065daea6a2b9f064e2bf30"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_pizzo_pernice_puresky_2k.bundle": {
+   "size": 4812044,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "28acd05e2f9e89b7b215e4c12640cc29dc61b9830fb994ec3282bb6d4f1511de"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_quarry04_puresky_partlycloudy.bundle": {
+   "size": 5521995,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "f9ecc82297113a4fd82bd4ca9340b9434cc6b3b5fad7b43c7f336d0a2d0d7727"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_qwantani_puresky_2k.bundle": {
+   "size": 5181440,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "f49a9342cbaca07a030fa09a2bdb177b05b2936522551f21ac65b66d705ce0ce"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_rosendal_park_sunset_puresky_2k.bundle": {
+   "size": 5567464,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "018802ba8cef6a6d0d6b70a7807033f236bd4a531ef62e39e865ac7b608eef35"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_rustigkoppie_puresky.bundle": {
+   "size": 5174560,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "0986a4d434ca381368eac112ca3bbfc4c9129c4840fad757305c2a06ac550120"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_scythiantombs_puresky_overcastsunset.bundle": {
+   "size": 5715761,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "b3489ac1aaecfb053e1eda255be6a3b12535132d2c1b1edc4b9824852d9f70ef"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_sunflowers_puresky_partlycloudy.bundle": {
+   "size": 5792182,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "80c8f96bce7f27ffbe2c817ceec365d8db9bc73971dd855c9d40bde5e656a603"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_syerfontein_puresky_clear.bundle": {
+   "size": 5430005,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "9fe596663a658699f7bfb8d653737024185386c111569fd58203b569648cfe1e"
+  },
+  "StandaloneWindows64\\art-lighting-skies_assets_tablemountain1_puresky_partlycloudy.bundle": {
+   "size": 5288933,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "2390468c0db71e2394419b86c5b928a59afb8d08548042a6183aed9ccbffa75e"
+  },
+  "StandaloneWindows64\\art-props-construction_assets_all.bundle": {
+   "size": 6388748,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "f355d7e859ea23ccc5e012a7effc8fc37f59b6387cb2d769746fdd1ca6f71bcf"
+  },
+  "StandaloneWindows64\\art-props-electricals_assets_.bundle": {
+   "size": 2777680,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "b3cd590dd263c15438dc8f47c2d2285450a4cc7fc4ceda51034bb800a8bc1151"
+  },
+  "StandaloneWindows64\\art-props-electricals_assets_changingrooms.bundle": {
+   "size": 14136685,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "5e5b55548dd1737f8627c8d9084841f068911b848c5fd9436d4f62a5f6efaccd"
+  },
+  "StandaloneWindows64\\art-props-electricals_assets_changingroomscutscenes.bundle": {
+   "size": 13267176,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "598ab8e7d7c5b5906064e7cd96cf04ffe3fe7f153593be939e51709987c0a5a0"
+  },
+  "StandaloneWindows64\\art-props-electricals_assets_common.bundle": {
+   "size": 79798210,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "47e7d5dd1fbf0318da96cdb3ed9caed28e5fc86fdc20d41e82b91aa7993d7d4b"
+  },
+  "StandaloneWindows64\\art-props-electricals_assets_cutscenes.bundle": {
+   "size": 18342005,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "67326fb55a5a8b683002c687b49a6659043a54da4142b01c0b4fdb6b37dabd5d"
+  },
+  "StandaloneWindows64\\art-props-emergencyservices_assets_all.bundle": {
+   "size": 13110592,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "30eabec26662b654f638c36562099ec2746509297f46d6aac3275f31682c8df7"
+  },
+  "StandaloneWindows64\\art-props-furniture_assets_all.bundle": {
+   "size": 50302428,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "b7509f5ffbd61a9e0b79415a5930ac2edf2fabcc1967b7eafe07212cd04ddcf1"
+  },
+  "StandaloneWindows64\\art-props-interioraccessories_assets_all.bundle": {
+   "size": 8585245,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "0f16ddd9a9b9480e4706f708b522e4fa3f37cc1abd632f5b0ef771482246fcae"
+  },
+  "StandaloneWindows64\\art-props-people_assets_all.bundle": {
+   "size": 11246411,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "4f96006270dde722a2ae169019f6b315d096cc34cd15fafbdb7b4c124236ec65"
+  },
+  "StandaloneWindows64\\art-props-sportsaccessories_assets_.bundle": {
+   "size": 36079897,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "7fed03ea973b8b58f63290e2175a363339ccb2647207a6a015c96e7e3ba69aa5"
+  },
+  "StandaloneWindows64\\art-props-sportsaccessories_assets_changingrooms.bundle": {
+   "size": 14268594,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "ba736c0bd7b4871026912f7fe5b7b68af3ee454f59bde00cd82ff07a600814b4"
+  },
+  "StandaloneWindows64\\art-props-sportsaccessories_assets_changingroomscutscenes.bundle": {
+   "size": 13801513,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "1c39ddada3c79e5701b5d4a467a9898aba3c0e2f30e73d7d7a61c3d4c6dd05ab"
+  },
+  "StandaloneWindows64\\art-props-stadiums_assets_.bundle": {
+   "size": 1215980,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "ea22cdb0ef7fa1f02ee6e77ee1f681a9a69476beb144f3fe1cc9fb46c6278e90"
+  },
+  "StandaloneWindows64\\art-props-stadiums_assets_common.bundle": {
+   "size": 135251591,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "314edf8e6a952e44d3002b27f5d92abd9d03f552d1e35fadeb785fb799caba23"
+  },
+  "StandaloneWindows64\\art-props-stadiums_assets_cutscenes.bundle": {
+   "size": 42145,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "fff2a646f97661035068df1406c475124cad706f4b2d62661fd2b5b259b860da"
+  },
+  "StandaloneWindows64\\art-props-trophies_assets_all.bundle": {
+   "size": 155753362,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "79e72afad5898e71d665d5629fe02ab1323aa5cca8bc29572bdeaba24770860f"
+  },
+  "StandaloneWindows64\\art-props-vehicles_assets_all.bundle": {
+   "size": 25212944,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "b9d1e6481b5588f9a11bf41582b0d8f579e83168274556995a4e3878bfa043c5"
+  },
+  "StandaloneWindows64\\art-stadiums-pitch_assets_all.bundle": {
+   "size": 89744143,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "914cbbe7327223e4c07f7b9856836d965d7b2fac647611358fce5a4024500f81"
+  },
+  "StandaloneWindows64\\art-vegetation-trees_assets_all.bundle": {
+   "size": 73530226,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "d98fac3958381b8a6aacaadbd532eb9e8f3ea140fff9855b4e484d0f2a91cd57"
+  },
+  "StandaloneWindows64\\audio_assets_all.bundle": {
+   "size": 45581448,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "01100ff2b7ce9ac6c997feec36eb9c8f6d86f474bdedc99996384da19f0702e8"
+  },
+  "StandaloneWindows64\\build-report.json": {
+   "size": 21679,
+   "mtime": "2026-11-13 00:19:25",
+   "sha256": "274bd255056da930374d33a7dba57196e0b561fccdc513132fddc95480992dc1"
+  },
+  "StandaloneWindows64\\changingroom-assets_assets_all.bundle": {
+   "size": 8016399,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "0e5818b0cf18fc4333f6f0bf53442d4e672c1dd7c1253acdebe4c1afaa58b11f"
+  },
+  "StandaloneWindows64\\characterbuilder_assets_all.bundle": {
+   "size": 50074,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "449811fabcb2c006f43d79235a95b4af21453807ff5291793e9bb0101fd64181"
+  },
+  "StandaloneWindows64\\f87a5c426c04c02c5c32c1ef21ae2ad6_monoscripts.bundle": {
+   "size": 28479,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "a3d03709246cb4e06347ebb22d286430c597096c0800afd4981730dd34668449"
+  },
+  "StandaloneWindows64\\f87a5c426c04c02c5c32c1ef21ae2ad6_unitybuiltinassets.bundle": {
+   "size": 255845,
+   "mtime": "2026-11-05 22:35:39",
+   "sha256": "ecb4b5a7a9f819e17208b84342227fdc3ea04e95aa45d59dff5dd4536e96b2ea"
+  },
+  "StandaloneWindows64\\fantasydraft_assets_all.bundle": {
+   "size": 26327,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "97f65ae97879c2eb5c1425573969a5e7e84c62bdf1fd00b4d03f7977df76f204"
+  },
+  "StandaloneWindows64\\gamemodules_assets_.bundle": {
+   "size": 5954,
+   "mtime": "2026-11-05 22:35:58",
+   "sha256": "bcdf434592ef0dd1d91afe0289e957bebcddd1a1fbdeaa6433d531aa5d4ab43a"
+  },
+  "StandaloneWindows64\\gamemodules_assets_gameworld.bundle": {
+   "size": 58933,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "d474a0d2f72aa22cb381bfe839fb2da374e8645b4710371c133b381d8a819440"
+  },
+  "StandaloneWindows64\\gamemodules_assets_gameworldintro.bundle": {
+   "size": 5490,
+   "mtime": "2026-11-05 22:35:39",
+   "sha256": "2ce4c12adcc7d314196c32e22411b5bfe04ae8df9d61236bc0a08429ab91331b"
+  },
+  "StandaloneWindows64\\gamemodules_assets_gameworldintromatch.bundle": {
+   "size": 5201,
+   "mtime": "2026-11-05 22:39:38",
+   "sha256": "da7be382390ef8bf8563289c1aa05ff874ece8dbda7e91f2217f71265bd6d3fa"
+  },
+  "StandaloneWindows64\\gamemodules_assets_gameworldmatch.bundle": {
+   "size": 15366,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "f069696601ba1980bcdcbf081651512c081e136b7bd39968ec0897901b17956d"
+  },
+  "StandaloneWindows64\\gamemodules_assets_intro.bundle": {
+   "size": 4689,
+   "mtime": "2026-11-05 22:40:37",
+   "sha256": "91f985a695e35379c8f04e798dafeb946c5704c8e049cee2993d2016209bb4a9"
+  },
+  "StandaloneWindows64\\gamemodules_assets_match.bundle": {
+   "size": 6017,
+   "mtime": "2026-11-05 22:35:51",
+   "sha256": "5dfab1ce4a1cd9870096b1e3feff399b12820c1c3ee52e6ddbef251575f233cf"
+  },
+  "StandaloneWindows64\\globalobjects_assets_all.bundle": {
+   "size": 145051,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "26cc39c17b267c7bb6b126e8e7ecf4206ba10de758b5f991427a6b89500feb5d"
+  },
+  "StandaloneWindows64\\graphics_assets_all.bundle": {
+   "size": 7171,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "901b6887d6255f29f0669ece82271ee13f82662efc86b98ffa3d0ed03c8b986e"
+  },
+  "StandaloneWindows64\\initscene-assets_assets_all.bundle": {
+   "size": 11356,
+   "mtime": "2026-11-17 19:46:12",
+   "sha256": "0666b6b7c0960c56e60b579eaa32b7d879c01ad2c3cc1eba76c3199ace7f095f"
+  },
+  "StandaloneWindows64\\match-assets_assets_all.bundle": {
+   "size": 20809777,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "3ad21a3645e1350196763359b5e07683aa8b69deb7a0d9c7949a7516e5084791"
+  },
+  "StandaloneWindows64\\match-crowd_assets_assets_data_match_crowd_fm27_runtime.bundle": {
+   "size": 90282689,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "d90517bc2b6e86d4b782673ac8880f187cc43afe02c80c658030dd9d35b52229"
+  },
+  "StandaloneWindows64\\match-cutscenes_assets_all.bundle": {
+   "size": 89772324,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "7477293ed413b41c8f382fa6f39ca8a67e8e8cd7e0d212ad4120a42fcc282ee4"
+  },
+  "StandaloneWindows64\\match-scene_assets_all.bundle": {
+   "size": 32321,
+   "mtime": "2026-11-05 22:38:17",
+   "sha256": "21c04abc3f05295f09d4469391d404ad683e2953993e547cd399343808f81707"
+  },
+  "StandaloneWindows64\\performance_assets_all.bundle": {
+   "size": 1411,
+   "mtime": "2026-11-05 22:36:06",
+   "sha256": "a32b436d8246d506404a9136a2e9619fd6e7b32a542a7e64c20699d6f2c7b575"
+  },
+  "StandaloneWindows64\\projectconfigurationassets_assets_all.bundle": {
+   "size": 2826,
+   "mtime": "2026-11-05 22:35:01",
+   "sha256": "d459bb9c27de4a4a852c27d43f8ebabd38778e948abb74f1b78a393165906087"
+  },
+  "StandaloneWindows64\\promobanner_assets_all.bundle": {
+   "size": 7290331,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "bc7bd754ade93996cc925027858b51b625849764c398d0bdbc483a268dde9f0e"
+  },
+  "StandaloneWindows64\\scenes_scenes_changingroombasic.bundle": {
+   "size": 36518625,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "9ac965166c2e7e891b068579335707313d7b43f33a83b0931b058fac98c9516d"
+  },
+  "StandaloneWindows64\\scenes_scenes_changingroomhighend.bundle": {
+   "size": 17288291,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "0d05d8e06b5ed8feb172a36bb889e5f41f0cd2d90b6a0bd9be6d591f68b610ac"
+  },
+  "StandaloneWindows64\\scenes_scenes_changingroomstandard.bundle": {
+   "size": 32020960,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "5c7a64c9ace796ef1a0c9195041d1bbbfa019bb98329884095126224f7599888"
+  },
+  "StandaloneWindows64\\scenes_scenes_changingroomstateoftheart.bundle": {
+   "size": 34664803,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "f5cfaa176ed15351672d061e6101620fb9a2b8767d0999d6ec2169cce8b347d4"
+  },
+  "StandaloneWindows64\\scenes_scenes_environmentselector.bundle": {
+   "size": 14294,
+   "mtime": "2026-11-05 22:34:10",
+   "sha256": "bfaa4f35ef8c94239e9e5a5037a1b560fb2f34d7a4fd6ac3cc016456199b1878"
+  },
+  "StandaloneWindows64\\scenes_scenes_fantasydraftscene.bundle": {
+   "size": 12364,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "a30263558cde15c3e15d86833b6b91f3a97129c0573b29be767fb2d4cdccf57a"
+  },
+  "StandaloneWindows64\\scenes_scenes_gameworld.bundle": {
+   "size": 10409,
+   "mtime": "2026-11-05 22:36:06",
+   "sha256": "a9718d79e6c410dccdedd5136a16fb506f28110e93ff0fad35cc43e4883195fa"
+  },
+  "StandaloneWindows64\\scenes_scenes_initscene.bundle": {
+   "size": 52196,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "6ebb38c09ad948796b11ab85387788ada03bcae1a17d7c0b74135a85aa906a3b"
+  },
+  "StandaloneWindows64\\scenes_scenes_introscene.bundle": {
+   "size": 9264,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "dda78d36b8e67943568751a0a4494a48df73f8175436854483adbf3f097c89c8"
+  },
+  "StandaloneWindows64\\scenes_scenes_loadingtransition.bundle": {
+   "size": 4777,
+   "mtime": "2026-11-05 22:36:00",
+   "sha256": "0454e17d3725e2ca0dcdd9e4647e0a1c1116fbe50f363258e76cb0078bfd1537"
+  },
+  "StandaloneWindows64\\scenes_scenes_managercreator.bundle": {
+   "size": 19066,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "92c11aa68e94c0e09e2246fd5d836c4e67ba99a14b6ae031fc4e58735ce21272"
+  },
+  "StandaloneWindows64\\scenes_scenes_matchplayback.bundle": {
+   "size": 64173,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "e770b94a3a62c8f9cdc50d9f831ce07d083bdfcd134c0a967b098109f8ab7744"
+  },
+  "StandaloneWindows64\\settings_assets_all.bundle": {
+   "size": 12080,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "89284a37e5d47c14534e7e3c86addbde1e8488c5655adedfb1cfa46b6c0d0e9b"
+  },
+  "StandaloneWindows64\\shaders_assets_adboard.bundle": {
+   "size": 316486,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "6d62afbf79c160b4452302101577aae158ee3d20771748a0cdae20a4a9a12981"
+  },
+  "StandaloneWindows64\\shaders_assets_animskinnedarrayed.bundle": {
+   "size": 200311,
+   "mtime": "2026-11-17 19:48:28",
+   "sha256": "23b920f78806ee42a366e9f3be6e797abf62c8622581c70034f6de6700251ecf"
+  },
+  "StandaloneWindows64\\shaders_assets_animskinnedhair.bundle": {
+   "size": 436754,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "bd29b1e4ae0b4f417e376c14a1c4baa2bc5b5e5a11130a9392087b097b8e06ba"
+  },
+  "StandaloneWindows64\\shaders_assets_ball2d.bundle": {
+   "size": 18257,
+   "mtime": "2026-11-17 19:48:28",
+   "sha256": "c2b720d3e4b2cc3755c9a90a7e76dc83cc799346a35d9d4c71ec17cd3a94ddb2"
+  },
+  "StandaloneWindows64\\shaders_assets_ballshadow2d.bundle": {
+   "size": 18157,
+   "mtime": "2026-11-05 22:35:39",
+   "sha256": "f2fc10d0d0ef0fe0356ab94daf7d01ce8ee8c2fe728163c06d930ab3296fecac"
+  },
+  "StandaloneWindows64\\shaders_assets_blendableskybox.bundle": {
+   "size": 21775,
+   "mtime": "2026-11-05 22:35:52",
+   "sha256": "6f557a71b81c9522efd5361c0d27e697c9f439f09bd366dfa97bc52cd944edb2"
+  },
+  "StandaloneWindows64\\shaders_assets_blit.bundle": {
+   "size": 17443,
+   "mtime": "2026-11-05 22:36:00",
+   "sha256": "a9b0e9e85cc04941764648c4c5baae0efa4171befe509250adef8878dc0797bd"
+  },
+  "StandaloneWindows64\\shaders_assets_bloom.bundle": {
+   "size": 20253,
+   "mtime": "2026-11-05 22:36:09",
+   "sha256": "3faa6c885e5ed238d05827a07d36586873aa726f00f3d2e87975ba2b3214c2fb"
+  },
+  "StandaloneWindows64\\shaders_assets_bokehdepthoffield.bundle": {
+   "size": 20511,
+   "mtime": "2026-11-05 22:36:12",
+   "sha256": "4a1ebdaad7a0877b91ac927882af56ca3f76175d4bffc10677cad3d3f85851f3"
+  },
+  "StandaloneWindows64\\shaders_assets_cameramotionblur.bundle": {
+   "size": 16380,
+   "mtime": "2026-11-05 22:36:00",
+   "sha256": "8bd889c9fec38f8d832bf9d6c1dd031c0024907fe711077003977f625a7e19b3"
+  },
+  "StandaloneWindows64\\shaders_assets_character2d.bundle": {
+   "size": 19529,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "50b2a17ab71a555dac092cd098cbf9d130ffe091c935552cb60f6f81bccdecdc"
+  },
+  "StandaloneWindows64\\shaders_assets_character2dtext.bundle": {
+   "size": 17745,
+   "mtime": "2026-11-17 19:48:18",
+   "sha256": "66bba606ccb6b0e11a38ff9cfca4ffa99f462f1fcd2e835f071846082d845fc8"
+  },
+  "StandaloneWindows64\\shaders_assets_colourspaceconverter_gammatolinear.bundle": {
+   "size": 3000,
+   "mtime": "2026-11-05 22:35:42",
+   "sha256": "a4b92920eeeca5e5f3da7c51e318e04740015396fb99ec316f4e934704d50637"
+  },
+  "StandaloneWindows64\\shaders_assets_copydepth.bundle": {
+   "size": 18073,
+   "mtime": "2026-11-05 22:35:39",
+   "sha256": "8da1f5840a2e70834022c03ebeef74e951c72cbaf829c155d5e755b4c22ea7e9"
+  },
+  "StandaloneWindows64\\shaders_assets_coreblit.bundle": {
+   "size": 20409,
+   "mtime": "2026-11-05 22:35:42",
+   "sha256": "f5de0dd5127d1189fbcd84317955a647bf4f79a2b07271b3ba68dd00678fa094"
+  },
+  "StandaloneWindows64\\shaders_assets_coreblitcoloranddepth.bundle": {
+   "size": 17617,
+   "mtime": "2026-11-05 22:36:16",
+   "sha256": "e0821933adf765972b272ca5a30ebe75fa47a0f6f9e199a9a7b4dc8a4a4b6f2e"
+  },
+  "StandaloneWindows64\\shaders_assets_crowdcomputeshader.bundle": {
+   "size": 6268,
+   "mtime": "2026-11-05 22:35:42",
+   "sha256": "af71fe5bef1f59448dc7e5d7ff26194e2422b32d2cc87ac0262c49a28cc2e8ed"
+  },
+  "StandaloneWindows64\\shaders_assets_crowdpeopledirectinstanced.bundle": {
+   "size": 101497,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "2aa0e2539af63819f9abc12b86e3b6036557f6fa984e4fbed597c9adeda590dc"
+  },
+  "StandaloneWindows64\\shaders_assets_crowdpeopleindirectinstanced.bundle": {
+   "size": 85215,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "e63318ada090d0f41c1c86c3b7495f7b9326f6499e9ba4eb7b1700b1305b7938"
+  },
+  "StandaloneWindows64\\shaders_assets_crowdseatsdirectinstanced.bundle": {
+   "size": 156672,
+   "mtime": "2026-11-17 19:48:35",
+   "sha256": "aef545da6cd47a6ae45cbcb66bd5b0ca7d74b32a85a458eebd89574391e8c672"
+  },
+  "StandaloneWindows64\\shaders_assets_crowdseatsindirectinstanced.bundle": {
+   "size": 128915,
+   "mtime": "2026-11-17 19:48:29",
+   "sha256": "1e54c8be645c9c9363731305ae142e1af3647a5f3926fd787ec41b0b9ec64643"
+  },
+  "StandaloneWindows64\\shaders_assets_dbufferclear.bundle": {
+   "size": 17293,
+   "mtime": "2026-11-05 22:35:39",
+   "sha256": "ae76d282f2596cd14871dd9a68fe7e52dd75c5929e61173de80ca08ca20f24c9"
+  },
+  "StandaloneWindows64\\shaders_assets_debugreplacement.bundle": {
+   "size": 18594,
+   "mtime": "2026-11-05 22:36:09",
+   "sha256": "732fa527a4e0343f2af57579a75dea8de1a600c48186ed84daa1802aa6c6e5e3"
+  },
+  "StandaloneWindows64\\shaders_assets_decal.bundle": {
+   "size": 27471,
+   "mtime": "2026-11-05 22:11:19",
+   "sha256": "74cadfecc9819f074c210392fcc64498f5d7ace8bdf223281f1748249e94583f"
+  },
+  "StandaloneWindows64\\shaders_assets_detailedgrass.bundle": {
+   "size": 28067,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "a1c0fb857cfe580e428c755e4080e32bf38274b074d5e7781494910fc3e1e970"
+  },
+  "StandaloneWindows64\\shaders_assets_edgeadaptivespatialupsampling.bundle": {
+   "size": 19772,
+   "mtime": "2026-11-05 22:11:19",
+   "sha256": "77db0b2d140206f669f86e5e352d35a1b015530b794566fe68ba63c86dff5581"
+  },
+  "StandaloneWindows64\\shaders_assets_ethnicitynormalsblend.bundle": {
+   "size": 17796,
+   "mtime": "2026-11-05 22:35:18",
+   "sha256": "6090c7c9af2d5df829d6d46828a1d2949c07fa37f5e2c675f45cf1c5375a6130"
+  },
+  "StandaloneWindows64\\shaders_assets_fallbackerror.bundle": {
+   "size": 18040,
+   "mtime": "2026-11-05 22:36:07",
+   "sha256": "ee77f299619fc78bbf7bc2554d2dc8fedc583dc87e34b5108b3810fa0d35410f"
+  },
+  "StandaloneWindows64\\shaders_assets_fallbackloading.bundle": {
+   "size": 17939,
+   "mtime": "2026-11-05 22:11:19",
+   "sha256": "08123c4b61467b21eb282a0ceb457d5b435706e62812bd5ad7661f20c4f58b25"
+  },
+  "StandaloneWindows64\\shaders_assets_fallbackshader.bundle": {
+   "size": 17039,
+   "mtime": "2026-11-05 22:11:19",
+   "sha256": "9c0725a08397d5152075e53daa991268065d678ba6eb8d901f02ff140d6d17ea"
+  },
+  "StandaloneWindows64\\shaders_assets_finalpost.bundle": {
+   "size": 25285,
+   "mtime": "2026-11-05 22:11:19",
+   "sha256": "df4c45d3d47a38b2e70ecf1d3d2f562ae3ebac794f746aba1deb8fc032464bc9"
+  },
+  "StandaloneWindows64\\shaders_assets_fmuber.bundle": {
+   "size": 5561634,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "b82f81be532b2745d45928ef0a47fae8232c3b25566641b0af966bc70d589ab0"
+  },
+  "StandaloneWindows64\\shaders_assets_fmunlit.bundle": {
+   "size": 18460,
+   "mtime": "2026-11-17 19:48:41",
+   "sha256": "948a05df60a5c33866499f79a6ec7992b0085c7e506f015c3332234740a5a17b"
+  },
+  "StandaloneWindows64\\shaders_assets_fm_environment_blendableskybox.bundle": {
+   "size": 22832385,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "1a65ab4f353a2149199a1454a939f04b21a1c5d86c37ae97652734d17594be3c"
+  },
+  "StandaloneWindows64\\shaders_assets_gammatolinear.bundle": {
+   "size": 18466,
+   "mtime": "2026-11-05 22:35:11",
+   "sha256": "89172bffb7843aabf022c75d236b7fe4f8cda768c17580a5812f5b45e8c88f50"
+  },
+  "StandaloneWindows64\\shaders_assets_gaussiandepthoffield.bundle": {
+   "size": 19802,
+   "mtime": "2026-11-05 22:36:10",
+   "sha256": "17aa0bb486cc6f270ab62d8d213e6e3f7017a83200827e2b3ec8f4c981b17d1c"
+  },
+  "StandaloneWindows64\\shaders_assets_goaltransparent.bundle": {
+   "size": 381599,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "3844f4c32d3ad282da3bea1f861105e414678a4f5214b3158fe2923e8c409197"
+  },
+  "StandaloneWindows64\\shaders_assets_graphmobile.bundle": {
+   "size": 18578,
+   "mtime": "2026-11-05 22:36:09",
+   "sha256": "fcb2a31ae223f329c4ee7133835e20f6b84a5ed016313f4f0269b8d744124539"
+  },
+  "StandaloneWindows64\\shaders_assets_graphstandard.bundle": {
+   "size": 18584,
+   "mtime": "2026-11-05 22:35:48",
+   "sha256": "a54635e763439f61ec92ecd0708bf722ee72047fa77b558a32eca344c59a4994"
+  },
+  "StandaloneWindows64\\shaders_assets_hair.bundle": {
+   "size": 1244963,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "f3e757346e508681c322b5a478bb231e847f657f20b75e8f131dcf5d4364ce7f"
+  },
+  "StandaloneWindows64\\shaders_assets_hdrdebugview.bundle": {
+   "size": 20978,
+   "mtime": "2026-11-05 22:35:48",
+   "sha256": "60eefa08ba05f05dd857893a42f0460e3dafa552e0324ec5fcbcafb8a93950fa"
+  },
+  "StandaloneWindows64\\shaders_assets_lutbuilderhdr.bundle": {
+   "size": 21503,
+   "mtime": "2026-11-05 22:36:13",
+   "sha256": "3d54fde9cc896e30c3bab9fb7c2e924112073f0f9a1282ed2fa26149f64cfc99"
+  },
+  "StandaloneWindows64\\shaders_assets_lutbuilderldr.bundle": {
+   "size": 19388,
+   "mtime": "2026-11-05 22:35:45",
+   "sha256": "bdf43716969bfaa2137f5a881df20ce13c70eb9f7a939e9b84be6c5233f2b7f6"
+  },
+  "StandaloneWindows64\\shaders_assets_materials_decal.bundle": {
+   "size": 2871,
+   "mtime": "2026-11-05 22:36:09",
+   "sha256": "640a91fbdf50a9722e838f17a09252260f8895334f9968b0e180970df944af19"
+  },
+  "StandaloneWindows64\\shaders_assets_paniniprojection.bundle": {
+   "size": 17692,
+   "mtime": "2026-11-05 22:35:20",
+   "sha256": "d3b3fe32c5a9d797fd682aaca5af320de861295f7b110da8f4820e1ec047c854"
+  },
+  "StandaloneWindows64\\shaders_assets_particlesunlit.bundle": {
+   "size": 23388,
+   "mtime": "2026-11-05 22:36:17",
+   "sha256": "ee3e523b521b422a86a5985377544d8737f93682b25307dd2c1d8f153de8de8c"
+  },
+  "StandaloneWindows64\\shaders_assets_particlesunlit1.bundle": {
+   "size": 3150,
+   "mtime": "2026-11-05 22:36:09",
+   "sha256": "afe02a9faf9c55ed51e8e4befdd8c29e30c66031f0424812a228148ecf3ad6e4"
+  },
+  "StandaloneWindows64\\shaders_assets_pitchedgegrunge_01.bundle": {
+   "size": 18646,
+   "mtime": "2026-11-05 22:11:35",
+   "sha256": "9b7b06ceb746b2323fc7b71ab51e7a04a141671e6b88d022a82ebe1a680368eb"
+  },
+  "StandaloneWindows64\\shaders_assets_sampling.bundle": {
+   "size": 17341,
+   "mtime": "2026-11-05 22:11:35",
+   "sha256": "1c2c55d6dc429576a262dc5677bd38f03ff8100f1f429ec6242694f302967d5b"
+  },
+  "StandaloneWindows64\\shaders_assets_scaledown.bundle": {
+   "size": 3976,
+   "mtime": "2026-11-05 22:36:13",
+   "sha256": "a4083e99c72fbb8488b676415c7d4b52a97174266218717eaa44bc51cc023dac"
+  },
+  "StandaloneWindows64\\shaders_assets_scalingsetup.bundle": {
+   "size": 19182,
+   "mtime": "2026-11-05 22:36:01",
+   "sha256": "2a8ac836e637bcd6b6a1866105945e249d28ff464a9fd8a45c36912c335133f4"
+  },
+  "StandaloneWindows64\\shaders_assets_sdr_blendedpitchshader.bundle": {
+   "size": 1472195,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "018eeab0251e49ddc8e7eb82c32d1fa58ad4ed44e3018e097364622670ad6795"
+  },
+  "StandaloneWindows64\\shaders_assets_shadergraph-fallbackerror.bundle": {
+   "size": 17084,
+   "mtime": "2026-11-05 22:36:17",
+   "sha256": "eab829b26d0bd9fbb2ac82cdeae2d2ca466b1c0e47719949891ef4d46638ff20"
+  },
+  "StandaloneWindows64\\shaders_assets_shadermanagerdata.bundle": {
+   "size": 1417,
+   "mtime": "2026-11-05 22:35:54",
+   "sha256": "a5e71dc54559230db30b953ccf8cc1913f100a05dfdd76e85955a8c738c21c5d"
+  },
+  "StandaloneWindows64\\shaders_assets_simpleparticle.bundle": {
+   "size": 44182,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "ec7899469d34963415c56c37a68ba34aaa53f62b0e6fbde8a8d7804a35e998e2"
+  },
+  "StandaloneWindows64\\shaders_assets_skinpss.bundle": {
+   "size": 667655,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "618d902b15d8c1b0fa0a4dab36795033f7753c6f465b3e9b1434cd248721242d"
+  },
+  "StandaloneWindows64\\shaders_assets_stopnan.bundle": {
+   "size": 17299,
+   "mtime": "2026-11-05 22:35:54",
+   "sha256": "20f70025c51738acd1e0e5766b2a5d99a471324e214fbbd5006af42c14fc469f"
+  },
+  "StandaloneWindows64\\shaders_assets_subpixelmorphologicalantialiasing.bundle": {
+   "size": 21934,
+   "mtime": "2026-11-05 22:35:48",
+   "sha256": "775fea4b007eedd7aaa5d5f6fee9df36709c1d36395ce62dfadaa97e62eee046"
+  },
+  "StandaloneWindows64\\shaders_assets_surferflag.bundle": {
+   "size": 445665,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "6a6ca26fedb20b13e86b94d2043e90247bd6e6ca738373e237e3dad20481c109"
+  },
+  "StandaloneWindows64\\shaders_assets_temporalaa.bundle": {
+   "size": 21713,
+   "mtime": "2026-11-05 22:35:11",
+   "sha256": "b78a2255e98f7314fcdba4a05f5e8ccf85390786f68c5a9f5f31fa885d8acf40"
+  },
+  "StandaloneWindows64\\shaders_assets_thermalchartcomputeshader.bundle": {
+   "size": 3742,
+   "mtime": "2026-11-05 22:36:09",
+   "sha256": "47f4407718cf1f3f69b0358d5db16bebd570723ebd1e7c8b67ac3ca29ef34890"
+  },
+  "StandaloneWindows64\\shaders_assets_uberpost.bundle": {
+   "size": 25555,
+   "mtime": "2026-11-05 22:36:17",
+   "sha256": "0190e8a233e0f24368ee61232e64a54699d9a3d442a251df493adc963885634a"
+  },
+  "StandaloneWindows64\\shaders_assets_urpbasicskybox.bundle": {
+   "size": 17636,
+   "mtime": "2026-11-05 22:35:48",
+   "sha256": "5792adf1c80830396854bf9cb68c393202c1a5b71b708c3885422449387dfc0c"
+  },
+  "StandaloneWindows64\\shaders_assets_urplitmat.bundle": {
+   "size": 20052,
+   "mtime": "2026-11-05 22:35:54",
+   "sha256": "b39c9ac2d8a350e5ce836bc6a3a475d6f045b3b01265370ce546486690731ad9"
+  },
+  "StandaloneWindows64\\shaders_assets_vistaplanes.bundle": {
+   "size": 29455,
+   "mtime": "2026-11-05 22:36:17",
+   "sha256": "d018b265784f79e9b6327b4dca2a59c78b0dbc54572430b6faaa329f6d4bc9d7"
+  },
+  "StandaloneWindows64\\shortcutdata_assets_all.bundle": {
+   "size": 14993,
+   "mtime": "2026-11-10 18:24:17",
+   "sha256": "40d1c65abd22e9a72d16eb9ddc15bedfd8175a9224d0b98de98263d98fd97f9b"
+  },
+  "StandaloneWindows64\\sibindable_assets_all.bundle": {
+   "size": 2422,
+   "mtime": "2026-11-05 22:35:20",
+   "sha256": "1380bcfb972fcac63c79dd477d3b58aa93b2eb5a149deca2065a17e46ab69fa7"
+  },
+  "StandaloneWindows64\\stadiumbuilder_assets_all.bundle": {
+   "size": 13231,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "fe08a64c2301e74b6d0eac54bb09cc84d67178265ac6222d228073dc5bc5e17d"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_empty-large.bundle": {
+   "size": 5515994,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "7e14bc916eb4e80a5d7565b9ab617949f50a261b8fc05ae79f13ce7834bd30d9"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_empty-medium.bundle": {
+   "size": 14925037,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "892cd53fa653df93e0b3a81d2ee62a9b4d65adf42d9fd67a1aa2f7075779611d"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_empty-small.bundle": {
+   "size": 69896,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "339b68997c811a4820716a681c8f2070126fdcef6f823e4b056a4ce7b21e9178"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_renovations-large.bundle": {
+   "size": 1238269,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "0ea8f32e8696597361d8066cdbd32a928e4e81fc03edbd7dfe46572015e8bfeb"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_renovations-medium.bundle": {
+   "size": 630813,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a93760879cc50cff50a25b6665e754d977b02fd47f05344916ccb2a83d3c3a74"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_renovations-small.bundle": {
+   "size": 702839,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "57ce10d46536b22d296bc941e7c16850c9255f8038c990b6e09890f1f5692b0a"
+  },
+  "StandaloneWindows64\\stadiums-seats_assets_all.bundle": {
+   "size": 4038651,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "8836cd429aa5ecae7e9fbfe7e4d1e7a3a24d61ebe8718b8b9a5074bac1d3ab6b"
+  },
+  "StandaloneWindows64\\ui-backgrounds_assets_.bundle": {
+   "size": 34063148,
+   "mtime": "2026-11-16 13:25:11",
+   "sha256": "ffe5ebc6d0aaa2331320ab933ee83fe64b668f95f2ea0bd31094b3f3c4ab47bd"
+  },
+  "StandaloneWindows64\\ui-backgrounds_assets_1x.bundle": {
+   "size": 315615,
+   "mtime": "2026-11-10 22:18:03",
+   "sha256": "636ea2ad85fdf49383566a1ffba4a1f40bbf64e9718bb75be466901a66ebb5a0"
+  },
+  "StandaloneWindows64\\ui-backgrounds_assets_2x.bundle": {
+   "size": 499870,
+   "mtime": "2026-11-10 22:18:03",
+   "sha256": "ba43c4862d5125d441720370021c81ee0d345f80579e9b64a1c35376faf50ba1"
+  },
+  "StandaloneWindows64\\ui-backgrounds_assets_3x.bundle": {
+   "size": 921959,
+   "mtime": "2026-11-10 22:18:03",
+   "sha256": "e374045f928270856258eae81680ea5a5a71aad303d9294aad2b56783ad65d1f"
+  },
+  "StandaloneWindows64\\ui-backgrounds_assets_4x.bundle": {
+   "size": 1348264,
+   "mtime": "2026-11-10 22:18:03",
+   "sha256": "20c5d91c7b49c2ae8b2deea0fc1b59345e640c51da8c97c72cb9f30bf8906713"
+  },
+  "StandaloneWindows64\\ui-backgrounds_assets_common.bundle": {
+   "size": 64725925,
+   "mtime": "2026-11-16 13:25:11",
+   "sha256": "6d116e98c667cc9f992c69a06ac8a0531eddef566628e92710542929b08df28d"
+  },
+  "StandaloneWindows64\\ui-bounds_assets_all.bundle": {
+   "size": 1469,
+   "mtime": "2026-11-05 22:35:31",
+   "sha256": "dc4625dc8edb1bffa562ae8bc1f4e1104f1cbd351254dcdf3de376fdb45dd612"
+  },
+  "StandaloneWindows64\\ui-calendar_assets_all.bundle": {
+   "size": 13854,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "566424ec94cc1d88c05840ab8c79dbcfcac6b623aff43df1df689b5a7607caae"
+  },
+  "StandaloneWindows64\\ui-credits_assets_all.bundle": {
+   "size": 129739,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "6123a7cdf32baf40cc50c89db53478aaf1518a311dde0b81a857f50396bcd5dc"
+  },
+  "StandaloneWindows64\\ui-datacollections_assets_all.bundle": {
+   "size": 145994,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "8aa059224502d02f729dda92e8afebdc53ae78613577898a89d16cd0f6dd91cf"
+  },
+  "StandaloneWindows64\\ui-dynamiccardcollections_assets_all.bundle": {
+   "size": 67637,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "4d41e7cb2528b58d0fd431280de837e43f44108a55017e3605cc9e41a229221f"
+  },
+  "StandaloneWindows64\\ui-factoryxml_assets_all.bundle": {
+   "size": 2476,
+   "mtime": "2026-11-05 22:35:53",
+   "sha256": "9ebbc43aef42159b107f5501bd42d283d40c65f9697182247fa89410c18b93fa"
+  },
+  "StandaloneWindows64\\ui-fonts_assets_assets_uiassets_fonts_licenced_fifa_worldcup.bundle": {
+   "size": 5760019,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "197f605bfcf068f1e3cdba2e4b32ed4a38efb4d762ac1804f2d494827ddd77fd"
+  },
+  "StandaloneWindows64\\ui-fonts_assets_bundesliga.bundle": {
+   "size": 135112,
+   "mtime": "2026-11-05 22:12:36",
+   "sha256": "0596a00e01c1298093987e6a1f605aab8e7ddb50220237dd57b1e6836e66c816"
+  },
+  "StandaloneWindows64\\ui-fonts_assets_efl.bundle": {
+   "size": 729644,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "dbd2cc136cc7fdeb78789e141765f4074ba06d972bb15aacd03fe39c66ad0acf"
+  },
+  "StandaloneWindows64\\ui-fonts_assets_fmuniverse.bundle": {
+   "size": 301413,
+   "mtime": "2026-11-06 14:00:31",
+   "sha256": "dfb129056c40446bdefc78dce474c81571eab5027602cfc6b497573db05fe6b9"
+  },
+  "StandaloneWindows64\\ui-fonts_assets_premierleague.bundle": {
+   "size": 419317,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "8d41161094dcf4aea2af5d4c2590be7f4ed0df8d8d2f32543337173b9f809a3b"
+  },
+  "StandaloneWindows64\\ui-fonts_assets_production.bundle": {
+   "size": 17533003,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "d79466d88b4b11fe6f012aaf1a97e5f5677c9e95aa96f46ef0937c810f2aacef"
+  },
+  "StandaloneWindows64\\ui-fonts_assets_uefa_championsleague.bundle": {
+   "size": 214717,
+   "mtime": "2026-11-05 22:35:35",
+   "sha256": "ce85ac120a10a9305b87e6cf00f377b1b95d76034e48718412653c9d32a4b5bd"
+  },
+  "StandaloneWindows64\\ui-fonts_assets_uefa_europa.bundle": {
+   "size": 201957,
+   "mtime": "2026-11-05 22:12:37",
+   "sha256": "bf564f3778344c018a7cc880a38eba7d6f42535d0368e5aaa62cc4d407fb8b34"
+  },
+  "StandaloneWindows64\\ui-fonts_assets_uefa_supercup.bundle": {
+   "size": 102003,
+   "mtime": "2026-11-05 22:36:44",
+   "sha256": "2fb51926c5b667d14674b6052fbe30ce89ad9ecb24c27b18ce382d920d52b4de"
+  },
+  "StandaloneWindows64\\ui-fonts_assets_uefa_uwcl.bundle": {
+   "size": 134349,
+   "mtime": "2026-11-05 22:35:35",
+   "sha256": "83a03afe9c07d52f64a758e9afdf77b5310268e0f67c345114457c6fd2e31b17"
+  },
+  "StandaloneWindows64\\ui-globalnavigation_assets_all.bundle": {
+   "size": 23421,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "46a02128b767ddf7b02ab824ca56eba1b4380f129fab9827f25f2128a3ed629f"
+  },
+  "StandaloneWindows64\\ui-iconspriteatlases_assets_1x.bundle": {
+   "size": 2131478,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "5423b87c51c175838404e0e19f9cb3d152bf008eaf2c2e7c2f6e1c305566a8a9"
+  },
+  "StandaloneWindows64\\ui-iconspriteatlases_assets_2x.bundle": {
+   "size": 4742537,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "7f62813c3f09d7f6a2eb555451e008ab9e068f33b536eaffa0977241fedc0e5e"
+  },
+  "StandaloneWindows64\\ui-iconspriteatlases_assets_3x.bundle": {
+   "size": 6855782,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "c0535401134b0fc2c7219283deb3c28b3f8eb5d96eb855ef827cd1eb051115d7"
+  },
+  "StandaloneWindows64\\ui-iconspriteatlases_assets_4x.bundle": {
+   "size": 8820108,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "4495a63c7123e0691e02c7e30819f5c7305f3400eaf302aaddbb067562a16cfd"
+  },
+  "StandaloneWindows64\\ui-icons_assets_.bundle": {
+   "size": 12799,
+   "mtime": "2026-11-05 22:35:37",
+   "sha256": "b2bba9907ab77cc2512bbda405c6fa5b41e33729708fdab46d01b8bde6e6858e"
+  },
+  "StandaloneWindows64\\ui-icons_assets_1x.bundle": {
+   "size": 344327,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "ea9cd04739c620f7f6320d70e0c5b3184ebc0c1dc1e0f7ee428f215f3cddad91"
+  },
+  "StandaloneWindows64\\ui-icons_assets_2x.bundle": {
+   "size": 621807,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "a8ecfaba4ab900c6626cffc8621d847a9b2eec4c1b50a1a63ebbcefdcc851b6c"
+  },
+  "StandaloneWindows64\\ui-icons_assets_3x.bundle": {
+   "size": 753114,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "844d0d20da7d1dd6674ae70f31f051f69a5a559800fc22a5871a1c84000fbed8"
+  },
+  "StandaloneWindows64\\ui-icons_assets_4x.bundle": {
+   "size": 934450,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "372ad76a2fdee6809a5715399199733db4e153240bcce7de82294a4350444bd7"
+  },
+  "StandaloneWindows64\\ui-icons_assets_common.bundle": {
+   "size": 1234116,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "7e85fd786afdafe04145356f599f929cbcfb3876a643ccdf796973173ceabe14"
+  },
+  "StandaloneWindows64\\ui-mainmenu-assets_assets_all.bundle": {
+   "size": 3985998,
+   "mtime": "2026-11-06 14:00:31",
+   "sha256": "765628455b416d3af3b7572011381aa1d2bfefbc73cfae458138ac98b06adf86"
+  },
+  "StandaloneWindows64\\ui-managercreationimages_assets_all.bundle": {
+   "size": 15143480,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "be19e3f09e32907f2f56bbc53f040f76c0fc3c6a2605f7e188e43ed9494dae17"
+  },
+  "StandaloneWindows64\\ui-managercreation_assets_all.bundle": {
+   "size": 150733,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "cbdf593416b1fc2647152f3573e71e65eb845731134229369db745d34a308b7c"
+  },
+  "StandaloneWindows64\\ui-match_assets_all.bundle": {
+   "size": 10763,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "25cf70c557d2caf8257563420b6a8e45d0e033890fc9d479f7841cff2f6cdcab"
+  },
+  "StandaloneWindows64\\ui-panelids_assets_all.bundle": {
+   "size": 86637,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "c1ff659fa38327b8a5f96316abb68783eab785587ca8afb01e323439ccc9411c"
+  },
+  "StandaloneWindows64\\ui-prematch-backgrounds_assets_1x.bundle": {
+   "size": 3483,
+   "mtime": "2026-11-05 22:36:26",
+   "sha256": "6712a06cc7a57969a52348b396cfbc2f7422c8c850efecd3746f847279f39e93"
+  },
+  "StandaloneWindows64\\ui-prematch-backgrounds_assets_2x.bundle": {
+   "size": 4042,
+   "mtime": "2026-11-05 22:34:20",
+   "sha256": "05ebc6a05d0dcb15865479ca861212d5094b35fa86b763cef71475f7e5c9a315"
+  },
+  "StandaloneWindows64\\ui-prematch-backgrounds_assets_3x.bundle": {
+   "size": 4367,
+   "mtime": "2026-11-05 22:34:20",
+   "sha256": "abc0bd9cecadb73f30799f09c8be5ee52d05b6259d6e5e99806df76ceb820902"
+  },
+  "StandaloneWindows64\\ui-prematch-backgrounds_assets_4x.bundle": {
+   "size": 5174,
+   "mtime": "2026-11-05 22:36:32",
+   "sha256": "8588d3c519f54cadd8e477523e143701edccd15d79f3aa98b00164b1ed342010"
+  },
+  "StandaloneWindows64\\ui-prematch-backgrounds_assets_common.bundle": {
+   "size": 734436,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "9b4586d5e15309121257d10fc133cc12b4cfcdea395b27aa425c77938d7cbe2e"
+  },
+  "StandaloneWindows64\\ui-settings_assets_all.bundle": {
+   "size": 10833,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "4c7fac45f140700bb2a268b9f75117f2659019aba44c579dbbe2f0883448cb3f"
+  },
+  "StandaloneWindows64\\ui-staticdataentries_assets_all.bundle": {
+   "size": 38772,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "d36a897e5db683383ffde3f7f6faae3f90f393ad78e4f30e34a57a79d1b3b4c8"
+  },
+  "StandaloneWindows64\\ui-styles_assets_.bundle": {
+   "size": 1908,
+   "mtime": "2026-11-05 22:36:26",
+   "sha256": "1ca70c0d77d357b9b0f079f1ecf7ecc885123387517569df33b5146d22eea987"
+  },
+  "StandaloneWindows64\\ui-styles_assets_1x.bundle": {
+   "size": 141859,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "bc7f093ea2e49e43b9c3ee8c0ae669062e11a336dc2a311adc4f843014a38c4f"
+  },
+  "StandaloneWindows64\\ui-styles_assets_2x.bundle": {
+   "size": 179334,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "acfd796d88a0132d74611b85bc498c704dbe9ceaa386e168a14f11f369f8ccf5"
+  },
+  "StandaloneWindows64\\ui-styles_assets_3x.bundle": {
+   "size": 297448,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "728b158fb5242d62a8d6830ed300326b258f84eb07309f5437f0c9f3f4fbdd05"
+  },
+  "StandaloneWindows64\\ui-styles_assets_4x.bundle": {
+   "size": 446843,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "2fa3bc97b6fd4368af982d6a87e105cad3f244fb181c0b5a07c827b584eed6e6"
+  },
+  "StandaloneWindows64\\ui-styles_assets_common.bundle": {
+   "size": 336995,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "8a95687e800f996b0234d7c5a039da17e578f14834eeb97054aeaf138870baea"
+  },
+  "StandaloneWindows64\\ui-styles_assets_default.bundle": {
+   "size": 1142125,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "44f92ef5b5bc0537e3821cbf963aab2fa25563e1b9695895337d26cc0fc914a7"
+  },
+  "StandaloneWindows64\\ui-styles_assets_match.bundle": {
+   "size": 14023,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "309a1834c44b3a5658f9488758f6b4e071bde8b9ebb02dabdd2a01880b834108"
+  },
+  "StandaloneWindows64\\ui-tablefactories_assets_all.bundle": {
+   "size": 186035,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "0b4a3e6832df2a78d16ae0773e72038ff59b15590f967e2a2f4480d0b520fa73"
+  },
+  "StandaloneWindows64\\ui-tableviews_assets_all.bundle": {
+   "size": 359788,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "398948cb49cf887623eed03db760fc35cd3ef44185cee4258498c6167df88aff"
+  },
+  "StandaloneWindows64\\ui-tacticalanimations_assets_all.bundle": {
+   "size": 477467,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "b53396d2b1b374c7ea7aa6d54f3b2bc2dbd80d055a8562bfa015ae18ac0524fe"
+  },
+  "StandaloneWindows64\\ui-tactics_assets_all.bundle": {
+   "size": 41603,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "9ed9b111b1287f4ce05b3c22ebfc4bccd3df09f14893562c2ebb668edb3594f3"
+  },
+  "StandaloneWindows64\\ui-textures_assets_all.bundle": {
+   "size": 10844551,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "fc81e51a5a03ab3f6e736e1f71b3c03ebccc94afe5b54615a9048318def27c6e"
+  },
+  "StandaloneWindows64\\ui-tifo-icons-controller-keyboard_assets_all.bundle": {
+   "size": 2146,
+   "mtime": "2026-11-05 22:36:32",
+   "sha256": "d07dd835d41d32e40204301af2895c8868077af5a6954170a4d7eba413a90a4b"
+  },
+  "StandaloneWindows64\\ui-tileslayouts_assets_all.bundle": {
+   "size": 933527,
+   "mtime": "2026-11-18 10:01:35",
+   "sha256": "569666607b04449dd48c00390615b196c0218889c406a6cb0d46d5754d0792e6"
+  },
+  "StandaloneWindows64\\ui-visualfunctions_assets_all.bundle": {
+   "size": 688876,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "46e77b597b901cb099fcb231d0d21f24b9c563d31982514a99d858326830d2d6"
+  },
+  "StandaloneWindows64\\ui-visualtreeassets_assets_fantasydraftvisualtreeassetpreload.bundle": {
+   "size": 174562,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "10d30e6c23a856daa109d4ca29091e0594a9533f8e92e7e63901ae15b8df90e3"
+  },
+  "StandaloneWindows64\\ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle": {
+   "size": 9333802,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "1618945bc2fd70fa234d61ee35b4802012b56fdf3b2bbaca062bdaad732059d2"
+  },
+  "StandaloneWindows64\\ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle": {
+   "size": 3714885,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "9912a5b1b264112739dff1487414725dd5277ad87bab5526291ea751b2859559"
+  },
+  "StandaloneWindows64\\ui-visualtreeassets_assets_initvisualtreeassetpreload.bundle": {
+   "size": 19604,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "c38a51973f1e01f73c94b44ac3e487f2159fb426bbe48deaa0780420c201feab"
+  },
+  "StandaloneWindows64\\ui-visualtreeassets_assets_introvisualtreeassetpreload.bundle": {
+   "size": 147264,
+   "mtime": "2026-11-17 19:46:13",
+   "sha256": "43d2c751c7071565887f6b6d11432c004341e6d0f242168448bd02ed80c4d835"
+  },
+  "StandaloneWindows64\\ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle": {
+   "size": 539034,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "25fad901a77a442afb2c04a967cb0338590aa6a8ca37d90d0b3846fbb2a0667e"
+  },
+  "StandaloneWindows64\\vfx_assets_all.bundle": {
+   "size": 1827834,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "6cf1f5262069aeac5d371c6b94d0343330fcf34032a98f0d54bf80559ef64e35"
+  },
+  "StandaloneWindows64\\videos-pc_assets_all.bundle": {
+   "size": 49503039,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "c98fbe1b2926d21e1bbde8eec26749b19a18eab95abf148ee86f2a1a4dbb86c5"
+  },
+  "StandaloneWindows64\\videos-touch_assets_all.bundle": {
+   "size": 49432962,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "61e267f9603f37b6ff3ae4214c975f3144afc6d2e090bbaad2a25906eec8f42f"
+  },
+  "StandaloneWindows64\\videos_assets_all.bundle": {
+   "size": 659493,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "10c0400bd140f55b5cbb33145b331d1c19021edc8b7dd02fe48df001090dcfa6"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_0-5k\\1990-2010.bundle": {
+   "size": 4138395,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "ae61e76f8d6c2b99fa474b897df3e255c0f829fc55d548fa6c0fc397ad7ae25f"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_0-5k\\2010-present.bundle": {
+   "size": 4290547,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "665d3882fe240f79a39f5e2094301424f4d39cdff6bf8b17e430fea66faa230d"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_0-5k\\pre-1990.bundle": {
+   "size": 5898547,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "10abc09290c9ae6c741facff6cff5ca7320421e4c917f2a767f193ab3b15d46f"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_10-20k\\1990-2010.bundle": {
+   "size": 4945992,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "8aca12ee56fba4490169910e2fafa2bb604537f9063bf9bba85f8b5d65fa8112"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_10-20k\\2010-present.bundle": {
+   "size": 4651351,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "407abff20ace2e515fee9f48c9e45da630a497b08c8c6abb26d65e3f5c2be410"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_10-20k\\pre-1990.bundle": {
+   "size": 4783729,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "60bbc124daf62a61454c29ab97272faca4b728032e2c25581a4da2d4c8c3ceee"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_20-30k\\1990-2010.bundle": {
+   "size": 5749177,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "b5e00748488701e13e1bc888deec553528e5eb7c65f471dcf3f455e013cc956c"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_20-30k\\2010-present.bundle": {
+   "size": 4863666,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "68f49556a07d8938b67c6fbc28bc032d319362e3ac49438494f4ca88f3842bf8"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_20-30k\\pre-1990.bundle": {
+   "size": 5342213,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "c2c29590499186e4baa6ad186e643016c47c75d00990536f4b6198899c57a876"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_30-40k\\1990-2010.bundle": {
+   "size": 4139775,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "e6a2509a10712a4c16b5bf16cd15c84a2613da1f14ac4f920b093808862e2be8"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_30-40k\\2010-present.bundle": {
+   "size": 5527830,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "c6070382fa053411450af798d06cf815682b7544e7cbf01d4dd6a37e1fd9cf7d"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_30-40k\\pre-1990.bundle": {
+   "size": 4688941,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "408714783225463deee8fbf5381010be784e096ab383f1b7dc115bb763504601"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_40-50k\\1990-2010.bundle": {
+   "size": 5855553,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "b6439b410e83cc9b098513415573877c3e10788580daa134a5e4c6c708580b03"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_40-50k\\2010-present.bundle": {
+   "size": 6320468,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "e9dee9a37023a53333e811f893b0fcc6cf6decde5bc9080bb04aeda79176ee46"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_40-50k\\pre-1990.bundle": {
+   "size": 6678152,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "5c9e8f4973ae446f35add6848c43d5d58b5af15b747d7ccde9876820ebd62e60"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_5-10k\\1990-2010.bundle": {
+   "size": 3866614,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "bcc6f680510404cc8755733ad516c792ed2e16901fb19c62b063e780b01f291e"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_5-10k\\2010-present.bundle": {
+   "size": 3753932,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "a836bce331b782f975534ac2f13d9855fe24556c543280570c998156f0bfd997"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_5-10k\\pre-1990.bundle": {
+   "size": 5711075,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "8846839c18110e287b800fab3d7ff787198a14b041198e61e23e4ec7d13449e4"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_50-75k\\1990-2010.bundle": {
+   "size": 5791567,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "9f10970667adfdeb33f6be8ffeed8e3c2d2e337d475de686a6c49770d19d403c"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_50-75k\\2010-present.bundle": {
+   "size": 5258456,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "9d82664ac30f170572f432eb9e8f5dfa7a38b123e40bb95fb2372b013bc7e13e"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_50-75k\\pre-1990.bundle": {
+   "size": 6486172,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "0e89f895638b07779992f863cc069a21cae2780ae6cce33c05a518e2309dddbe"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_75k\\1990-2010.bundle": {
+   "size": 6065660,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "a348c037f2461f1a68e6dbc183d558b7cd46bc87ecce70abf96c62871867514f"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_75k\\2010-present.bundle": {
+   "size": 4517687,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "29dfe5a5875dc99be802935547e7cfea5a3a02cb295734349967b3e73eb2e3b7"
+  },
+  "StandaloneWindows64\\art-environments-ambientocclusionmaps_assets_75k\\pre-1990.bundle": {
+   "size": 6087151,
+   "mtime": "2026-11-05 21:50:57",
+   "sha256": "be24576feb642af299845759ab3a6df025723a8da41a12c9bef17c58651f9360"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_0-5k\\1990-2010.bundle": {
+   "size": 805967,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "16df4094db9c3e915e5684b92409e93d384bb4addbeb6f8d0b55ce36ad879f02"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_0-5k\\2010-present.bundle": {
+   "size": 848228,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "4958e2ac383570996dfc5bf088d8881cc0587a1890ed3094fed2c187ec281925"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_0-5k\\pre-1990.bundle": {
+   "size": 5093346,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "869cc92755748f558ea526e0174257de901feb2b6652364a99d94b6bb4fde8cf"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_10-20k\\1990-2010.bundle": {
+   "size": 2039568,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "26b755dd28247062a69de1ca0cd51078dc4187a9eba6a6ff916cb75265f558c0"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_10-20k\\2010-present.bundle": {
+   "size": 1865460,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "9b96ea8fd3f224977248bf1d3bc52e0cc5c9d9f56990e863cec277b446ad5bc6"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_10-20k\\pre-1990.bundle": {
+   "size": 3431248,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "add85e9609f5c275d981b025f0dff22b428da80a17a417ac337f68f736cc419f"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_20-30k\\1990-2010.bundle": {
+   "size": 2590209,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "0e0a2af59200558b1071956981af3357977552a6ba642bcf1496b992624b5f51"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_20-30k\\2010-present.bundle": {
+   "size": 2620059,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "01dbb8d6fb324fe9abc9f2da382f2223b9117cbccdb159ff323867542496b9ba"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_20-30k\\pre-1990.bundle": {
+   "size": 3267933,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "dc51d9e86c35e570b034927aeb7418b4d068bf67a5efffe2c353e488391beb4d"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_30-40k\\1990-2010.bundle": {
+   "size": 3575814,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "fd691523389ab5c161616e17a0c9cc6e8f1f175bb84a5ad1b6abfd22e1086761"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_30-40k\\2010-present.bundle": {
+   "size": 9850121,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "4ed56a5652d027953b84d8c91d39b7c424a538935af232be457352789e8928a7"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_30-40k\\pre-1990.bundle": {
+   "size": 3397153,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "ed0ad958b563247c41902b215070c7023ceab83e5b7933d511ec0536e669afe6"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_40-50k\\1990-2010.bundle": {
+   "size": 3005924,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "aa5977f914d4c8825ed28c25557551b22896b4f48a4b06e948f522257601b47f"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_40-50k\\2010-present.bundle": {
+   "size": 5613863,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "946a0e9065992bc9cdafc72027de26bfc131fba1bfbc60b4a79e9cb45a6bdc54"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_40-50k\\pre-1990.bundle": {
+   "size": 6657289,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "f5e711275569cb51d1c174de62bd60171b9e8809b3a7a73da125c23fcc263eb4"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_5-10k\\1990-2010.bundle": {
+   "size": 859212,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "524aacf36e0cc10cb2a61bc6ae7870315c71d6a95bb387b4266c5e3fc936ab8c"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_5-10k\\2010-present.bundle": {
+   "size": 1136610,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "affe5649cfb6c9a67be19b41e195af4978c343e975311e47687663306d7e19ff"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_5-10k\\pre-1990.bundle": {
+   "size": 592960,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "566f59cca3bc154e437d2033b680fb7036afc1764b5adeaa48f59cbdbb472ae8"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_50-75k\\1990-2010.bundle": {
+   "size": 3667614,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "26b1e92dd92d44c918f0f5c166e2ecc88c1b818002c9c431bf68a5ebc26816d8"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_50-75k\\2010-present.bundle": {
+   "size": 3863433,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "bf2c1b7dec06734189585bb6d1cb1ff37f6bdf11b8da9adadbc4a011cb2d484d"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_50-75k\\pre-1990.bundle": {
+   "size": 6834452,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "a04030214b417afc636f16f3cf89a50af9cda9525a46533416092184a7c39ca4"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_75k\\1990-2010.bundle": {
+   "size": 5408482,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "8fa4f5434c3e6de800041a90984c8cd2b88790a0af5cf2c31b7410549c7bf72f"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_75k\\2010-present.bundle": {
+   "size": 5012244,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "5411617e12127757e57296f328909d1041e37e25cab9ee1dc80117f37e94684b"
+  },
+  "StandaloneWindows64\\stadiums-models_assets_75k\\pre-1990.bundle": {
+   "size": 6354729,
+   "mtime": "2026-11-17 19:46:09",
+   "sha256": "755171600e716526759cdd6f57d27557ba63ab0082ca77a660a427fbbd22a048"
+  }
+ }
+}
