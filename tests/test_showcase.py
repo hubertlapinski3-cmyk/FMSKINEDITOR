@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+HAS_FIXTURES = any((ROOT / "tests" / "fixtures" / "render").rglob("fixture.json"))
 
 
 def showcase_names():
@@ -22,6 +23,7 @@ def calibrated_layout_names():
 
 
 class Showcase(unittest.TestCase):
+    @unittest.skipUnless(HAS_FIXTURES, "render fixtures are not part of the public tree")
     def test_every_showcase_layout_is_a_layout_the_calibration_measured(self):
         names, measured = showcase_names(), calibrated_layout_names()
         self.assertGreaterEqual(len(names), 5)

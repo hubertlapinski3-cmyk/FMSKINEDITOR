@@ -10,6 +10,7 @@ from skin_editor.render import delivered, fixtures
 from skin_editor.render.measure import edge_path
 
 AA = gamebuild.aa()                                         # the configured game folder (tests/gamebuild.py), not a typed path
+HAS_FIXTURES = any(fixtures.FIXTURES.rglob("fixture.json"))
 BASELINE = fixtures.FIXTURES / "baseline-failures.json"
 
 
@@ -26,6 +27,7 @@ class Framework(unittest.TestCase):
         self.assertFalse(fixtures.same("font-size", 14, "14.5px"))
         self.assertTrue(fixtures.same("flex-direction", "Column", "column"))
 
+    @unittest.skipUnless(HAS_FIXTURES, "render fixtures are not part of the public tree")
     def test_every_discovered_folder_is_a_complete_fixture(self):
         found = fixtures.discover()
         self.assertGreaterEqual(len(found), 17)
@@ -66,6 +68,7 @@ class Framework(unittest.TestCase):
         self.assertEqual(delivered.key_of(["a", g + "|" + g, "t:SIText"], 2), ("t:TemplateContainer", "t:SIText"))
 
 
+@unittest.skipUnless(HAS_FIXTURES, "render fixtures are not part of the public tree")
 @gamebuild.requires_build
 @unittest.skipUnless(AA.is_dir() and edge_path(), "needs the game install and Microsoft Edge")
 class Calibration(unittest.TestCase):

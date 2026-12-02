@@ -2,16 +2,17 @@
 import copy
 import glob
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
 
 from skin_editor import custom_layouts as cl
 
-COPIES = Path(r"%USERPROFILE%\Documents\FMSKINSTUDIO\rea-game-derived\custom-layouts\2026-11-21")
+COPIES = Path(os.path.expandvars(r"%USERPROFILE%\Documents\FMSKINSTUDIO\rea-game-derived\custom-layouts\2026-11-21"))
 PROFILE = "PlayerReportOverviewComposition-Large"
 STAGES = "CompetitionStagesBottomTileComposition"
-SETC = next(iter(sorted(glob.glob(r"%USERPROFILE%\Documents\FMSKINSTUDIO\bundle-sets-20261117\set-C-*\StandaloneWindows64"))), None)
+SETC = next(iter(sorted(glob.glob(os.path.expandvars(r"%USERPROFILE%\Documents\FMSKINSTUDIO\bundle-sets-20261117\set-C-*\StandaloneWindows64")))), None)
 TILES = "ui-tileslayouts_assets_all.bundle"
 
 
@@ -243,8 +244,8 @@ class PreWriteChecks(unittest.TestCase):
         with self.assertRaises(ValueError):
             cl.write(Path(tempfile.mkdtemp()) / PROFILE, obj)
 
-SQUAD_RESAVE = next(iter(sorted(glob.glob(
-    r"%USERPROFILE%\Documents\FMSKINSTUDIO\rea-game-derived\custom-layouts\backup-20261121T220136\extra-after-run\SquadComposition-Large"))), None)
+SQUAD_RESAVE = next(iter(sorted(glob.glob(os.path.expandvars(
+    r"%USERPROFILE%\Documents\FMSKINSTUDIO\rea-game-derived\custom-layouts\backup-20261121T220136\extra-after-run\SquadComposition-Large")))), None)
 
 
 class Ui3(unittest.TestCase):

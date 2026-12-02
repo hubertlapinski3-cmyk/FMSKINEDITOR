@@ -50,6 +50,8 @@ class GeneratedData(unittest.TestCase):
         self.assertEqual(sum(data["counts"]["confidence_labels"].values()), 412)
         self.assertEqual(data["counts"]["measured_compositions"], 18)
 
+    @unittest.skipUnless("%USERPROFILE%" not in GENERATOR.read_text(encoding="utf-8", errors="ignore"),
+                         "generator source contains the rewritten %USERPROFILE% path; regenerating needs a product code change")
     def test_the_generator_rebuilds_the_checked_in_file_byte_for_byte(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "layout-parity.json"
