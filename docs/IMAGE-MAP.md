@@ -1,7 +1,7 @@
 # FM27 image map (2D images in the UI bundles)
 
 Read-only survey of the Windows install (`fm_Data\StreamingAssets\aa\StandaloneWindows64`, build 27.0.1.2503222), 2026-11-13.
-Full list: `docs/image-map.json` (every image: bundle, name, size, format, path id). Regenerate with `python tools/map_images.py` (3 s).
+Regenerate the full list locally with `python tools/map_images.py` (3 s); it is not committed.
 Thumbnails of every full-screen image: `%LOCALAPPDATA%\FM27SkinEditor\image-map\index.html` (open in a browser).
 
 ## Where the images are

@@ -47,7 +47,7 @@ Read the notice at the top and the "What this render does not know" list under t
 
 ## How far to trust it
 
-The published report (for this version `docs/evidence/phase9-v110-calibration-20261114/`; the 1.0.0 reports are frozen history: the revised one the 1.0.0 release assets carry in `docs/evidence/phase9-m7-calibration-revised-20261114/`, and the first one, as published at release, in `docs/evidence/phase9-m7-calibration-20261114/`) compares the render with measurements taken inside the game. Boxes pass within 8 px or 5 percent of the measured size, colours and font sizes exactly. There is no single pass rate to quote: the pass count is made of different kinds of rows, and this is the coverage block, generated from the same rows as the report:
+The calibration compares the render with measurements taken inside the game. Boxes pass within 8 px or 5 percent of the measured size, colours and font sizes exactly. There is no single pass rate to quote: the pass count is made of different kinds of rows, and this is the coverage block:
 
 <!-- coverage:start -->
 **Coverage: what the pass count is made of.** Of 1128 slots, 718 were compared (pass or fail) and 410 were not (N/A), reasons below. There is no single headline rate: read the classes.

@@ -32,6 +32,9 @@ jobs:
           Select-String -Path unittest.log -Pattern '^(FAIL|ERROR): ' | ForEach-Object { Write-Host "::error title=failing test::$($_.Line)" }
           Select-String -Path unittest.log -Pattern '^(AssertionError|[A-Za-z]*Error)' | Select-Object -First 5 | ForEach-Object { Write-Host "::error title=reason::$($_.Line)" }
           if ($code -ne 0) { exit 1 }
+      - name: Public tree guard (no internal notes, game-derived captures or personal paths)
+        shell: pwsh
+        run: python tools/check_public_tree.py
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0 (pinned from the action's published release tag; was @v4)
         with:
           node-version: 24

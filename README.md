@@ -4,8 +4,6 @@ A skin maker for Football Manager 27, for Windows. It reads the game's own style
 
 **New here? Read [`docs/FIRST-SKIN.md`](docs/FIRST-SKIN.md):** one page from installing to seeing your skin in the game.
 
-**Continuing the work? Read [`docs/HANDOFF-SIMPLE-MODE.md`](docs/HANDOFF-SIMPLE-MODE.md):** what is built, what is left (Session 1, the owner's eyeball pass, the 1.2.0 candidate) and how to run everything.
-
 ## Install and update
 - Download the installer from the repository's **Releases** page and run it. The Studio checks for updates itself (**Check for updates**) and installs a new version when you ask.
 - The first start reads the game once (**Find my game and read it**). The game must be closed while it does.
@@ -21,8 +19,8 @@ Words on the left, one job per screen:
 
 ## What is and is not checked in the game
 Said here plainly because the Studio says it on screen too:
-- **Not yet looked at in the game:** the ready-made themes (Crimson in this form, Forest, Ocean, Slate and amber) and every theme made from three colours. Each is labelled "not yet checked in the game" until the in-game sessions (`docs/SESSIONS-simple-mode-checklist.md`) record it.
-- **Look at it is an approximation**, not the game's renderer: data, hover states and code-drawn visuals are approximated, and the notice above each picture says so. The guide to what it can and cannot show is `docs/RENDER-GUIDE.md`; the published calibration report is in `docs/evidence/phase9-m7-calibration-20261114/`. A repair release such as 1.1.1 attaches no calibration report: the report of the release it repairs (1.1.0) is unchanged and lives on that release's page.
+- **Not yet looked at in the game:** the ready-made themes (Crimson in this form, Forest, Ocean, Slate and amber) and every theme made from three colours. Each is labelled "not yet checked in the game" until the in-game sessions record it.
+- **Look at it is an approximation**, not the game's renderer: data, hover states and code-drawn visuals are approximated, and the notice above each picture says so. The guide to what it can and cannot show is `docs/RENDER-GUIDE.md`. A repair release such as 1.1.1 attaches no calibration report: the report of the release it repairs is unchanged and lives on that release's page.
 - **Themes are dark** in this version: the theme generator's role map comes from a dark preset, and light themes failed its readability check.
 
 ## Advanced mode
@@ -40,4 +38,4 @@ Click **S** (or the mode name at the bottom right) to switch. Advanced mode keep
 - The engine API (every operation as a named, schema-checked method): `docs/API.md`, or `python -m skin_editor methods`.
 
 ## Releases
-Built by the release workflow (`.github/workflows/release.yml`): the engine is frozen with the PyInstaller version pinned in `requirements-build.txt` (printed into the build log), self-tested (the picture code imports, a bundle writes and reads back on a committed synthetic fixture, a failed call is logged), then the installer is built and signed. Every release passes the release checklist in `docs/PHASE9-PLAN.md` and the owner's approval before its tag.
+Built by the release workflow (`.github/workflows/release.yml`): the engine is frozen with the PyInstaller version pinned in `requirements-build.txt` (printed into the build log), self-tested (the picture code imports, a bundle writes and reads back on a committed synthetic fixture, a failed call is logged), then the installer is built and signed. Every release passes its release checklist and the owner's approval before its tag.

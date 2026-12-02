@@ -1,4 +1,4 @@
-# environments and build output
+﻿# environments and build output
 .venv/
 build-sidecar/
 __pycache__/
@@ -21,3 +21,23 @@ diagnostics/
 inspector/staging/
 inspector/plugin/obj/
 inspector/plugin/bin/
+
+# internal notes and game-derived evidence never belong in the public tree
+LEARNINGS.md
+docs/evidence/
+docs/image-map.json
+docs/PHASE*
+docs/HANDOFF-*
+docs/SESSIONS-*
+docs/WALKTHROUGH-*
+docs/MILESTONE-*
+docs/*DOSSIER*
+docs/SIMPLE-MODE-PLAN.md
+docs/SKIN-BUILDER-SPEC.md
+docs/analysis-*.md
+docs/fmlayout-index-*.md
+docs/RENDER-FIDELITY-BRIEFING.md
+docs/S1-EYEBALL-CHECKLIST.md
+tests/test_evidence_manifest.py
+inspector/README.md
+*.reg
