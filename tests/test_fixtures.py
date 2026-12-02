@@ -10,6 +10,7 @@ from skin_editor.render.measure import edge_path
 
 AA = Path(r"C:\Program Files (x86)\Steam\steamapps\common\Football Manager 27\fm_Data\StreamingAssets\aa\StandaloneWindows64")
 BASELINE = fixtures.FIXTURES / "baseline-failures.json"
+HAS_FIXTURES = any(fixtures.FIXTURES.rglob("fixture.json"))
 
 
 class Framework(unittest.TestCase):
@@ -25,6 +26,7 @@ class Framework(unittest.TestCase):
         self.assertFalse(fixtures.same("font-size", 14, "14.5px"))
         self.assertTrue(fixtures.same("flex-direction", "Column", "column"))
 
+    @unittest.skipUnless(HAS_FIXTURES, "render fixtures are not part of the public tree")
     def test_every_discovered_folder_is_a_complete_fixture(self):
         found = fixtures.discover()
         self.assertGreaterEqual(len(found), 17)
@@ -65,7 +67,7 @@ class Framework(unittest.TestCase):
         self.assertEqual(delivered.key_of(["a", g + "|" + g, "t:SIText"], 2), ("t:TemplateContainer", "t:SIText"))
 
 
-@unittest.skipUnless(AA.is_dir() and edge_path(), "needs the game install and Microsoft Edge")
+@unittest.skipUnless(AA.is_dir() and edge_path() and HAS_FIXTURES, "needs the game install, Microsoft Edge and the render fixtures")
 class Calibration(unittest.TestCase):
     def test_every_fixture_runs_and_no_new_failure_appears(self):
         ctx = fixtures.Context()

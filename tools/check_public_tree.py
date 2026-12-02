@@ -41,6 +41,8 @@ def findings(root=None):
     names = subprocess.check_output(["git", "-C", str(root), "ls-files"], text=True).splitlines()
     out = []
     for name in names:
+        if name.replace("\\", "/") == "tools/check_public_tree.py":
+            continue
         clean = name.replace("\\", "/")
         if any(clean == p or clean.startswith(p) for p in FORBIDDEN_PATHS):
             out.append((name, "forbidden path"))
